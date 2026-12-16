@@ -46,6 +46,92 @@ The same example includes a JSON request and a Python driver.
 See the [argon example](examples/single_point_Ar/README.md) for the analytical
 reference and execution details.
 
+## Supported interatomic potentials
+
+CANVAS supports **five classical potential families** and **seven
+machine-learning backends**. Select a backend with `potential_type` in
+`[potential]`. For example, the following input runs a silicon single point
+with a local Stillinger–Weber parameter file. Save it as `task.in` alongside
+a periodic Si `POSCAR` and `Si.sw`, then run `canvas --run task.in`.
+
+```ini
+[system]
+task_type = single_point
+input_structure = POSCAR
+
+[potential]
+potential_type = sw
+potential_file = Si.sw
+```
+
+### Classical potentials
+
+All five evaluators run on the CPU with the base installation. CANVAS reads
+the supported LAMMPS parameter formats directly. You do not need a LAMMPS
+executable or input script.
+
+| Potential | `potential_type` | Parameters and files | Example application |
+| --- | --- | --- | --- |
+| Lennard–Jones | `lj` | One parameter set with `lj_epsilon` (eV), `lj_sigma` and `lj_cutoff` (Å). No file required. | [Ar dynamics](examples/md_Ar/README.md) |
+| Embedded-atom method | `eam` | Set `potential_file` to a table in metal units. Use `pair_style = eam` for funcfl, `eam/alloy` for alloy setfl or `eam/fs` for Finnis–Sinclair tables. | Al elasticity and Cu vacancy migration |
+| Modified embedded-atom method | `meam` | Supply the parameter file, `library_file` and the element order in `meam_elements`. | [Screened interactions in alloys](examples/manybody/meam.in) |
+| Stillinger–Weber | `sw` | Standard parameter table such as `Si.sw`. | [Si force and stress calculations](examples/manybody/task.in) |
+| Tersoff | `tersoff` | Standard unshifted Tersoff table such as `Si.tersoff`. | [Covalent Si](examples/manybody/README.md) |
+
+For models fitted to residual energies after subtracting short-range ZBL
+repulsion, set `zbl_inner` and `zbl_outer` in Å to restore that contribution.
+Leave both at zero for models that already include it.
+
+### Machine-learning potentials
+
+Install the extra shown below from the repository root, for example
+`python -m pip install '.[mace]'`. Supply a trusted local checkpoint in
+`potential_file`. CANVAS does not download weights or substitute another
+potential when a file is missing.
+
+| Backend | `potential_type` | Installation | Accepted model or setting | Inference device |
+| --- | --- | --- | --- | --- |
+| MACE | `mace` | `.[mace]` | Compatible energy checkpoint, e.g. MACE-MH-1. Select the model head with `dataset_type`. | CPU, CUDA, MPS |
+| Neuroevolution potential (NEP) | `nep` | `.[nep]` | Standard NEP4 text energy model or GPUMD format version 1 energy model with zero explicit reference energies. | CPU, CUDA, MPS |
+| CHGNet | `chgnet` | `.[chgnet]` | Local CHGNet checkpoint, e.g. pretrained 0.3.0 weights. | CPU |
+| SevenNet | `sevennet` | `.[sevennet]` | Local checkpoint. Select a modality with `dataset_type` for multimodal models. | CPU |
+| MatterSim | `mattersim` | `.[mattersim]` | Compatible MatterSim checkpoint, e.g. MatterSim-v1.0.0-1M. | CPU |
+| ORB | `orb` | `.[orb]` | ORB-D3-XS-v2 direct-force weights. | CPU |
+| DeePMD | `deepmd` | Install `deepmd-kit` separately | A model readable by `deepmd.infer.DeepPot`. Use `dataset_type` to select a head if needed. | CPU |
+
+To evaluate the same Si structure with MACE-MH-1, install the MACE extra,
+place `mace-mh-1.model` beside `task.in` and replace its `[potential]` section
+with the following block. The same swap works in a molecular dynamics input
+without changing the integrator, temperature or time step.
+
+```ini
+[potential]
+potential_type = mace
+potential_file = mace-mh-1.model
+dataset_type = omat_pbe
+compute_device = cpu
+tensor_dtype = float64
+```
+
+- **Periodicity.** NEP, CHGNet, SevenNet, MatterSim, ORB and DeePMD currently
+  require three periodic axes. For a slab or molecule, check the boundary
+  conditions and training domain of the selected MACE model.
+- **Precision.** `tensor_dtype = auto` keeps the backend default. Request
+  `float32` or `float64` where supported. On Apple MPS, use `float32`.
+- **Required outputs.** Variable-cell relaxation and pressure-controlled MD
+  need stress. Native MD heat-current calculations require LJ or EAM with
+  at least two atoms of one element in a fully periodic cell. Check model
+  capabilities with [`check_potential`](src/potentials/capabilities.py).
+- **Training.** CANVAS supports training [MACE](examples/train_H2/README.md)
+  and [NEP4](examples/train_nep/README.md) from scratch. All seven neural backends
+  support fine-tuning of compatible checkpoints. DeePMD
+  fine-tuning requires a single-head TorchScript `.pth` file.
+
+For reproducible comparisons, record the parameter file or checkpoint hash,
+model head, precision and boundary conditions. Use the
+[validation example](examples/validation/README.md) to check a model before
+applying it to a new material or temperature range.
+
 ## Calculations and examples
 
 | Area | Representative capabilities | Example |
