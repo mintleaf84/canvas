@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "local_structure",
+    "input_structure": "POSCAR",
+    "pbc_dimension": 3
+  },
+  "local_structure": {
+    "neighbor_cutoff": 3.5,
+    "neighbor_count": 14,
+    "calculate_dxa": true,
+    "dxa_lattice": "BCC",
+    "dxa_trajectory": "frames.extxyz",
+    "auto_plot": true,
+    "output_prefix": "fe"
+  }
+}

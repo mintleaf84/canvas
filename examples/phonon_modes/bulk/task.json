@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "phonon",
+    "input_structure": "POSCAR",
+    "pbc_dimension": 3
+  },
+  "potential": {
+    "potential_type": "lj",
+    "lj_epsilon": 0.01032,
+    "lj_sigma": 3.405,
+    "lj_cutoff": 4.25
+  },
+  "phonon": {
+    "output_prefix": "sample",
+    "auto_kpath": false,
+    "auto_relax": false,
+    "qpath_spacing": 0.15,
+    "calculate_dos": true,
+    "displacement_symmetry": false,
+    "supercell_matrix": [
+      3,
+      3,
+      3
+    ],
+    "calculate_gruneisen": true,
+    "track_soft_modes": true,
+    "calculate_polarization": true,
+    "qpoint_mesh": [
+      4,
+      4,
+      4
+    ],
+    "smearing_method": "gaussian"
+  }
+}

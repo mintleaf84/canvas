@@ -1,0 +1,1 @@
+"""Canonical scientific operations package."""

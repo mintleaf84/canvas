@@ -1,0 +1,1858 @@
+[
+  {
+    "folder": "relax_Ga2O3",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "relax",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64",
+        "dataset_type": "omat_pbe"
+      },
+      "relax": {
+        "relax_mode": "both",
+        "relax_axes": "xyz",
+        "force_tol": 0.001,
+        "stress_tol": 0.01,
+        "relax_steps": 200,
+        "relax_method": "fire_lbfgs",
+        "output_prefix": "../../benchmark/example_outputs/relax_Ga2O3/calculation"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check final force/stress convergence and the relaxed lattice.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check final force/stress convergence and the relaxed lattice.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check final force/stress convergence and the relaxed lattice."
+      ]
+    }
+  },
+  {
+    "folder": "gsfe_BN",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "gsfe",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64",
+        "dataset_type": "omat_pbe"
+      },
+      "gsfe": {
+        "grid_mesh": [
+          9,
+          9
+        ],
+        "normal_axis": "z",
+        "relax_mode": "relax_z",
+        "force_tol": 0.0001,
+        "max_iters": 100,
+        "output_prefix": "../../benchmark/example_outputs/gsfe_BN/calculation"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check periodic gamma-surface closure and reference-energy subtraction; negative energies remain allowed.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check periodic gamma-surface closure and reference-energy subtraction; negative energies remain allowed.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check periodic gamma-surface closure and reference-energy subtraction; negative energies remain allowed."
+      ]
+    }
+  },
+  {
+    "folder": "toec_diamond",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "toec",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64",
+        "dataset_type": "omat_pbe"
+      },
+      "toec": {
+        "lattice_dim": "3d",
+        "toec_method": "stress",
+        "strain_range": 0.02,
+        "num_points": 7,
+        "relax_atoms": true,
+        "auto_relax": true,
+        "force_tol": 0.0001,
+        "output_prefix": "../../benchmark/example_outputs/toec_diamond/calculation"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check strain-window convergence and symmetry of the nonlinear elastic response.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check strain-window convergence and symmetry of the nonlinear elastic response.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check strain-window convergence and symmetry of the nonlinear elastic response."
+      ]
+    }
+  },
+  {
+    "folder": "tensile_Al",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "tensile",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64",
+        "dataset_type": "omat_pbe"
+      },
+      "tensile": {
+        "lattice_dim": "3d",
+        "deformation_mode": "z",
+        "max_strain": 0.4,
+        "strain_step": 0.01,
+        "relax_transverse": true,
+        "force_tol": 0.0001,
+        "max_iters": 200,
+        "noise_amplitude": 0.0,
+        "random_seed": 42,
+        "output_prefix": "../../benchmark/example_outputs/tensile_Al/calculation"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check initial stress, deformation increments and relaxation convergence; ideal strength is not a measured sample tensile strength.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check initial stress, deformation increments and relaxation convergence; ideal strength is not a measured sample tensile strength.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check initial stress, deformation increments and relaxation convergence; ideal strength is not a measured sample tensile strength."
+      ]
+    }
+  },
+  {
+    "folder": "anharmonic_diamond",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "anharmonic",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64",
+        "dataset_type": "omat_pbe"
+      },
+      "anharmonic": {
+        "supercell_matrix": [
+          2,
+          2,
+          2
+        ],
+        "pair_cutoff": 2.0,
+        "disp_step": 0.01,
+        "sparse_threshold": 1e-06,
+        "asr_mode": "iterative",
+        "asr_iters": 15,
+        "asr_tol": 1e-06,
+        "calculate_scattering": true,
+        "ifc2_supercell": [
+          2,
+          2,
+          2
+        ],
+        "ifc2_disp": 0.01,
+        "qpoint_mesh": [
+          6,
+          6,
+          6
+        ],
+        "temperatures": [
+          300.0,
+          600.0,
+          1000.0
+        ],
+        "reference_temperature": 300.0,
+        "smearing_width": 0.15,
+        "freq_cutoff_thz": 0.1,
+        "output_prefix": "../../benchmark/example_outputs/anharmonic_diamond/calculation"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check IFC exchange/translation constraints and mesh/supercell convergence before comparing thermal conductivity.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check IFC exchange/translation constraints and mesh/supercell convergence before comparing thermal conductivity.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check IFC exchange/translation constraints and mesh/supercell convergence before comparing thermal conductivity."
+      ]
+    }
+  },
+  {
+    "folder": "md_Ar",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "md",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "lj",
+        "lj_epsilon": 0.01032,
+        "lj_sigma": 3.405,
+        "lj_cutoff": 5.5
+      },
+      "md": {
+        "ensemble_type": "nve",
+        "total_steps": 200,
+        "timestep_fs": 1.0,
+        "temperature_k": 30.0,
+        "random_seed": 7,
+        "print_interval": 50,
+        "traj_interval": 5,
+        "output_prefix": "../../benchmark/example_outputs/md_Ar/calculation",
+        "auto_plot": true
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check NVE energy drift and trajectory sampling. This short trajectory is not a converged transport measurement.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check NVE energy drift and trajectory sampling. This short trajectory is not a converged transport measurement.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check NVE energy drift and trajectory sampling. This short trajectory is not a converged transport measurement."
+      ]
+    }
+  },
+  {
+    "folder": "mc_CuAu",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "mc",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64",
+        "dataset_type": "omat_pbe"
+      },
+      "mc": {
+        "mc_mode": "sa",
+        "total_steps": 120,
+        "cooling_schedule": "exponential",
+        "initial_temperature_k": 1200.0,
+        "temperature_k": 100.0,
+        "random_seed": 42,
+        "relax_substeps": 0,
+        "neighbor_cutoff": 3.2,
+        "print_interval": 30,
+        "output_prefix": "../../benchmark/example_outputs/mc_CuAu/calculation"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check fixed composition, acceptance statistics and ordering with multiple independent annealing seeds.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check fixed composition, acceptance statistics and ordering with multiple independent annealing seeds.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check fixed composition, acceptance statistics and ordering with multiple independent annealing seeds."
+      ]
+    }
+  },
+  {
+    "folder": "neb_NH3",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "example_version": "1.0",
+      "jobs": [
+        {
+          "id": "initial_relax",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "relax",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 0,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64",
+              "dataset_type": "omol"
+            },
+            "relax": {
+              "relax_mode": "positions",
+              "force_tol": 0.01,
+              "relax_steps": 150,
+              "output_prefix": "../../benchmark/example_outputs/neb_NH3/initial_relax"
+            }
+          }
+        },
+        {
+          "id": "final_relax",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "relax",
+              "input_structure": "final.POSCAR",
+              "pbc_dimension": 0,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64",
+              "dataset_type": "omol"
+            },
+            "relax": {
+              "relax_mode": "positions",
+              "force_tol": 0.01,
+              "relax_steps": 150,
+              "output_prefix": "../../benchmark/example_outputs/neb_NH3/final_relax"
+            }
+          }
+        },
+        {
+          "id": "neb",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "neb",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 0,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64",
+              "dataset_type": "omol"
+            },
+            "neb": {
+              "final_structure": "final.POSCAR",
+              "image_count": 5,
+              "climb_image": true,
+              "spring_constant": 3.0,
+              "interp_method": "idpp",
+              "force_tol": 0.02,
+              "max_iters": 250,
+              "optimizer_type": "fire",
+              "print_interval": 5,
+              "use_mic": false,
+              "output_prefix": "../../benchmark/example_outputs/neb_NH3/neb"
+            }
+          },
+          "structure_from": "initial_relax",
+          "final_from": "final_relax"
+        }
+      ]
+    },
+    "input_files": [
+      "final.POSCAR",
+      "initial.POSCAR"
+    ],
+    "notes": "Check endpoint relaxation, identical atom ordering, saddle forces and image-count convergence.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check endpoint relaxation, identical atom ordering, saddle forces and image-count convergence.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check endpoint relaxation, identical atom ordering, saddle forces and image-count convergence."
+      ]
+    }
+  },
+  {
+    "folder": "unfolding_graphene",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "unfolding",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 2,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64",
+        "dataset_type": "omat_pbe"
+      },
+      "unfolding": {
+        "unfold_supercell": [
+          3,
+          3,
+          1
+        ],
+        "ifc_supercell": [
+          3,
+          3,
+          1
+        ],
+        "auto_relax": false,
+        "finite_disp": 0.01,
+        "qpoint_mesh": [
+          12,
+          12,
+          1
+        ],
+        "calculate_dos": true,
+        "qpath_spacing": 0.02,
+        "omega_points": 500,
+        "smear_width": 0.035,
+        "output_prefix": "../../benchmark/example_outputs/unfolding_graphene/calculation"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check projection weight sums and recovery of primitive branches for a pristine repeated crystal.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check projection weight sums and recovery of primitive branches for a pristine repeated crystal.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check projection weight sums and recovery of primitive branches for a pristine repeated crystal."
+      ]
+    }
+  },
+  {
+    "folder": "train_CHO",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "train"
+      },
+      "potential": {
+        "potential_type": "mace",
+        "compute_device": "cpu",
+        "tensor_dtype": "float32",
+        "potential_path": null
+      },
+      "train": {
+        "train_file": "solvent_mace_small1_train.xyz",
+        "auto_split": true,
+        "valid_fraction": 0.15,
+        "random_seed": 42,
+        "total_epochs": 25,
+        "batch_size": 8,
+        "learning_rate": 0.005,
+        "optimizer_type": "adamw",
+        "energy_weight": 10.0,
+        "forces_weight": 200.0,
+        "compute_stress": false,
+        "stress_weight": 0.0,
+        "cutoff_radius": 5.0,
+        "interaction_layers": 2,
+        "channel_width": 64,
+        "max_harmonic_l": 1,
+        "correlation_order": 3,
+        "reference_energies": "{1: -10.707211383396714, 6: -48.847445262804705, 8: -102.57117256025786}",
+        "output_dir": "../../benchmark/example_outputs/train_CHO/training",
+        "output_prefix": "MACE_Model"
+      }
+    },
+    "input_files": [
+      "solvent_mace_small1_train.xyz"
+    ],
+    "notes": "Check species reference energies, train/validation split and held-out energy/force errors. Training labels are not experimental observations.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check species reference energies, train/validation split and held-out energy/force errors. Training labels are not experimental observations.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+      "checks": [
+        "Check species reference energies, train/validation split and held-out energy/force errors. Training labels are not experimental observations."
+      ]
+    }
+  },
+  {
+    "folder": "sscha_Al",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "sscha",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "sscha": {
+        "supercell_matrix": [
+          2,
+          2,
+          2
+        ],
+        "temperature_k": 300.0,
+        "num_samples": 32,
+        "max_iters": 5,
+        "seed": 42,
+        "extract_fc3": false,
+        "calculate_scattering": false,
+        "relax_positions": false,
+        "output_prefix": "../../benchmark/example_outputs/sscha_Al/sscha"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Small sampling demonstration; increase samples, iterations and supercell and verify convergence before finite-temperature interpretation.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Small sampling demonstration; increase samples, iterations and supercell and verify convergence before finite-temperature interpretation.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented; inspect convergence and numerical consistency before scientific interpretation.",
+      "checks": [
+        "Small sampling demonstration; increase samples, iterations and supercell and verify convergence before finite-temperature interpretation."
+      ]
+    }
+  },
+  {
+    "folder": "crystor_Si",
+    "name": "input",
+    "scripts": [],
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "crystor",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../models/mace_model.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "crystor": {
+        "target_formula": "Si",
+        "lattice_dim": "3D",
+        "formula_units": "8",
+        "symmetry_groups": "227",
+        "target_phases": 1,
+        "max_trials": 5,
+        "random_seed": 42,
+        "relax_atoms": true,
+        "relax_cell": true,
+        "relax_method": "fire_lbfgs",
+        "relax_steps": 200,
+        "output_directory": "../../benchmark/example_outputs/crystor_Si/structures",
+        "output_prefix": "../../benchmark/example_outputs/crystor_Si/crystor"
+      }
+    },
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Small-budget silicon structure search. The supplied cell is a launch input; stochastic trials generate candidates. Search completeness is not guaranteed by this example.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Small-budget silicon structure search. The supplied cell is a launch input; stochastic trials generate candidates. Search completeness is not guaranteed by this example.",
+      "comparison_conditions": "No direct experimental scalar comparison is implemented; inspect convergence and numerical consistency before scientific interpretation.",
+      "checks": [
+        "Small-budget silicon structure search. The supplied cell is a launch input; stochastic trials generate candidates. Search completeness is not guaranteed by this example."
+      ]
+    }
+  },
+  {
+    "folder": "phonon_diamond",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "config": {
+      "example_version": "1.0",
+      "jobs": [
+        {
+          "id": "fd",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "phonon",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "phonon": {
+              "phonon_method": "fd",
+              "supercell_matrix": [
+                2,
+                2,
+                2
+              ],
+              "qpoint_mesh": [
+                8,
+                8,
+                8
+              ],
+              "auto_relax": false,
+              "finite_disp": 0.01,
+              "calculate_velocity": false,
+              "hermitian_tol": 0.05,
+              "output_prefix": "../../benchmark/example_outputs/phonon_diamond/fd"
+            }
+          }
+        },
+        {
+          "id": "tdep_stochastic",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "phonon",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "phonon": {
+              "phonon_method": "tdep",
+              "tdep_mode": "stochastic",
+              "temperature_k": 300.0,
+              "tdep_samples": 40,
+              "tdep_md_steps": 400,
+              "tdep_equilibration_steps": 100,
+              "tdep_stride": 5,
+              "tdep_timestep_fs": 0.5,
+              "tdep_random_seed": 42,
+              "tdep_ridge_alpha": 0.0001,
+              "supercell_matrix": [
+                2,
+                2,
+                2
+              ],
+              "qpoint_mesh": [
+                8,
+                8,
+                8
+              ],
+              "auto_relax": false,
+              "finite_disp": 0.01,
+              "calculate_velocity": false,
+              "hermitian_tol": 0.05,
+              "output_prefix": "../../benchmark/example_outputs/phonon_diamond/tdep_stochastic"
+            }
+          }
+        },
+        {
+          "id": "tdep_md",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "phonon",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "phonon": {
+              "phonon_method": "tdep",
+              "tdep_mode": "md",
+              "temperature_k": 300.0,
+              "tdep_samples": 40,
+              "tdep_md_steps": 400,
+              "tdep_equilibration_steps": 100,
+              "tdep_stride": 5,
+              "tdep_timestep_fs": 0.5,
+              "tdep_random_seed": 42,
+              "tdep_ridge_alpha": 0.0001,
+              "supercell_matrix": [
+                2,
+                2,
+                2
+              ],
+              "qpoint_mesh": [
+                8,
+                8,
+                8
+              ],
+              "auto_relax": false,
+              "finite_disp": 0.01,
+              "calculate_velocity": false,
+              "hermitian_tol": 0.05,
+              "output_prefix": "../../benchmark/example_outputs/phonon_diamond/tdep_md"
+            }
+          }
+        }
+      ]
+    },
+    "notes": "Compare FD, stochastic TDEP and classical-MD TDEP at the same fixed cell. Examine IFC symmetry, force-fit residuals and sampling convergence. Finite-temperature effective IFCs need not equal 0 K FD; 400 MD steps are a workflow demonstration only.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Compare FD, stochastic TDEP and classical-MD TDEP at the same fixed cell. Examine IFC symmetry, force-fit residuals and sampling convergence. Finite-temperature effective IFCs need not equal 0 K FD; 400 MD steps are a workflow demonstration only.",
+      "comparison_conditions": "Demonstration settings require convergence checks. No direct experimental scalar comparison is implemented; the guidance below is not an executed certification.",
+      "checks": [
+        "Compare FD, stochastic TDEP and classical-MD TDEP at the same fixed cell. Examine IFC symmetry, force-fit residuals and sampling convergence. Finite-temperature effective IFCs need not equal 0 K FD; 400 MD steps are a workflow demonstration only."
+      ]
+    }
+  },
+  {
+    "folder": "md_Al",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "config": {
+      "example_version": "1.0",
+      "jobs": [
+        {
+          "id": "nvt_bussi",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "md",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "md": {
+              "ensemble_type": "nvt_bussi",
+              "cell_mode": "isotropic",
+              "total_steps": 200,
+              "timestep_fs": 0.5,
+              "temperature_k": 300.0,
+              "pressure_gpa": 0.0,
+              "random_seed": 42,
+              "print_interval": 50,
+              "traj_interval": 5,
+              "auto_plot": true,
+              "output_prefix": "../../benchmark/example_outputs/md_Al/nvt_bussi"
+            }
+          }
+        },
+        {
+          "id": "nvt_nhc",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "md",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "md": {
+              "ensemble_type": "nvt_nhc",
+              "cell_mode": "isotropic",
+              "total_steps": 200,
+              "timestep_fs": 0.5,
+              "temperature_k": 300.0,
+              "pressure_gpa": 0.0,
+              "random_seed": 42,
+              "print_interval": 50,
+              "traj_interval": 5,
+              "auto_plot": true,
+              "output_prefix": "../../benchmark/example_outputs/md_Al/nvt_nhc"
+            }
+          }
+        },
+        {
+          "id": "nvt_langevin",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "md",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "md": {
+              "ensemble_type": "nvt_langevin",
+              "cell_mode": "isotropic",
+              "total_steps": 200,
+              "timestep_fs": 0.5,
+              "temperature_k": 300.0,
+              "pressure_gpa": 0.0,
+              "random_seed": 42,
+              "print_interval": 50,
+              "traj_interval": 5,
+              "auto_plot": true,
+              "output_prefix": "../../benchmark/example_outputs/md_Al/nvt_langevin"
+            }
+          }
+        },
+        {
+          "id": "npt_isotropic",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "md",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "md": {
+              "ensemble_type": "npt_mtk",
+              "cell_mode": "isotropic",
+              "total_steps": 200,
+              "timestep_fs": 0.5,
+              "temperature_k": 300.0,
+              "pressure_gpa": 0.0,
+              "random_seed": 42,
+              "print_interval": 50,
+              "traj_interval": 5,
+              "auto_plot": true,
+              "output_prefix": "../../benchmark/example_outputs/md_Al/npt_isotropic"
+            }
+          }
+        },
+        {
+          "id": "npt_anisotropic",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "md",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "md": {
+              "ensemble_type": "npt_mtk",
+              "cell_mode": "anisotropic",
+              "total_steps": 200,
+              "timestep_fs": 0.5,
+              "temperature_k": 300.0,
+              "pressure_gpa": 0.0,
+              "random_seed": 42,
+              "print_interval": 50,
+              "traj_interval": 5,
+              "auto_plot": true,
+              "output_prefix": "../../benchmark/example_outputs/md_Al/npt_anisotropic"
+            }
+          }
+        },
+        {
+          "id": "nph_flexible",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "md",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "md": {
+              "ensemble_type": "nph_pr",
+              "cell_mode": "flexible",
+              "total_steps": 200,
+              "timestep_fs": 0.5,
+              "temperature_k": 300.0,
+              "pressure_gpa": 0.0,
+              "random_seed": 42,
+              "print_interval": 50,
+              "traj_interval": 5,
+              "auto_plot": true,
+              "output_prefix": "../../benchmark/example_outputs/md_Al/nph_flexible"
+            }
+          }
+        }
+      ]
+    },
+    "notes": "Independent NVT, isotropic/anisotropic NPT and flexible-cell NPH runs start from the same orthogonal 32-atom Al cell. Check thermostat/barostat conserved quantities where applicable, temperature, stress and cell trajectories. A 100 fs trajectory cannot establish equilibrium moduli or diffusion.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Independent NVT, isotropic/anisotropic NPT and flexible-cell NPH runs start from the same orthogonal 32-atom Al cell. Check thermostat/barostat conserved quantities where applicable, temperature, stress and cell trajectories. A 100 fs trajectory cannot establish equilibrium moduli or diffusion.",
+      "comparison_conditions": "Demonstration settings require convergence checks. No direct experimental scalar comparison is implemented; the guidance below is not an executed certification.",
+      "checks": [
+        "Independent NVT, isotropic/anisotropic NPT and flexible-cell NPH runs start from the same orthogonal 32-atom Al cell. Check thermostat/barostat conserved quantities where applicable, temperature, stress and cell trajectories. A 100 fs trajectory cannot establish equilibrium moduli or diffusion."
+      ]
+    }
+  },
+  {
+    "folder": "mc_FeNi",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "config": {
+      "example_version": "1.0",
+      "jobs": [
+        {
+          "id": "canonical",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "mc",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "mc": {
+              "mc_mode": "canonical",
+              "total_steps": 40,
+              "temperature_k": 800.0,
+              "initial_temperature_k": 800.0,
+              "random_seed": 42,
+              "neighbor_cutoff": 3.0,
+              "relax_substeps": 0,
+              "print_interval": 10,
+              "output_prefix": "../../benchmark/example_outputs/mc_FeNi/canonical"
+            }
+          }
+        },
+        {
+          "id": "sgcmc",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "mc",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "mc": {
+              "mc_mode": "sgcmc",
+              "total_steps": 40,
+              "temperature_k": 800.0,
+              "initial_temperature_k": 800.0,
+              "random_seed": 42,
+              "neighbor_cutoff": 3.0,
+              "relax_substeps": 0,
+              "print_interval": 10,
+              "chemical_potentials": {
+                "Fe": 0.0,
+                "Ni": 0.0
+              },
+              "output_prefix": "../../benchmark/example_outputs/mc_FeNi/sgcmc"
+            }
+          }
+        },
+        {
+          "id": "pt",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "mc",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "mc": {
+              "mc_mode": "pt",
+              "total_steps": 40,
+              "temperature_k": 800.0,
+              "initial_temperature_k": 800.0,
+              "random_seed": 42,
+              "neighbor_cutoff": 3.0,
+              "relax_substeps": 0,
+              "print_interval": 10,
+              "tempering_replicas": 3,
+              "tempering_temperatures": [
+                400.0,
+                800.0,
+                1200.0
+              ],
+              "tempering_swap_interval": 5,
+              "output_prefix": "../../benchmark/example_outputs/mc_FeNi/pt"
+            }
+          }
+        },
+        {
+          "id": "ga",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "mc",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "mc": {
+              "mc_mode": "ga",
+              "total_steps": 40,
+              "temperature_k": 800.0,
+              "initial_temperature_k": 800.0,
+              "random_seed": 42,
+              "neighbor_cutoff": 3.0,
+              "relax_substeps": 0,
+              "print_interval": 10,
+              "population_size": 6,
+              "total_generations": 5,
+              "elite_count": 1,
+              "tournament_size": 2,
+              "output_prefix": "../../benchmark/example_outputs/mc_FeNi/ga"
+            }
+          }
+        },
+        {
+          "id": "kmc",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "mc",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 3,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "mc": {
+              "mc_mode": "kmc",
+              "total_steps": 40,
+              "temperature_k": 800.0,
+              "initial_temperature_k": 800.0,
+              "random_seed": 42,
+              "neighbor_cutoff": 3.0,
+              "relax_substeps": 0,
+              "print_interval": 10,
+              "kmc_mode": "exchange",
+              "attempt_frequency": 10000000000000.0,
+              "base_barrier": 0.65,
+              "bep_alpha": 0.5,
+              "output_prefix": "../../benchmark/example_outputs/mc_FeNi/kmc"
+            }
+          }
+        }
+      ]
+    },
+    "notes": "Canonical swaps, semi-grand transmutation, parallel tempering, genetic search and exchange KMC demonstrate different algorithms. SGCMC chemical potentials are explicit illustrative model values, not calibrated phase-equilibrium references. KMC attempt frequency and barrier are illustrative inputs, not measured FeNi kinetics. Genetic search is optimization, not equilibrium sampling.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Canonical swaps, semi-grand transmutation, parallel tempering, genetic search and exchange KMC demonstrate different algorithms. SGCMC chemical potentials are explicit illustrative model values, not calibrated phase-equilibrium references. KMC attempt frequency and barrier are illustrative inputs, not measured FeNi kinetics. Genetic search is optimization, not equilibrium sampling.",
+      "comparison_conditions": "Demonstration settings require convergence checks. No direct experimental scalar comparison is implemented; the guidance below is not an executed certification.",
+      "checks": [
+        "Canonical swaps, semi-grand transmutation, parallel tempering, genetic search and exchange KMC demonstrate different algorithms. SGCMC chemical potentials are explicit illustrative model values, not calibrated phase-equilibrium references. KMC attempt frequency and barrier are illustrative inputs, not measured FeNi kinetics. Genetic search is optimization, not equilibrium sampling."
+      ]
+    }
+  },
+  {
+    "folder": "crystor_MoS2",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "config": {
+      "example_version": "1.0",
+      "jobs": [
+        {
+          "id": "search",
+          "config": {
+            "schema_version": "1.0",
+            "system": {
+              "task_type": "crystor",
+              "input_structure": "initial.POSCAR",
+              "pbc_dimension": 2,
+              "resume_calc": false
+            },
+            "potential": {
+              "potential_type": "mace",
+              "potential_file": "../../models/mace_model.model",
+              "dataset_type": "omat_pbe",
+              "compute_device": "cpu",
+              "tensor_dtype": "float64"
+            },
+            "crystor": {
+              "target_formula": "MoS2",
+              "lattice_dim": "2D",
+              "formula_units": "1",
+              "symmetry_groups": "72,78",
+              "target_phases": 2,
+              "max_trials": 10,
+              "random_seed": 42,
+              "relax_atoms": true,
+              "relax_cell": true,
+              "relax_axes": "xy",
+              "relax_method": "fire_lbfgs",
+              "relax_steps": 200,
+              "force_tol": 0.02,
+              "export_format": "both",
+              "output_directory": "../../benchmark/example_outputs/crystor_MoS2/structures",
+              "output_prefix": "../../benchmark/example_outputs/crystor_MoS2/crystor"
+            }
+          }
+        }
+      ]
+    },
+    "notes": "Low-budget monolayer search across layer groups 72 and 78 with in-plane cell relaxation. Input coordinates are a launch structure, not search constraints. Only converged candidates are ranked. Inspect relaxed geometry to distinguish H/T coordination; initial layer-group labels do not certify relaxed symmetry or search completeness.",
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Low-budget monolayer search across layer groups 72 and 78 with in-plane cell relaxation. Input coordinates are a launch structure, not search constraints. Only converged candidates are ranked. Inspect relaxed geometry to distinguish H/T coordination; initial layer-group labels do not certify relaxed symmetry or search completeness.",
+      "comparison_conditions": "Demonstration settings require convergence checks. No direct experimental scalar comparison is implemented; the guidance below is not an executed certification.",
+      "checks": [
+        "Low-budget monolayer search across layer groups 72 and 78 with in-plane cell relaxation. Input coordinates are a launch structure, not search constraints. Only converged candidates are ranked. Inspect relaxed geometry to distinguish H/T coordination; initial layer-group labels do not certify relaxed symmetry or search completeness."
+      ]
+    }
+  },
+  {
+    "folder": "anharmonic_H2",
+    "name": "input",
+    "scripts": [],
+    "notes": "Check the axial IFC3 of H2 by numerical differentiation of MACE forces.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "anharmonic",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 0,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omol",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "anharmonic": {
+        "auto_relax": false,
+        "supercell_matrix": [
+          1,
+          1,
+          1
+        ],
+        "pair_cutoff": 1.5,
+        "triplet_cutoff": 1.5,
+        "disp_step": 0.004,
+        "asr_mode": "none",
+        "calculate_scattering": false,
+        "output_prefix": "../../benchmark/example_outputs/anharmonic_H2/anharmonic"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check the axial IFC3 of H2 by numerical differentiation of MACE forces.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "eos_Al",
+    "name": "input",
+    "scripts": [],
+    "notes": "Fit the equation of state of fcc Al and compare with the ASE BM3 fit.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "eos",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "eos": {
+        "eos_model": "bm3",
+        "strain_range": 0.045,
+        "num_points": 9,
+        "relax_atoms": false,
+        "pressure_eval_gpa": [
+          0.0,
+          2.0
+        ],
+        "output_prefix": "../../benchmark/example_outputs/eos_Al/eos"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Fit the equation of state of fcc Al and compare with the ASE BM3 fit.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "gsfe_graphene",
+    "name": "input",
+    "scripts": [],
+    "notes": "Evaluate the rigid bilayer graphene sliding surface at fixed separation.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "gsfe",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 2,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "gsfe": {
+        "grid_mesh": [
+          3,
+          3
+        ],
+        "normal_axis": "z",
+        "relax_mode": "rigid",
+        "calibrate_aa": false,
+        "calc_shear_stress": false,
+        "fft_interpolate": false,
+        "export_ground_state": false,
+        "calc_corrugation": false,
+        "output_prefix": "../../benchmark/example_outputs/gsfe_graphene/gsfe"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Evaluate the rigid bilayer graphene sliding surface at fixed separation.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "neb_H3",
+    "name": "input",
+    "scripts": [],
+    "notes": "Locate the constrained collinear H + H2 exchange saddle.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "neb",
+        "input_structure": "initial.extxyz",
+        "pbc_dimension": 0,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omol",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "neb": {
+        "final_structure": "final.extxyz",
+        "image_count": 3,
+        "climb_image": true,
+        "climb_min_iters": 0,
+        "interp_method": "linear",
+        "use_mic": false,
+        "adaptive_springs": false,
+        "force_tol": 0.005,
+        "max_iters": 30,
+        "spring_constant": 1.0,
+        "run_vibrational": false,
+        "output_prefix": "../../benchmark/example_outputs/neb_H3/neb"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Locate the constrained collinear H + H2 exchange saddle.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "relax_Si",
+    "name": "input",
+    "scripts": [],
+    "notes": "Return a distorted two-atom silicon basis to its fixed-cell minimum.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "relax",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "relax": {
+        "relax_method": "single",
+        "relax_mode": "positions",
+        "force_tol": 0.0001,
+        "relax_steps": 35,
+        "output_prefix": "../../benchmark/example_outputs/relax_Si/relax",
+        "optimizer_type": "lbfgs"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Return a distorted two-atom silicon basis to its fixed-cell minimum.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "sscha_Si",
+    "name": "input",
+    "scripts": [],
+    "notes": "Compare zone-center trial and auxiliary SCHA frequencies of silicon.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "sscha",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "sscha": {
+        "supercell_matrix": [
+          1,
+          1,
+          1
+        ],
+        "auto_relax": false,
+        "temperature_k": 100.0,
+        "init_disp_delta": 0.004,
+        "seed": 42,
+        "num_samples": 10,
+        "max_iters": 1,
+        "freq_conv_tol": 0.1,
+        "relax_positions": false,
+        "extract_fc3": false,
+        "calculate_scattering": false,
+        "output_prefix": "../../benchmark/example_outputs/sscha_Si/sscha"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Compare zone-center trial and auxiliary SCHA frequencies of silicon.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "tensile_Si",
+    "name": "input",
+    "scripts": [],
+    "notes": "Check clamped uniaxial silicon stress for strains up to 3 percent.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "tensile",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "tensile": {
+        "lattice_dim": "3d",
+        "deformation_mode": "z",
+        "max_strain": 0.03,
+        "strain_step": 0.01,
+        "relax_transverse": false,
+        "noise_amplitude": 0.0,
+        "force_tol": 0.0001,
+        "max_iters": 12,
+        "output_prefix": "../../benchmark/example_outputs/tensile_Si/tensile"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Check clamped uniaxial silicon stress for strains up to 3 percent.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "toec_C",
+    "name": "input",
+    "scripts": [],
+    "notes": "Extract the clamped axial third-order coefficient of a uniform carbon chain.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "toec",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 1,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "toec": {
+        "lattice_dim": "1d",
+        "periodic_axis": "x",
+        "toec_method": "energy",
+        "strain_range": 0.012,
+        "num_points": 8,
+        "relax_atoms": false,
+        "auto_relax": false,
+        "output_prefix": "../../benchmark/example_outputs/toec_C/toec"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Extract the clamped axial third-order coefficient of a uniform carbon chain.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "train_H2",
+    "name": "input",
+    "scripts": [],
+    "notes": "Fit and deploy a real CPU MACE model using labeled harmonic dimers.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "train"
+      },
+      "potential": {
+        "potential_type": "mace",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "train": {
+        "train_file": "dimer_train.extxyz",
+        "valid_file": "dimer_valid.extxyz",
+        "auto_split": false,
+        "random_seed": 42,
+        "total_epochs": 12,
+        "batch_size": 4,
+        "channel_width": 4,
+        "interaction_layers": 1,
+        "max_harmonic_l": 0,
+        "correlation_order": 2,
+        "cutoff_radius": 3.0,
+        "reference_energies": "{1: 0.0}",
+        "compute_stress": false,
+        "learning_rate": 0.01,
+        "energy_weight": 10.0,
+        "forces_weight": 10.0,
+        "energy_key": "REF_energy",
+        "forces_key": "forces",
+        "eval_interval": 1,
+        "output_dir": "../../benchmark/example_outputs/train_H2/training",
+        "output_prefix": "dimer"
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Fit and deploy a real CPU MACE model using labeled harmonic dimers.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  },
+  {
+    "folder": "unfolding_Al",
+    "name": "input",
+    "scripts": [],
+    "notes": "Recover the primitive fcc aluminium bands from a pristine repeated cell.",
+    "config": {
+      "schema_version": "1.0",
+      "system": {
+        "task_type": "unfolding",
+        "input_structure": "initial.POSCAR",
+        "pbc_dimension": 3,
+        "resume_calc": false
+      },
+      "potential": {
+        "potential_type": "mace",
+        "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+        "dataset_type": "omat_pbe",
+        "compute_device": "cpu",
+        "tensor_dtype": "float64"
+      },
+      "unfolding": {
+        "unfold_supercell": [
+          2,
+          1,
+          1
+        ],
+        "ifc_supercell": [
+          2,
+          2,
+          2
+        ],
+        "auto_relax": false,
+        "finite_disp": 0.004,
+        "calculate_dos": false,
+        "qpath_spacing": 0.08,
+        "omega_points": 140,
+        "smear_width": 0.08,
+        "output_prefix": "../../benchmark/example_outputs/unfolding_Al/unfolding",
+        "auto_kpath": false,
+        "qpath_segments": [
+          [
+            "GAMMA",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "X",
+            [
+              0.5,
+              0.0,
+              0.5
+            ],
+            13
+          ],
+          [
+            "X",
+            [
+              0.5,
+              0.0,
+              0.5
+            ],
+            "W",
+            [
+              0.5,
+              0.25,
+              0.75
+            ],
+            7
+          ],
+          [
+            "W",
+            [
+              0.5,
+              0.25,
+              0.75
+            ],
+            "K",
+            [
+              0.375,
+              0.375,
+              0.75
+            ],
+            5
+          ],
+          [
+            "K",
+            [
+              0.375,
+              0.375,
+              0.75
+            ],
+            "GAMMA",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            13
+          ],
+          [
+            "GAMMA",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "L",
+            [
+              0.5,
+              0.5,
+              0.5
+            ],
+            11
+          ]
+        ]
+      },
+      "execution": {
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "inference_batch": 1
+      }
+    },
+    "reference": {
+      "reference_version": "1.0",
+      "reference_kind": "validation_plan",
+      "description": "Recover the primitive fcc aluminium bands from a pristine repeated cell.",
+      "checks": [
+        "See README.md and the archived independent comparisons."
+      ],
+      "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+      "sources": []
+    }
+  }
+]

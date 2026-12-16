@@ -1,0 +1,26 @@
+{
+  "reference_version": "1.0",
+  "description": "Diamond isothermal bulk modulus",
+  "comparison_conditions": "Static 0 K EOS B0 is compared with a room-temperature isothermal experimental benchmark. Vibrational/thermal corrections are not included, so the printed difference is a model comparison.",
+  "sources": [
+    {
+      "title": "Properties of diamond under hydrostatic pressures up to 140 GPa",
+      "url": "https://doi.org/10.1038/nmat831",
+      "authors": "F. Occelli, P. Loubeyre and R. LeToullec (2003)",
+      "benchmark_url": "https://www.esrf.fr/news/spotlight/spotlight25nanorods/index_html",
+      "measurement": "hydrostatic diffraction EOS",
+      "conditions": "room temperature",
+      "doi": "10.1038/nmat831"
+    }
+  ],
+  "observables": [
+    {
+      "property": "b0",
+      "value": 446.0,
+      "uncertainty": 3.0,
+      "unit": "GPa",
+      "source_index": 0,
+      "note": "446(3) GPa benchmark as quoted by ESRF."
+    }
+  ]
+}

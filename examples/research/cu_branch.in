@@ -1,0 +1,17 @@
+# Fixed-volume sign probes from one parent, not independent replicas.
+units metal
+atom_style atomic
+read_data parent.data
+pair_style eam/alloy
+pair_coeff * * ${pot} Cu
+timestep 0.002
+velocity all scale ${T}
+compute q all orientorder/atom degrees 1 6 nnn NULL cutoff 3.25 components 6
+compute b all coord/atom orientorder q 0.7
+fix bath all nvt temp ${T} ${T} 0.1
+thermo 100
+thermo_style custom step temp pe press
+thermo_modify format float %.16g
+dump d all custom 50 cu${T}.dump id x y z vx vy vz c_b
+dump_modify d sort id format float %.16g
+run 1500

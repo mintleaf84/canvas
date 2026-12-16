@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "convergence",
+    "input_structure": "POSCAR",
+    "pbc_dimension": 3
+  },
+  "plot": {
+    "auto_plot": false
+  },
+  "potential": {
+    "potential_type": "lj",
+    "lj_cutoff": 5.5
+  },
+  "convergence": {
+    "scan_values": [
+      0.003,
+      0.001
+    ],
+    "scan_axes": {
+      "num_points": [
+        4,
+        6
+      ]
+    },
+    "stable_steps": 1,
+    "reuse_trials": true,
+    "export_settings": true,
+    "fixed_parameters": {
+      "relax_atoms": false,
+      "directional_analysis": false
+    },
+    "output_prefix": "sample"
+  }
+}

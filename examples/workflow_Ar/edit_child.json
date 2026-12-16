@@ -1,0 +1,28 @@
+{
+  "workflow_version": "1.0",
+  "inputs": {
+    "structure": {
+      "type": "structure"
+    }
+  },
+  "nodes": [
+    {
+      "id": "translate",
+      "node_type": "transform",
+      "operation_type": "translate",
+      "inputs": {
+        "structure": "@inputs.structure"
+      },
+      "parameters": {
+        "translation": [
+          0.1,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "outputs": {
+    "structure": "@translate.structure"
+  }
+}

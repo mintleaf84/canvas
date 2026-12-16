@@ -1,0 +1,30 @@
+{
+  "workflow_version": "1.0",
+  "inputs": {
+    "structure": {
+      "type": "structure"
+    }
+  },
+  "nodes": [
+    {
+      "id": "md",
+      "task_type": "md",
+      "inputs": {
+        "structure": "@inputs.structure"
+      },
+      "parameters": {
+        "ensemble_type": "nve",
+        "temperature_k": 10.0,
+        "timestep_fs": 0.1,
+        "total_steps": 5,
+        "random_seed": 42,
+        "traj_interval": 1,
+        "auto_plot": false
+      }
+    }
+  ],
+  "outputs": {
+    "structure": "@md.final_structure",
+    "properties": "@md.md_result"
+  }
+}

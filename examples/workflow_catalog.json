@@ -1,0 +1,44 @@
+[
+  {
+    "folder": "workflow_serial_md_Ar",
+    "topology": "relax -> MD",
+    "formats": [
+      "python",
+      "json",
+      "task.in"
+    ]
+  },
+  {
+    "folder": "workflow_serial_soec_Ar",
+    "topology": "relax -> SOEC",
+    "formats": [
+      "python",
+      "json",
+      "task.in"
+    ]
+  },
+  {
+    "folder": "workflow_parallel_md_Ar",
+    "topology": "relax -> (NVE || NVT)",
+    "formats": [
+      "python",
+      "json"
+    ]
+  },
+  {
+    "folder": "workflow_mixed_md_Ar",
+    "topology": "relax -> (MD -> relax || MD -> relax) -> collect",
+    "formats": [
+      "python",
+      "json"
+    ]
+  },
+  {
+    "folder": "workflow_map_md_Ar",
+    "topology": "two cells -> map(relax -> MD)",
+    "formats": [
+      "python",
+      "json"
+    ]
+  }
+]

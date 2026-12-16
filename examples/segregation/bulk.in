@@ -1,0 +1,15 @@
+[system]
+task_type = segregation
+input_structure = bulk.extxyz
+pbc_dimension = 3
+
+[potential]
+potential_type = eam
+potential_file = CuNi.eam.alloy
+
+[segregation]
+dopant = Ni
+reference_site = 5
+defect_sites = [28, 2, 37, 5]
+vacancy_site = 1
+output_prefix = ../../benchmark/segregation/cli/bulk_in

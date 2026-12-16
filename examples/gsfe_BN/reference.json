@@ -1,0 +1,9 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Check periodic gamma-surface closure and reference-energy subtraction; negative energies remain allowed.",
+  "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+  "checks": [
+    "Check periodic gamma-surface closure and reference-energy subtraction; negative energies remain allowed."
+  ]
+}

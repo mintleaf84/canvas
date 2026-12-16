@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "fracture",
+    "input_structure": "../interface/Ni.vasp",
+    "pbc_dimension": 3
+  },
+  "potential": {
+    "potential_type": "eam",
+    "potential_file": "CuNi.eam.alloy"
+  },
+  "fracture": {
+    "fracture_type": "cleavage",
+    "separation_range": [
+      -0.4,
+      8.0
+    ],
+    "separation_step": 0.05,
+    "output_prefix": "../../benchmark/fracture/cli/Ni001_json"
+  }
+}

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 6 553 102" width="100%" height="100%">
+  <defs>
+    <!-- 左侧六角图章渐变：天蓝到深钴蓝 -->
+    <linearGradient id="grad-tech-white" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#51A2E3"/>
+      <stop offset="100%" stop-color="#286EB8"/>
+    </linearGradient>
+
+    <style>
+      .bg-white { fill: #ffffff; }
+
+      /* 左侧六角原子网络 (白底高对比度) */
+      .hex-outer-w { stroke: url(#grad-tech-white); stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; fill: none; }
+      .hex-bond-w  { stroke: #51A2E3; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; opacity: 0.85; }
+
+      .atom-outer-w { fill: #286EB8; }
+      .atom-inner-w { fill: #51A2E3; }
+      .atom-core-w  { fill: #286EB8; }
+
+      /* TERAFAB 风格几何线条：宽扁、大圆角、统一 6px 描边[cite: 7] */
+      .tech-sky-w  { stroke: #51A2E3; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .tech-navy-w { stroke: #286EB8; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+
+      /* 下方副标题排版 */
+      .subtext-w {
+        fill: #475569;
+        font-family: -apple-system, BlinkMacSystemFont, 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+        font-size: 12.5px;
+        font-weight: 500;
+        letter-spacing: 0.65px;
+      }
+    </style>
+  </defs>
+
+  <!-- 白色底板 (如需透明背景，可直接删除此行 rect) -->
+  <rect width="680" height="145" class="bg-white"/>
+
+  <!-- ==================== 左侧：正六角对称 13-原子晶格 (中心 x=70, y=55) ==================== -->
+  <g id="hex-icon">
+    <polygon points="70,12 108.1,34 108.1,78 70,100 31.9,78 31.9,34" class="hex-outer-w"/>
+    <polygon points="92,56 81,75.05 59,75.05 48,56 59,36.95 81,36.95" class="hex-bond-w"/>
+
+    <line x1="70" y1="12" x2="59" y2="36.95" class="hex-bond-w"/>
+    <line x1="70" y1="12" x2="81" y2="36.95" class="hex-bond-w"/>
+    <line x1="108.1" y1="34" x2="81" y2="36.95" class="hex-bond-w"/>
+    <line x1="108.1" y1="34" x2="92" y2="56" class="hex-bond-w"/>
+    <line x1="108.1" y1="78" x2="92" y2="56" class="hex-bond-w"/>
+    <line x1="108.1" y1="78" x2="81" y2="75.05" class="hex-bond-w"/>
+    <line x1="70" y1="100" x2="81" y2="75.05" class="hex-bond-w"/>
+    <line x1="70" y1="100" x2="59" y2="75.05" class="hex-bond-w"/>
+    <line x1="31.9" y1="78" x2="59" y2="75.05" class="hex-bond-w"/>
+    <line x1="31.9" y1="78" x2="48" y2="56" class="hex-bond-w"/>
+    <line x1="31.9" y1="34" x2="48" y2="56" class="hex-bond-w"/>
+    <line x1="31.9" y1="34" x2="59" y2="36.95" class="hex-bond-w"/>
+
+    <line x1="92" y1="56" x2="70" y2="56" class="hex-bond-w"/>
+    <line x1="48" y1="56" x2="70" y2="56" class="hex-bond-w"/>
+    <line x1="81" y1="36.95" x2="70" y2="56" class="hex-bond-w"/>
+    <line x1="59" y1="36.95" x2="70" y2="56" class="hex-bond-w"/>
+    <line x1="81" y1="75.05" x2="70" y2="56" class="hex-bond-w"/>
+    <line x1="59" y1="75.05" x2="70" y2="56" class="hex-bond-w"/>
+
+    <!-- 外圈 6 节点原子 (深钴蓝) -->
+    <circle cx="70" cy="12" r="4.2" class="atom-outer-w"/>
+    <circle cx="108.1" cy="34" r="4.2" class="atom-outer-w"/>
+    <circle cx="108.1" cy="78" r="4.2" class="atom-outer-w"/>
+    <circle cx="70" cy="100" r="4.2" class="atom-outer-w"/>
+    <circle cx="31.9" cy="78" r="4.2" class="atom-outer-w"/>
+    <circle cx="31.9" cy="34" r="4.2" class="atom-outer-w"/>
+
+    <!-- 内圈 6 节点原子 (天蓝色) -->
+    <circle cx="92" cy="56" r="3.5" class="atom-inner-w"/>
+    <circle cx="81" cy="36.95" r="3.5" class="atom-inner-w"/>
+    <circle cx="59" cy="36.95" r="3.5" class="atom-inner-w"/>
+    <circle cx="48" cy="56" r="3.5" class="atom-inner-w"/>
+    <circle cx="59" cy="75.05" r="3.5" class="atom-inner-w"/>
+    <circle cx="81" cy="75.05" r="3.5" class="atom-inner-w"/>
+
+    <!-- 中心核心原子 (深钴蓝) -->
+    <circle cx="70" cy="56" r="5.2" class="atom-core-w"/>
+  </g>
+
+  <!-- ==================== 右侧：TERAFAB 式宽屏极简科技字形 CANVAS ==================== -->
+  <g id="typography-terafab" transform="translate(132, 0)">
+    <!-- ===== CAN (天蓝 #51A2E3) ===== -->
+    <!-- C: 宽扁胶囊圆角跑道形[cite: 7] -->
+    <path d="M 68,36 L 28,36 Q 6,36 6,56 Q 6,76 28,76 L 68,76" class="tech-sky-w"/>
+
+    <!-- A: 倒 V / Lambda 拱门字形 (顶部大圆弧倒角，无横杠)[cite: 7] -->
+    <g transform="translate(80, 0)">
+      <path d="M 6,76 L 27,42 Q 34,32 41,42 L 62,76" class="tech-sky-w"/>
+    </g>
+
+    <!-- N: 宽扁折角跑道线[cite: 7] -->
+    <g transform="translate(156, 0)">
+      <path d="M 6,76 L 6,36 L 56,76 L 56,36" class="tech-sky-w"/>
+    </g>
+
+    <!-- ===== VAS (深钴蓝 #286EB8) ===== -->
+    <!-- V: 宽扁对称圆弧底尖[cite: 7] -->
+    <g transform="translate(228, 0)">
+      <path d="M 6,36 L 27,70 Q 34,80 41,70 L 62,36" class="tech-navy-w"/>
+    </g>
+
+    <!-- A: 倒 V / Lambda 拱门字形[cite: 7] -->
+    <g transform="translate(304, 0)">
+      <path d="M 6,76 L 27,42 Q 34,32 41,42 L 62,76" class="tech-navy-w"/>
+    </g>
+
+    <!-- S: 平顶平底双胶囊折弯[cite: 7] -->
+    <g transform="translate(380, 0)">
+      <path d="M 62,42 Q 62,36 50,36 L 20,36 Q 6,36 6,48 Q 6,58 24,58 L 44,58 Q 62,58 62,68 Q 62,76 46,76 L 16,76 Q 6,76 6,70" class="tech-navy-w"/>
+    </g>
+
+    <!-- 下方单行副标题 (居中对齐) -->
+    <text x="224" y="101" text-anchor="middle" textLength="442" lengthAdjust="spacingAndGlyphs" class="subtext-w">
+      Computational Atomistic Neural-network Versatile Analysis Suite
+    </text>
+  </g>
+</svg>

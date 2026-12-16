@@ -1,0 +1,9 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Small sampling demonstration; increase samples, iterations and supercell and verify convergence before finite-temperature interpretation.",
+  "comparison_conditions": "No direct experimental scalar comparison is implemented; inspect convergence and numerical consistency before scientific interpretation.",
+  "checks": [
+    "Small sampling demonstration; increase samples, iterations and supercell and verify convergence before finite-temperature interpretation."
+  ]
+}

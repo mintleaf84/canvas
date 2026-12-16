@@ -1,0 +1,24 @@
+2
+Lattice="12 0 0 0 12 0 0 0 12" pbc="F F F" Properties=species:S:1:pos:R:3:forces:R:3 REF_energy=0.02402500000000001
+H 3 3 3 -0.3100000000000001 0 0
+H 4.045 3 3 0.3100000000000001 0 0
+2
+Lattice="12 0 0 0 12 0 0 0 12" pbc="F F F" Properties=species:S:1:pos:R:3:forces:R:3 REF_energy=0.013225
+H 3 3 3 -0.23 0 0
+H 4.085 3 3 0.23 0 0
+2
+Lattice="12 0 0 0 12 0 0 0 12" pbc="F F F" Properties=species:S:1:pos:R:3:forces:R:3 REF_energy=0.002024999999999994
+H 3 3 3 -0.08999999999999986 0 0
+H 4.155 3 3 0.08999999999999986 0 0
+2
+Lattice="12 0 0 0 12 0 0 0 12" pbc="F F F" Properties=species:S:1:pos:R:3:forces:R:3 REF_energy=0.0006250000000000066
+H 3 3 3 0.05000000000000027 0 0
+H 4.225 3 3 -0.05000000000000027 0 0
+2
+Lattice="12 0 0 0 12 0 0 0 12" pbc="F F F" Properties=species:S:1:pos:R:3:forces:R:3 REF_energy=0.007224999999999994
+H 3 3 3 0.1699999999999999 0 0
+H 4.285 3 3 -0.1699999999999999 0 0
+2
+Lattice="12 0 0 0 12 0 0 0 12" pbc="F F F" Properties=species:S:1:pos:R:3:forces:R:3 REF_energy=0.02102500000000001
+H 3 3 3 0.29 0 0
+H 4.345 3 3 -0.29 0 0

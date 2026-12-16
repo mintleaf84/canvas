@@ -1,0 +1,30 @@
+# CANVAS example: equivalent Python / task.in / JSON parameters.
+# Run from this directory; see README.md for workflow dependencies.
+
+[system]
+task_type = 'toec'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 1
+resume_calc = false
+
+[potential]
+potential_type = 'mace'
+potential_file = '../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[toec]
+lattice_dim = '1d'
+periodic_axis = 'x'
+toec_method = 'energy'
+strain_range = 0.012
+num_points = 8
+relax_atoms = false
+auto_relax = false
+output_prefix = '../../benchmark/example_outputs/toec_C/toec'
+
+[execution]
+cpu_threads = 1
+num_workers = 1
+inference_batch = 1

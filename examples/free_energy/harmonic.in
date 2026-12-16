@@ -1,0 +1,12 @@
+[system]
+task_type = free_energy
+[free_energy]
+estimator = sample_umbrella
+temperature_k = 300
+potential_curve = [[-1,0.06],[-0.5,0.015],[0,0],[0.5,0.015],[1,0.06]]
+bin_edges = [-1,-0.8,-0.6,-0.4,-0.2,0,0.2,0.4,0.6,0.8,1]
+windows = [{"center":-0.7,"stiffness":0.2},{"center":0.0,"stiffness":0.2},{"center":0.7,"stiffness":0.2}]
+proposal_width = 0.4
+sampling_steps = 10000
+sampling_seed = 73
+output_prefix = harmonic

@@ -1,0 +1,29 @@
+[system]
+task_type = relax, phonon
+input_structure = ../initial.POSCAR
+pbc_dimension = 3
+
+[potential]
+potential_type = mace
+potential_file = ../../../models/mace_model.model
+dataset_type = omat_pbe
+compute_device = cpu
+tensor_dtype = float64
+
+[relax]
+relax_mode = both
+force_tol = 0.0001
+stress_tol = 0.01
+relax_steps = 150
+
+[phonon]
+auto_relax = false
+supercell_matrix = 3, 3, 3
+finite_disp = 0.01
+asr_type = simple
+qpoint_mesh = 16, 16, 16
+smearing_method = tetrahedron
+qpath_spacing = 0.02
+hermitian_tol = 0.05
+calculate_velocity = false
+output_prefix = canvas

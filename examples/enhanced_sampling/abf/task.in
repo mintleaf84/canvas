@@ -1,0 +1,20 @@
+[system]
+task_type = "atomistic"
+input_structure = "POSCAR"
+pbc_dimension = 3
+[potential]
+potential_type = "lj"
+lj_epsilon = 0.01032
+lj_sigma = 3.405
+lj_cutoff = 5.5
+[atomistic]
+temperature_k = 30.0
+equilibration_steps = 10
+sampling_steps = 60
+sampling_seed = 13
+timestep_fs = 2.0
+method = "abf"
+full_samples = 10
+cv_atoms = [1, 2]
+bin_edges = [3.0, 3.65, 3.72, 3.75, 3.78, 3.81, 3.9, 5.0]
+output_prefix = "sample"

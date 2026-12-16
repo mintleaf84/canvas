@@ -1,0 +1,65 @@
+# CANVAS example: equivalent Python / task.in / JSON parameters.
+# Run from this directory; see README.md for workflow dependencies.
+
+[workflow]
+example_version = '1.0'
+
+[job.relax.meta]
+
+[job.relax.system]
+task_type = 'relax'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.relax.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.relax.relax]
+relax_mode = 'both'
+force_tol = 0.0001
+stress_tol = 0.01
+relax_steps = 150
+output_prefix = '../../benchmark/example_outputs/phonon_Si/relax'
+
+[job.relax.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.phonon.meta]
+structure_from = 'relax'
+
+[job.phonon.system]
+task_type = 'phonon'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.phonon.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.phonon.phonon]
+supercell_matrix = [3, 3, 3]
+finite_disp = 0.01
+asr_type = 'simple'
+qpoint_mesh = [16, 16, 16]
+smearing_method = 'tetrahedron'
+auto_relax = false
+hermitian_tol = 0.05
+qpath_spacing = 0.02
+calculate_velocity = false
+output_prefix = '../../benchmark/example_outputs/phonon_Si/phonon'
+
+[job.phonon.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "unfolding",
+    "input_structure": "POSCAR",
+    "pbc_dimension": 3
+  },
+  "potential": {
+    "potential_type": "lj",
+    "lj_epsilon": 0.01032,
+    "lj_sigma": 3.405,
+    "lj_cutoff": 4.25
+  },
+  "unfolding": {
+    "output_prefix": "sample",
+    "auto_kpath": false,
+    "auto_relax": false,
+    "qpath_spacing": 0.15,
+    "calculate_dos": false,
+    "displacement_symmetry": false,
+    "unfold_supercell": [
+      2,
+      1,
+      1
+    ],
+    "ifc_supercell": [
+      2,
+      3,
+      3
+    ],
+    "unfold_localization": true,
+    "sort_bands": true
+  }
+}

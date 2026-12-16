@@ -1,0 +1,8 @@
+{
+  "material": "Pure Al",
+  "condition": "Solid and liquid in equilibrium at one standard atmosphere (ITS-90 freezing fixed point).",
+  "temperature_k": 933.473,
+  "pressure_gpa": 0.000101325,
+  "source": "https://www.nist.gov/si-redefinition/kelvin/kelvin-its-90",
+  "pressure_source": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication260-124.pdf"
+}

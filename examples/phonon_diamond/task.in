@@ -1,0 +1,113 @@
+# CANVAS example: equivalent Python / task.in / JSON parameters.
+# Run from this directory; see README.md for workflow dependencies.
+
+[workflow]
+example_version = '1.0'
+
+[job.fd.meta]
+
+[job.fd.system]
+task_type = 'phonon'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.fd.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.fd.phonon]
+phonon_method = 'fd'
+supercell_matrix = [2, 2, 2]
+qpoint_mesh = [8, 8, 8]
+auto_relax = false
+finite_disp = 0.01
+calculate_velocity = false
+hermitian_tol = 0.05
+output_prefix = '../../benchmark/example_outputs/phonon_diamond/fd'
+
+[job.fd.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.tdep_stochastic.meta]
+
+[job.tdep_stochastic.system]
+task_type = 'phonon'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.tdep_stochastic.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.tdep_stochastic.phonon]
+phonon_method = 'tdep'
+tdep_mode = 'stochastic'
+temperature_k = 300.0
+tdep_samples = 40
+tdep_md_steps = 400
+tdep_equilibration_steps = 100
+tdep_stride = 5
+tdep_timestep_fs = 0.5
+tdep_random_seed = 42
+tdep_ridge_alpha = 0.0001
+supercell_matrix = [2, 2, 2]
+qpoint_mesh = [8, 8, 8]
+auto_relax = false
+finite_disp = 0.01
+calculate_velocity = false
+hermitian_tol = 0.05
+output_prefix = '../../benchmark/example_outputs/phonon_diamond/tdep_stochastic'
+
+[job.tdep_stochastic.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.tdep_md.meta]
+
+[job.tdep_md.system]
+task_type = 'phonon'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.tdep_md.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.tdep_md.phonon]
+phonon_method = 'tdep'
+tdep_mode = 'md'
+temperature_k = 300.0
+tdep_samples = 40
+tdep_md_steps = 400
+tdep_equilibration_steps = 100
+tdep_stride = 5
+tdep_timestep_fs = 0.5
+tdep_random_seed = 42
+tdep_ridge_alpha = 0.0001
+supercell_matrix = [2, 2, 2]
+qpoint_mesh = [8, 8, 8]
+auto_relax = false
+finite_disp = 0.01
+calculate_velocity = false
+hermitian_tol = 0.05
+output_prefix = '../../benchmark/example_outputs/phonon_diamond/tdep_md'
+
+[job.tdep_md.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1

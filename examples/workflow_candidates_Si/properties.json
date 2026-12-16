@@ -1,0 +1,54 @@
+{
+  "workflow_version": "1.0",
+  "inputs": {
+    "structure": {
+      "type": "structure"
+    }
+  },
+  "nodes": [
+    {
+      "id": "phonon",
+      "task_type": "phonon",
+      "inputs": {
+        "structure": "@inputs.structure"
+      },
+      "parameters": {
+        "supercell_matrix": [
+          2,
+          2,
+          2
+        ],
+        "qpoint_mesh": [
+          4,
+          4,
+          4
+        ],
+        "finite_disp": 0.01,
+        "qpath_spacing": 0.15,
+        "calculate_velocity": false,
+        "auto_relax": false,
+        "hermitian_tol": 0.05
+      }
+    },
+    {
+      "id": "elastic",
+      "task_type": "soec",
+      "inputs": {
+        "structure": "@inputs.structure"
+      },
+      "parameters": {
+        "soec_method": "stress",
+        "lattice_dim": "3d",
+        "strain_range": 0.01,
+        "num_points": 5,
+        "relax_atoms": true,
+        "auto_relax": false,
+        "force_tol": 0.0001
+      }
+    }
+  ],
+  "outputs": {
+    "phonon_result": "@phonon.phonon_result",
+    "elastic_result": "@elastic.soec_result"
+  }
+}

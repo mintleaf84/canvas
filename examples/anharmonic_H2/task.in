@@ -1,0 +1,30 @@
+# CANVAS example: equivalent Python / task.in / JSON parameters.
+# Run from this directory; see README.md for workflow dependencies.
+
+[system]
+task_type = 'anharmonic'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 0
+resume_calc = false
+
+[potential]
+potential_type = 'mace'
+potential_file = '../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model'
+dataset_type = 'omol'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[anharmonic]
+auto_relax = false
+supercell_matrix = [1, 1, 1]
+pair_cutoff = 1.5
+triplet_cutoff = 1.5
+disp_step = 0.004
+asr_mode = 'none'
+calculate_scattering = false
+output_prefix = '../../benchmark/example_outputs/anharmonic_H2/anharmonic'
+
+[execution]
+cpu_threads = 1
+num_workers = 1
+inference_batch = 1

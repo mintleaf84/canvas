@@ -1,0 +1,6 @@
+# Small independent PDF figures for workflow smoke tests.
+figure_format = 'pdf'
+figure_dpi = 100
+figure_width = 5.0
+figure_height = 4.0
+separate_figures = true

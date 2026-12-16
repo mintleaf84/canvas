@@ -1,0 +1,9 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Check endpoint relaxation, identical atom ordering, saddle forces and image-count convergence.",
+  "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+  "checks": [
+    "Check endpoint relaxation, identical atom ordering, saddle forces and image-count convergence."
+  ]
+}

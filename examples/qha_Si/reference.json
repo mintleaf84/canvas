@@ -1,0 +1,68 @@
+{
+  "reference_version": "1.0",
+  "description": "Constant-pressure heat capacity of solid Si",
+  "comparison_conditions": "Compare QHA Cp per mole of atoms with the NIST total solid Cp at 1 bar. QHA uses harmonic phonons at changing volume; electronic and explicit anharmonic contributions are not added or fitted to experiment.",
+  "sources": [
+    {
+      "title": "NIST Chemistry WebBook: solid-phase heat capacity",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440213&Mask=2",
+      "authors": "Chase, M. W., Jr. (1998), NIST-JANAF Thermochemical Tables",
+      "shomate_coefficients_A_to_E": [
+        22.81719,
+        3.89951,
+        -0.082885,
+        0.042111,
+        -0.354063
+      ],
+      "validity_temperature_k": [
+        298.0,
+        1685.0
+      ],
+      "pressure_bar": 1.0
+    }
+  ],
+  "observables": [
+    {
+      "property": "cp",
+      "temperature_k": 300.0,
+      "value": 20.046687013666663,
+      "unit": "J/mol-atom/K",
+      "source_index": 0
+    },
+    {
+      "property": "cp",
+      "temperature_k": 400.0,
+      "value": 22.153533754,
+      "unit": "J/mol-atom/K",
+      "source_index": 0
+    },
+    {
+      "property": "cp",
+      "temperature_k": 500.0,
+      "value": 23.335235625,
+      "unit": "J/mol-atom/K",
+      "source_index": 0
+    },
+    {
+      "property": "cp",
+      "temperature_k": 600.0,
+      "value": 24.152645042666666,
+      "unit": "J/mol-atom/K",
+      "source_index": 0
+    },
+    {
+      "property": "cp",
+      "temperature_k": 700.0,
+      "value": 24.79809987197959,
+      "unit": "J/mol-atom/K",
+      "source_index": 0
+    },
+    {
+      "property": "cp",
+      "temperature_k": 800.0,
+      "value": 25.352088994499997,
+      "unit": "J/mol-atom/K",
+      "source_index": 0
+    }
+  ]
+}

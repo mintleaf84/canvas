@@ -1,0 +1,16 @@
+[system]
+task_type = "local_structure"
+input_structure = "POSCAR"
+pbc_dimension = 3
+
+[local_structure]
+neighbor_cutoff = 3.2
+neighbor_count = 12
+neighbor_details = true
+adaptive_cna = true
+calculate_grains = true
+min_grain_size = 20
+calculate_voronoi = true
+reference_structure = "reference.vasp"
+auto_plot = true
+output_prefix = "cu"

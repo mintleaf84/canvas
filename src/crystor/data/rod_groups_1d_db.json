@@ -1,0 +1,7887 @@
+{
+  "dimension": "1D",
+  "rod_groups": {
+    "1": {
+      "group_number": 1,
+      "wyckoff_positions": {
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p1",
+      "crystal_system": "Triclinic"
+    },
+    "2": {
+      "group_number": 2,
+      "wyckoff_positions": {
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-1",
+      "crystal_system": "Triclinic"
+    },
+    "3": {
+      "group_number": 3,
+      "wyckoff_positions": {
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "x,-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "x,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "x,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p211",
+      "crystal_system": "Monoclinic"
+    },
+    "4": {
+      "group_number": 4,
+      "wyckoff_positions": {
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-x,y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,y,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "pm11",
+      "crystal_system": "Monoclinic"
+    },
+    "5": {
+      "group_number": 5,
+      "wyckoff_positions": {
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z",
+            "-x,y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "pc11",
+      "crystal_system": "Monoclinic"
+    },
+    "6": {
+      "group_number": 6,
+      "wyckoff_positions": {
+        "4f": {
+          "multiplicity": 4,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "x,-y,-z",
+            "-x,-y,-z",
+            "-x,y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z",
+            "-x, -y, -z",
+            "-x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2e": {
+          "multiplicity": 2,
+          "letter": "e",
+          "coordinates": [
+            "0,y,z",
+            "0,-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, z"
+          ]
+        },
+        "2d": {
+          "multiplicity": 2,
+          "letter": "d",
+          "coordinates": [
+            "x,0,1/2",
+            "-x,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1",
+            "-x, -y, -z+1",
+            "-x, y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z",
+            "-x, -y, -z",
+            "-x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p2/m11",
+      "crystal_system": "Monoclinic"
+    },
+    "7": {
+      "group_number": 7,
+      "wyckoff_positions": {
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "x,-y,-z+1/2",
+            "-x,-y,-z",
+            "-x,y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z+1/2",
+            "-x, -y, -z",
+            "-x, y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "x,0,1/4",
+            "-x,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p2/c11",
+      "crystal_system": "Monoclinic"
+    },
+    "8": {
+      "group_number": 8,
+      "wyckoff_positions": {
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p112",
+      "crystal_system": "Monoclinic"
+    },
+    "9": {
+      "group_number": 9,
+      "wyckoff_positions": {
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p112_1",
+      "crystal_system": "Monoclinic"
+    },
+    "10": {
+      "group_number": 10,
+      "wyckoff_positions": {
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "x,y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "x,y,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "x,y,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p11m",
+      "crystal_system": "Monoclinic"
+    },
+    "11": {
+      "group_number": 11,
+      "wyckoff_positions": {
+        "4f": {
+          "multiplicity": 4,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-x,-y,-z",
+            "x,y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, -y, -z",
+            "x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2e": {
+          "multiplicity": 2,
+          "letter": "e",
+          "coordinates": [
+            "x,y,1/2",
+            "-x,-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "2d": {
+          "multiplicity": 2,
+          "letter": "d",
+          "coordinates": [
+            "x,y,0",
+            "-x,-y,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, -y, -z+1",
+            "x, y, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, -y, -z",
+            "x, y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p112/m",
+      "crystal_system": "Monoclinic"
+    },
+    "12": {
+      "group_number": 12,
+      "wyckoff_positions": {
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z+1/2",
+            "-x,-y,-z",
+            "x,y,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-x, -y, -z",
+            "x, y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "x,y,1/4",
+            "-x,-y,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p112_1/m",
+      "crystal_system": "Monoclinic"
+    },
+    "13": {
+      "group_number": 13,
+      "wyckoff_positions": {
+        "4h": {
+          "multiplicity": 4,
+          "letter": "h",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-x,y,-z",
+            "x,-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2g": {
+          "multiplicity": 2,
+          "letter": "g",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "2f": {
+          "multiplicity": 2,
+          "letter": "f",
+          "coordinates": [
+            "0,y,1/2",
+            "0,-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, -z+1"
+          ]
+        },
+        "2e": {
+          "multiplicity": 2,
+          "letter": "e",
+          "coordinates": [
+            "0,y,0",
+            "0,-y,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, -z"
+          ]
+        },
+        "2d": {
+          "multiplicity": 2,
+          "letter": "d",
+          "coordinates": [
+            "x,0,1/2",
+            "-x,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z+1",
+            "x, -y, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p222",
+      "crystal_system": "Orthorhombic"
+    },
+    "14": {
+      "group_number": 14,
+      "wyckoff_positions": {
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z+1/2",
+            "-x,y,-z+1/2",
+            "x,-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-x, y, -z+1/2",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,y,1/4",
+            "0,-y,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p222_1",
+      "crystal_system": "Orthorhombic"
+    },
+    "15": {
+      "group_number": 15,
+      "wyckoff_positions": {
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "x,-y,z",
+            "-x,y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "x, -y, z",
+            "-x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,y,z",
+            "0,-y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "x,0,z",
+            "-x,0,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "x, -y, z",
+            "-x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "pmm2",
+      "crystal_system": "Orthorhombic"
+    },
+    "16": {
+      "group_number": 16,
+      "wyckoff_positions": {
+        "4b": {
+          "multiplicity": 4,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "x,-y,z+1/2",
+            "-x,y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "x, -y, z+1/2",
+            "-x, y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "pcc2",
+      "crystal_system": "Orthorhombic"
+    },
+    "17": {
+      "group_number": 17,
+      "wyckoff_positions": {
+        "4b": {
+          "multiplicity": 4,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z+1/2",
+            "x,-y,z+1/2",
+            "-x,y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "x, -y, z+1/2",
+            "-x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,y,z",
+            "0,-y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "pmc2_1",
+      "crystal_system": "Orthorhombic"
+    },
+    "18": {
+      "group_number": 18,
+      "wyckoff_positions": {
+        "4f": {
+          "multiplicity": 4,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "x,-y,-z",
+            "x,y,-z",
+            "x,-y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z",
+            "x, y, -z",
+            "x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2e": {
+          "multiplicity": 2,
+          "letter": "e",
+          "coordinates": [
+            "x,0,z",
+            "x,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, z"
+          ]
+        },
+        "2d": {
+          "multiplicity": 2,
+          "letter": "d",
+          "coordinates": [
+            "x,y,1/2",
+            "x,-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "x,y,0",
+            "x,-y,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "x,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1",
+            "x, y, -z+1",
+            "x, -y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "x,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z",
+            "x, y, -z",
+            "x, -y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p2mm",
+      "crystal_system": "Orthorhombic"
+    },
+    "19": {
+      "group_number": 19,
+      "wyckoff_positions": {
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "x,-y,-z",
+            "x,-y,z+1/2",
+            "x,y,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z",
+            "x, -y, z+1/2",
+            "x, y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "x,y,1/4",
+            "x,-y,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "x,0,0",
+            "x,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p2cm",
+      "crystal_system": "Orthorhombic"
+    },
+    "20": {
+      "group_number": 20,
+      "wyckoff_positions": {
+        "8l": {
+          "multiplicity": 8,
+          "letter": "l",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-x,y,-z",
+            "x,-y,-z",
+            "-x,-y,-z",
+            "x,y,-z",
+            "x,-y,z",
+            "-x,y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "x, -y, z",
+            "-x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4k": {
+          "multiplicity": 4,
+          "letter": "k",
+          "coordinates": [
+            "x,y,1/2",
+            "-x,-y,1/2",
+            "-x,y,1/2",
+            "x,-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "4j": {
+          "multiplicity": 4,
+          "letter": "j",
+          "coordinates": [
+            "x,y,0",
+            "-x,-y,0",
+            "-x,y,0",
+            "x,-y,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "4i": {
+          "multiplicity": 4,
+          "letter": "i",
+          "coordinates": [
+            "x,0,z",
+            "-x,0,z",
+            "-x,0,-z",
+            "x,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, z"
+          ]
+        },
+        "4h": {
+          "multiplicity": 4,
+          "letter": "h",
+          "coordinates": [
+            "0,y,z",
+            "0,-y,z",
+            "0,y,-z",
+            "0,-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, z"
+          ]
+        },
+        "2g": {
+          "multiplicity": 2,
+          "letter": "g",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "x, -y, z",
+            "-x, y, z"
+          ]
+        },
+        "2f": {
+          "multiplicity": 2,
+          "letter": "f",
+          "coordinates": [
+            "0,y,1/2",
+            "0,-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, -z+1",
+            "x, y, -z+1",
+            "-x, y, z"
+          ]
+        },
+        "2e": {
+          "multiplicity": 2,
+          "letter": "e",
+          "coordinates": [
+            "0,y,0",
+            "0,-y,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, -z",
+            "x, y, -z",
+            "-x, y, z"
+          ]
+        },
+        "2d": {
+          "multiplicity": 2,
+          "letter": "d",
+          "coordinates": [
+            "x,0,1/2",
+            "-x,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1",
+            "x, y, -z+1",
+            "x, -y, z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z",
+            "x, y, -z",
+            "x, -y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z+1",
+            "x, -y, -z+1",
+            "-x, -y, -z+1",
+            "x, y, -z+1",
+            "x, -y, z",
+            "-x, y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "x, -y, z",
+            "-x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "pmmm",
+      "crystal_system": "Orthorhombic"
+    },
+    "21": {
+      "group_number": 21,
+      "wyckoff_positions": {
+        "8g": {
+          "multiplicity": 8,
+          "letter": "g",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-x,y,-z+1/2",
+            "x,-y,-z+1/2",
+            "-x,-y,-z",
+            "x,y,-z",
+            "x,-y,z+1/2",
+            "-x,y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z+1/2",
+            "-x, -y, -z",
+            "x, y, -z",
+            "x, -y, z+1/2",
+            "-x, y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4f": {
+          "multiplicity": 4,
+          "letter": "f",
+          "coordinates": [
+            "x,y,0",
+            "-x,-y,0",
+            "-x,y,1/2",
+            "x,-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z+1/2",
+            "0,0,-z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2",
+            "-x, -y, -z",
+            "x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "0,y,1/4",
+            "0,-y,1/4",
+            "0,-y,3/4",
+            "0,y,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, -y, -z",
+            "x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, -z+1/2"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "x,0,1/4",
+            "-x,0,1/4",
+            "-x,0,3/4",
+            "x,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, -y, -z",
+            "x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1/2"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, -y, -z",
+            "x, y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "pccm",
+      "crystal_system": "Orthorhombic"
+    },
+    "22": {
+      "group_number": 22,
+      "wyckoff_positions": {
+        "8f": {
+          "multiplicity": 8,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-x,y,-z+1/2",
+            "x,-y,-z",
+            "-x,-y,z+1/2",
+            "-x,-y,-z",
+            "x,-y,z+1/2",
+            "-x,y,z",
+            "x,y,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z",
+            "-x, -y, z+1/2",
+            "-x, -y, -z",
+            "x, -y, z+1/2",
+            "-x, y, z",
+            "x, y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "x,y,1/4",
+            "-x,y,1/4",
+            "x,-y,3/4",
+            "-x,-y,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1/2"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "0,y,z",
+            "0,y,-z+1/2",
+            "0,-y,-z",
+            "0,-y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, z"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,1/2",
+            "-x,0,0",
+            "x,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2",
+            "-x, -y, -z",
+            "x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,y,1/4",
+            "0,-y,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, -z+1/2",
+            "-x, y, z",
+            "x, y, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z",
+            "-x, -y, -z",
+            "-x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "pmcm",
+      "crystal_system": "Orthorhombic"
+    },
+    "23": {
+      "group_number": 23,
+      "wyckoff_positions": {
+        "4b": {
+          "multiplicity": 4,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z",
+            "y,-x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4",
+      "crystal_system": "Tetragonal"
+    },
+    "24": {
+      "group_number": 24,
+      "wyckoff_positions": {
+        "4a": {
+          "multiplicity": 4,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z+1/2",
+            "-y,x,z+1/4",
+            "y,-x,z+3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-y, x, z+1/4",
+            "y, -x, z+3/4"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_1",
+      "crystal_system": "Tetragonal"
+    },
+    "25": {
+      "group_number": 25,
+      "wyckoff_positions": {
+        "4b": {
+          "multiplicity": 4,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z+1/2",
+            "y,-x,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_2",
+      "crystal_system": "Tetragonal"
+    },
+    "26": {
+      "group_number": 26,
+      "wyckoff_positions": {
+        "4a": {
+          "multiplicity": 4,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z+1/2",
+            "-y,x,z+3/4",
+            "y,-x,z+1/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-y, x, z+3/4",
+            "y, -x, z+1/4"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_3",
+      "crystal_system": "Tetragonal"
+    },
+    "27": {
+      "group_number": 27,
+      "wyckoff_positions": {
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "y,-x,-z",
+            "-y,x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z+1",
+            "-y, x, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-4",
+      "crystal_system": "Tetragonal"
+    },
+    "28": {
+      "group_number": 28,
+      "wyckoff_positions": {
+        "8f": {
+          "multiplicity": 8,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z",
+            "y,-x,z",
+            "-x,-y,-z",
+            "x,y,-z",
+            "y,-x,-z",
+            "-y,x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "x,y,1/2",
+            "-x,-y,1/2",
+            "-y,x,1/2",
+            "y,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,y,0",
+            "-x,-y,0",
+            "-y,x,0",
+            "y,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, -y, -z+1",
+            "x, y, -z+1",
+            "y, -x, -z+1",
+            "-y, x, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4/m",
+      "crystal_system": "Tetragonal"
+    },
+    "29": {
+      "group_number": 29,
+      "wyckoff_positions": {
+        "8e": {
+          "multiplicity": 8,
+          "letter": "e",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z+1/2",
+            "y,-x,z+1/2",
+            "-x,-y,-z",
+            "x,y,-z",
+            "y,-x,-z+1/2",
+            "-y,x,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z+1/2",
+            "-y, x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,y,0",
+            "-x,-y,0",
+            "-y,x,1/2",
+            "y,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2",
+            "0,0,-z",
+            "0,0,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2",
+            "-x, -y, -z",
+            "y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z+1/2",
+            "-y, x, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, -y, -z",
+            "x, y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_2/m",
+      "crystal_system": "Tetragonal"
+    },
+    "30": {
+      "group_number": 30,
+      "wyckoff_positions": {
+        "8h": {
+          "multiplicity": 8,
+          "letter": "h",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z",
+            "y,-x,z",
+            "-x,y,-z",
+            "x,-y,-z",
+            "y,x,-z",
+            "-y,-x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z",
+            "-y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4g": {
+          "multiplicity": 4,
+          "letter": "g",
+          "coordinates": [
+            "x,0,1/2",
+            "-x,0,1/2",
+            "0,x,1/2",
+            "0,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1"
+          ]
+        },
+        "4f": {
+          "multiplicity": 4,
+          "letter": "f",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,0",
+            "0,x,0",
+            "0,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "x,x,1/2",
+            "-x,-x,1/2",
+            "-x,x,1/2",
+            "x,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z+1"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,x,0",
+            "-x,-x,0",
+            "-x,x,0",
+            "x,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z+1",
+            "x, -y, -z+1",
+            "y, x, -z+1",
+            "-y, -x, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z",
+            "-y, -x, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p422",
+      "crystal_system": "Tetragonal"
+    },
+    "31": {
+      "group_number": 31,
+      "wyckoff_positions": {
+        "8c": {
+          "multiplicity": 8,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z+1/2",
+            "-y,x,z+1/4",
+            "y,-x,z+3/4",
+            "x,-y,-z",
+            "-x,y,-z+1/2",
+            "y,x,-z+1/4",
+            "-y,-x,-z+3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-y, x, z+1/4",
+            "y, -x, z+3/4",
+            "x, -y, -z",
+            "-x, y, -z+1/2",
+            "y, x, -z+1/4",
+            "-y, -x, -z+3/4"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4b": {
+          "multiplicity": 4,
+          "letter": "b",
+          "coordinates": [
+            "x,x,1/8",
+            "-x,-x,5/8",
+            "-x,x,3/8",
+            "x,-x,7/8"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-y, x, z+1/4",
+            "y, -x, z+3/4"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z+1/4"
+          ]
+        },
+        "4a": {
+          "multiplicity": 4,
+          "letter": "a",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,1/2",
+            "0,x,1/4",
+            "0,-x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-y, x, z+1/4",
+            "y, -x, z+3/4"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_122",
+      "crystal_system": "Tetragonal"
+    },
+    "32": {
+      "group_number": 32,
+      "wyckoff_positions": {
+        "8h": {
+          "multiplicity": 8,
+          "letter": "h",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z+1/2",
+            "y,-x,z+1/2",
+            "-x,y,-z",
+            "x,-y,-z",
+            "y,x,-z+1/2",
+            "-y,-x,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4g": {
+          "multiplicity": 4,
+          "letter": "g",
+          "coordinates": [
+            "x,x,3/4",
+            "-x,-x,3/4",
+            "-x,x,1/4",
+            "x,-x,1/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z+3/2"
+          ]
+        },
+        "4f": {
+          "multiplicity": 4,
+          "letter": "f",
+          "coordinates": [
+            "x,x,1/4",
+            "-x,-x,1/4",
+            "-x,x,3/4",
+            "x,-x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z+1/2"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "x,0,1/2",
+            "-x,0,1/2",
+            "0,x,0",
+            "0,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,0",
+            "0,x,1/2",
+            "0,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2",
+            "0,0,-z",
+            "0,0,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2",
+            "-x, y, -z",
+            "y, x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_222",
+      "crystal_system": "Tetragonal"
+    },
+    "33": {
+      "group_number": 33,
+      "wyckoff_positions": {
+        "8c": {
+          "multiplicity": 8,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z+1/2",
+            "-y,x,z+3/4",
+            "y,-x,z+1/4",
+            "x,-y,-z",
+            "-x,y,-z+1/2",
+            "y,x,-z+3/4",
+            "-y,-x,-z+1/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-y, x, z+3/4",
+            "y, -x, z+1/4",
+            "x, -y, -z",
+            "-x, y, -z+1/2",
+            "y, x, -z+3/4",
+            "-y, -x, -z+1/4"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4b": {
+          "multiplicity": 4,
+          "letter": "b",
+          "coordinates": [
+            "x,x,7/8",
+            "-x,-x,3/8",
+            "-x,x,5/8",
+            "x,-x,1/8"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-y, x, z+3/4",
+            "y, -x, z+1/4"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z+7/4"
+          ]
+        },
+        "4a": {
+          "multiplicity": 4,
+          "letter": "a",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,1/2",
+            "0,x,3/4",
+            "0,-x,1/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-y, x, z+3/4",
+            "y, -x, z+1/4"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_322",
+      "crystal_system": "Tetragonal"
+    },
+    "34": {
+      "group_number": 34,
+      "wyckoff_positions": {
+        "8d": {
+          "multiplicity": 8,
+          "letter": "d",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z",
+            "y,-x,z",
+            "x,-y,z",
+            "-x,y,z",
+            "-y,-x,z",
+            "y,x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "x, -y, z",
+            "-x, y, z",
+            "-y, -x, z",
+            "y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "x,0,z",
+            "-x,0,z",
+            "0,x,z",
+            "0,-x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, z"
+          ]
+        },
+        "4b": {
+          "multiplicity": 4,
+          "letter": "b",
+          "coordinates": [
+            "x,x,z",
+            "-x,-x,z",
+            "-x,x,z",
+            "x,-x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "x, -y, z",
+            "-x, y, z",
+            "-y, -x, z",
+            "y, x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4mm",
+      "crystal_system": "Tetragonal"
+    },
+    "35": {
+      "group_number": 35,
+      "wyckoff_positions": {
+        "8c": {
+          "multiplicity": 8,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z+1/2",
+            "y,-x,z+1/2",
+            "x,-y,z+1/2",
+            "-x,y,z+1/2",
+            "-y,-x,z",
+            "y,x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2",
+            "x, -y, z+1/2",
+            "-x, y, z+1/2",
+            "-y, -x, z",
+            "y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4b": {
+          "multiplicity": 4,
+          "letter": "b",
+          "coordinates": [
+            "x,x,z",
+            "-x,-x,z",
+            "-x,x,z+1/2",
+            "x,-x,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, -x, z",
+            "y, x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_2cm",
+      "crystal_system": "Tetragonal"
+    },
+    "36": {
+      "group_number": 36,
+      "wyckoff_positions": {
+        "8b": {
+          "multiplicity": 8,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z",
+            "y,-x,z",
+            "x,-y,z+1/2",
+            "-x,y,z+1/2",
+            "-y,-x,z+1/2",
+            "y,x,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "x, -y, z+1/2",
+            "-x, y, z+1/2",
+            "-y, -x, z+1/2",
+            "y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4cc",
+      "crystal_system": "Tetragonal"
+    },
+    "37": {
+      "group_number": 37,
+      "wyckoff_positions": {
+        "8g": {
+          "multiplicity": 8,
+          "letter": "g",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "y,-x,-z",
+            "-y,x,-z",
+            "-x,y,-z",
+            "x,-y,-z",
+            "-y,-x,z",
+            "y,x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "-y, -x, z",
+            "y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4f": {
+          "multiplicity": 4,
+          "letter": "f",
+          "coordinates": [
+            "x,x,z",
+            "-x,-x,z",
+            "x,-x,-z",
+            "-x,x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, z"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "x,0,1/2",
+            "-x,0,1/2",
+            "0,-x,1/2",
+            "0,x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,0",
+            "0,-x,0",
+            "0,x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, -x, z",
+            "y, x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z+1",
+            "-y, x, -z+1",
+            "-x, y, -z+1",
+            "x, -y, -z+1",
+            "-y, -x, z",
+            "y, x, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "-y, -x, z",
+            "y, x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-42m",
+      "crystal_system": "Tetragonal"
+    },
+    "38": {
+      "group_number": 38,
+      "wyckoff_positions": {
+        "8f": {
+          "multiplicity": 8,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "y,-x,-z",
+            "-y,x,-z",
+            "-x,y,-z+1/2",
+            "x,-y,-z+1/2",
+            "-y,-x,z+1/2",
+            "y,x,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z",
+            "-x, y, -z+1/2",
+            "x, -y, -z+1/2",
+            "-y, -x, z+1/2",
+            "y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z",
+            "0,0,-z+1/2",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "y, -x, -z",
+            "-x, y, -z+1/2",
+            "-y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "0,y,1/4",
+            "0,-y,1/4",
+            "y,0,3/4",
+            "-y,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, -z+1/2"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "x,0,1/4",
+            "-x,0,1/4",
+            "0,-x,3/4",
+            "0,x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1/2"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z+1/2"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-42c",
+      "crystal_system": "Tetragonal"
+    },
+    "39": {
+      "group_number": 39,
+      "wyckoff_positions": {
+        "16l": {
+          "multiplicity": 16,
+          "letter": "l",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z",
+            "y,-x,z",
+            "-x,y,-z",
+            "x,-y,-z",
+            "y,x,-z",
+            "-y,-x,-z",
+            "-x,-y,-z",
+            "x,y,-z",
+            "y,-x,-z",
+            "-y,x,-z",
+            "x,-y,z",
+            "-x,y,z",
+            "-y,-x,z",
+            "y,x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z",
+            "-y, -x, -z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z",
+            "-y, x, -z",
+            "x, -y, z",
+            "-x, y, z",
+            "-y, -x, z",
+            "y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "8k": {
+          "multiplicity": 8,
+          "letter": "k",
+          "coordinates": [
+            "x,0,z",
+            "-x,0,z",
+            "0,x,z",
+            "0,-x,z",
+            "-x,0,-z",
+            "x,0,-z",
+            "0,x,-z",
+            "0,-x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z",
+            "-y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, z"
+          ]
+        },
+        "8j": {
+          "multiplicity": 8,
+          "letter": "j",
+          "coordinates": [
+            "x,x,z",
+            "-x,-x,z",
+            "-x,x,z",
+            "x,-x,z",
+            "-x,x,-z",
+            "x,-x,-z",
+            "x,x,-z",
+            "-x,-x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z",
+            "-y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, z"
+          ]
+        },
+        "8i": {
+          "multiplicity": 8,
+          "letter": "i",
+          "coordinates": [
+            "x,y,1/2",
+            "-x,-y,1/2",
+            "-y,x,1/2",
+            "y,-x,1/2",
+            "-x,y,1/2",
+            "x,-y,1/2",
+            "y,x,1/2",
+            "-y,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z",
+            "-y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "8h": {
+          "multiplicity": 8,
+          "letter": "h",
+          "coordinates": [
+            "x,y,0",
+            "-x,-y,0",
+            "-y,x,0",
+            "y,-x,0",
+            "-x,y,0",
+            "x,-y,0",
+            "y,x,0",
+            "-y,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z",
+            "-y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "4g": {
+          "multiplicity": 4,
+          "letter": "g",
+          "coordinates": [
+            "x,0,1/2",
+            "-x,0,1/2",
+            "0,x,1/2",
+            "0,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1",
+            "x, y, -z+1",
+            "x, -y, z"
+          ]
+        },
+        "4f": {
+          "multiplicity": 4,
+          "letter": "f",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,0",
+            "0,x,0",
+            "0,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z",
+            "x, y, -z",
+            "x, -y, z"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "x,x,1/2",
+            "-x,-x,1/2",
+            "-x,x,1/2",
+            "x,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z+1",
+            "x, y, -z+1",
+            "y, x, z"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,x,0",
+            "-x,-x,0",
+            "-x,x,0",
+            "x,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z",
+            "x, y, -z",
+            "y, x, z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "x, -y, z",
+            "-x, y, z",
+            "-y, -x, z",
+            "y, x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z+1",
+            "x, -y, -z+1",
+            "y, x, -z+1",
+            "-y, -x, -z+1",
+            "-x, -y, -z+1",
+            "x, y, -z+1",
+            "y, -x, -z+1",
+            "-y, x, -z+1",
+            "x, -y, z",
+            "-x, y, z",
+            "-y, -x, z",
+            "y, x, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z",
+            "-y, -x, -z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z",
+            "-y, x, -z",
+            "x, -y, z",
+            "-x, y, z",
+            "-y, -x, z",
+            "y, x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4/mmm",
+      "crystal_system": "Tetragonal"
+    },
+    "40": {
+      "group_number": 40,
+      "wyckoff_positions": {
+        "16g": {
+          "multiplicity": 16,
+          "letter": "g",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z",
+            "y,-x,z",
+            "-x,y,-z+1/2",
+            "x,-y,-z+1/2",
+            "y,x,-z+1/2",
+            "-y,-x,-z+1/2",
+            "-x,-y,-z",
+            "x,y,-z",
+            "y,-x,-z",
+            "-y,x,-z",
+            "x,-y,z+1/2",
+            "-x,y,z+1/2",
+            "-y,-x,z+1/2",
+            "y,x,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z+1/2",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z",
+            "-y, x, -z",
+            "x, -y, z+1/2",
+            "-x, y, z+1/2",
+            "-y, -x, z+1/2",
+            "y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "8f": {
+          "multiplicity": 8,
+          "letter": "f",
+          "coordinates": [
+            "x,y,0",
+            "-x,-y,0",
+            "-y,x,0",
+            "y,-x,0",
+            "-x,y,1/2",
+            "x,-y,1/2",
+            "y,x,1/2",
+            "-y,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z+1/2",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "8e": {
+          "multiplicity": 8,
+          "letter": "e",
+          "coordinates": [
+            "x,0,1/4",
+            "-x,0,1/4",
+            "0,x,1/4",
+            "0,-x,1/4",
+            "-x,0,3/4",
+            "x,0,3/4",
+            "0,-x,3/4",
+            "0,x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1/2"
+          ]
+        },
+        "8d": {
+          "multiplicity": 8,
+          "letter": "d",
+          "coordinates": [
+            "x,x,1/4",
+            "-x,-x,1/4",
+            "-x,x,1/4",
+            "x,-x,1/4",
+            "-x,-x,3/4",
+            "x,x,3/4",
+            "x,-x,3/4",
+            "-x,x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z+1/2"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z+1/2",
+            "0,0,-z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2",
+            "-x, -y, -z",
+            "x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z",
+            "-y, x, -z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z",
+            "y, -x, z",
+            "-x, y, -z+1/2",
+            "x, -y, -z+1/2",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4/mcc",
+      "crystal_system": "Tetragonal"
+    },
+    "41": {
+      "group_number": 41,
+      "wyckoff_positions": {
+        "16i": {
+          "multiplicity": 16,
+          "letter": "i",
+          "coordinates": [
+            "x,y,z",
+            "-x,-y,z",
+            "-y,x,z+1/2",
+            "y,-x,z+1/2",
+            "-x,y,-z",
+            "x,-y,-z",
+            "y,x,-z+1/2",
+            "-y,-x,-z+1/2",
+            "-x,-y,-z",
+            "x,y,-z",
+            "y,-x,-z+1/2",
+            "-y,x,-z+1/2",
+            "x,-y,z",
+            "-x,y,z",
+            "-y,-x,z+1/2",
+            "y,x,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z+1/2",
+            "-y, x, -z+1/2",
+            "x, -y, z",
+            "-x, y, z",
+            "-y, -x, z+1/2",
+            "y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "8h": {
+          "multiplicity": 8,
+          "letter": "h",
+          "coordinates": [
+            "0,y,z",
+            "0,-y,z",
+            "-y,0,z+1/2",
+            "y,0,z+1/2",
+            "0,y,-z",
+            "0,-y,-z",
+            "y,0,-z+1/2",
+            "-y,0,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, y, z"
+          ]
+        },
+        "8g": {
+          "multiplicity": 8,
+          "letter": "g",
+          "coordinates": [
+            "x,y,0",
+            "-x,-y,0",
+            "-y,x,1/2",
+            "y,-x,1/2",
+            "-x,y,0",
+            "x,-y,0",
+            "y,x,1/2",
+            "-y,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2",
+            "-x, y, -z",
+            "x, -y, -z",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "8f": {
+          "multiplicity": 8,
+          "letter": "f",
+          "coordinates": [
+            "x,x,1/4",
+            "-x,-x,1/4",
+            "-x,x,3/4",
+            "x,-x,3/4",
+            "-x,-x,3/4",
+            "x,x,3/4",
+            "x,-x,1/4",
+            "-x,x,1/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2",
+            "-x, -y, -z",
+            "x, y, -z",
+            "y, -x, -z+1/2",
+            "-y, x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "y, x, -z+1/2"
+          ]
+        },
+        "4e": {
+          "multiplicity": 4,
+          "letter": "e",
+          "coordinates": [
+            "x,0,1/2",
+            "-x,0,1/2",
+            "0,x,0",
+            "0,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z+1",
+            "x, y, -z+1",
+            "x, -y, z"
+          ]
+        },
+        "4d": {
+          "multiplicity": 4,
+          "letter": "d",
+          "coordinates": [
+            "x,0,0",
+            "-x,0,0",
+            "0,x,1/2",
+            "0,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z",
+            "-y, x, z+1/2",
+            "y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, -y, -z",
+            "x, y, -z",
+            "x, -y, z"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z",
+            "0,0,z+1/2",
+            "0,0,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2",
+            "-x, y, -z",
+            "y, x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "x, -y, z",
+            "-x, y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "y, x, -z+1/2",
+            "-y, -x, -z+1/2",
+            "y, -x, -z+1/2",
+            "-y, x, -z+1/2",
+            "x, -y, z",
+            "-x, y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "-x, y, -z",
+            "x, -y, -z",
+            "-x, -y, -z",
+            "x, y, -z",
+            "x, -y, z",
+            "-x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p4_2/mmc",
+      "crystal_system": "Tetragonal"
+    },
+    "42": {
+      "group_number": 42,
+      "wyckoff_positions": {
+        "3b": {
+          "multiplicity": 3,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p3",
+      "crystal_system": "Trigonal"
+    },
+    "43": {
+      "group_number": 43,
+      "wyckoff_positions": {
+        "3a": {
+          "multiplicity": 3,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+1/3",
+            "-x+y,-x,z+2/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p3_1",
+      "crystal_system": "Trigonal"
+    },
+    "44": {
+      "group_number": 44,
+      "wyckoff_positions": {
+        "3a": {
+          "multiplicity": 3,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+2/3",
+            "-x+y,-x,z+1/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p3_2",
+      "crystal_system": "Trigonal"
+    },
+    "45": {
+      "group_number": 45,
+      "wyckoff_positions": {
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,-z",
+            "y,-x+y,-z",
+            "x-y,x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, -z+1",
+            "y, -x+y, -z+1",
+            "x-y, x, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-3",
+      "crystal_system": "Trigonal"
+    },
+    "46": {
+      "group_number": 46,
+      "wyckoff_positions": {
+        "6f": {
+          "multiplicity": 6,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-y,-x,-z",
+            "-x+y,y,-z",
+            "x,x-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "3e": {
+          "multiplicity": 3,
+          "letter": "e",
+          "coordinates": [
+            "x,-x,1/2",
+            "x,2x,1/2",
+            "-2x,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+1"
+          ]
+        },
+        "3d": {
+          "multiplicity": 3,
+          "letter": "d",
+          "coordinates": [
+            "x,-x,0",
+            "x,2x,0",
+            "-2x,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z+1",
+            "-x+y, y, -z+1",
+            "x, x-y, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p312",
+      "crystal_system": "Trigonal"
+    },
+    "47": {
+      "group_number": 47,
+      "wyckoff_positions": {
+        "6c": {
+          "multiplicity": 6,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+1/3",
+            "-x+y,-x,z+2/3",
+            "-y,-x,-z+2/3",
+            "-x+y,y,-z+1/3",
+            "x,x-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-y, -x, -z+2/3",
+            "-x+y, y, -z+1/3",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "3b": {
+          "multiplicity": 3,
+          "letter": "b",
+          "coordinates": [
+            "x,-x,5/6",
+            "x,2x,1/6",
+            "-2x,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+5/3"
+          ]
+        },
+        "3a": {
+          "multiplicity": 3,
+          "letter": "a",
+          "coordinates": [
+            "x,-x,1/3",
+            "x,2x,2/3",
+            "-2x,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+2/3"
+          ]
+        }
+      },
+      "hermann_mauguin": "p3_112",
+      "crystal_system": "Trigonal"
+    },
+    "48": {
+      "group_number": 48,
+      "wyckoff_positions": {
+        "6c": {
+          "multiplicity": 6,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+2/3",
+            "-x+y,-x,z+1/3",
+            "-y,-x,-z+1/3",
+            "-x+y,y,-z+2/3",
+            "x,x-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-y, -x, -z+1/3",
+            "-x+y, y, -z+2/3",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "3b": {
+          "multiplicity": 3,
+          "letter": "b",
+          "coordinates": [
+            "x,-x,1/6",
+            "x,2x,5/6",
+            "-2x,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+1/3"
+          ]
+        },
+        "3a": {
+          "multiplicity": 3,
+          "letter": "a",
+          "coordinates": [
+            "x,-x,2/3",
+            "x,2x,1/3",
+            "-2x,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+4/3"
+          ]
+        }
+      },
+      "hermann_mauguin": "p3_212",
+      "crystal_system": "Trigonal"
+    },
+    "49": {
+      "group_number": 49,
+      "wyckoff_positions": {
+        "6c": {
+          "multiplicity": 6,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-y,-x,z",
+            "-x+y,y,z",
+            "x,x-y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "3b": {
+          "multiplicity": 3,
+          "letter": "b",
+          "coordinates": [
+            "x,-x,z",
+            "x,2x,z",
+            "-2x,-x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p3m1",
+      "crystal_system": "Trigonal"
+    },
+    "50": {
+      "group_number": 50,
+      "wyckoff_positions": {
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-y,-x,z+1/2",
+            "-x+y,y,z+1/2",
+            "x,x-y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z+1/2",
+            "-x+y, y, z+1/2",
+            "x, x-y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p3c1",
+      "crystal_system": "Trigonal"
+    },
+    "51": {
+      "group_number": 51,
+      "wyckoff_positions": {
+        "12g": {
+          "multiplicity": 12,
+          "letter": "g",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-y,-x,-z",
+            "-x+y,y,-z",
+            "x,x-y,-z",
+            "-x,-y,-z",
+            "y,-x+y,-z",
+            "x-y,x,-z",
+            "y,x,z",
+            "x-y,-y,z",
+            "-x,-x+y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6f": {
+          "multiplicity": 6,
+          "letter": "f",
+          "coordinates": [
+            "x,0,z",
+            "0,x,z",
+            "-x,-x,z",
+            "0,-x,-z",
+            "-x,0,-z",
+            "x,x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, z"
+          ]
+        },
+        "6e": {
+          "multiplicity": 6,
+          "letter": "e",
+          "coordinates": [
+            "x,-x,1/2",
+            "x,2x,1/2",
+            "-2x,-x,1/2",
+            "-x,x,1/2",
+            "-x,-2x,1/2",
+            "2x,x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+1"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,-x,0",
+            "x,2x,0",
+            "-2x,-x,0",
+            "-x,x,0",
+            "-x,-2x,0",
+            "2x,x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z+1",
+            "-x+y, y, -z+1",
+            "x, x-y, -z+1",
+            "-x, -y, -z+1",
+            "y, -x+y, -z+1",
+            "x-y, x, -z+1",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-31m",
+      "crystal_system": "Trigonal"
+    },
+    "52": {
+      "group_number": 52,
+      "wyckoff_positions": {
+        "12e": {
+          "multiplicity": 12,
+          "letter": "e",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-y,-x,-z+1/2",
+            "-x+y,y,-z+1/2",
+            "x,x-y,-z+1/2",
+            "-x,-y,-z",
+            "y,-x+y,-z",
+            "x-y,x,-z",
+            "y,x,z+1/2",
+            "x-y,-y,z+1/2",
+            "-x,-x+y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "y, x, z+1/2",
+            "x-y, -y, z+1/2",
+            "-x, -x+y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,-x,1/4",
+            "x,2x,1/4",
+            "-2x,-x,1/4",
+            "-x,x,3/4",
+            "-x,-2x,3/4",
+            "2x,x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+1/2"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z+1/2",
+            "0,0,-z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, -x, -z+1/2",
+            "-x, -y, -z",
+            "y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-31c",
+      "crystal_system": "Trigonal"
+    },
+    "53": {
+      "group_number": 53,
+      "wyckoff_positions": {
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z",
+            "y,-x+y,z",
+            "x-y,x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6",
+      "crystal_system": "Hexagonal"
+    },
+    "54": {
+      "group_number": 54,
+      "wyckoff_positions": {
+        "6a": {
+          "multiplicity": 6,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+1/3",
+            "-x+y,-x,z+2/3",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+5/6",
+            "x-y,x,z+1/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+5/6",
+            "x-y, x, z+1/6"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_1",
+      "crystal_system": "Hexagonal"
+    },
+    "55": {
+      "group_number": 55,
+      "wyckoff_positions": {
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+2/3",
+            "-x+y,-x,z+1/3",
+            "-x,-y,z",
+            "y,-x+y,z+2/3",
+            "x-y,x,z+1/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z",
+            "y, -x+y, z+2/3",
+            "x-y, x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "3a": {
+          "multiplicity": 3,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+2/3",
+            "0,0,z+1/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_2",
+      "crystal_system": "Hexagonal"
+    },
+    "56": {
+      "group_number": 56,
+      "wyckoff_positions": {
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+1/2",
+            "x-y,x,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_3",
+      "crystal_system": "Hexagonal"
+    },
+    "57": {
+      "group_number": 57,
+      "wyckoff_positions": {
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+1/3",
+            "-x+y,-x,z+2/3",
+            "-x,-y,z",
+            "y,-x+y,z+1/3",
+            "x-y,x,z+2/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z",
+            "y, -x+y, z+1/3",
+            "x-y, x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "3a": {
+          "multiplicity": 3,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/3",
+            "0,0,z+2/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_4",
+      "crystal_system": "Hexagonal"
+    },
+    "58": {
+      "group_number": 58,
+      "wyckoff_positions": {
+        "6a": {
+          "multiplicity": 6,
+          "letter": "a",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+2/3",
+            "-x+y,-x,z+1/3",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+1/6",
+            "x-y,x,z+5/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/6",
+            "x-y, x, z+5/6"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_5",
+      "crystal_system": "Hexagonal"
+    },
+    "59": {
+      "group_number": 59,
+      "wyckoff_positions": {
+        "6f": {
+          "multiplicity": 6,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "x,y,-z",
+            "-y,x-y,-z",
+            "-x+y,-x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "3e": {
+          "multiplicity": 3,
+          "letter": "e",
+          "coordinates": [
+            "x,y,1/2",
+            "-y,x-y,1/2",
+            "-x+y,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "3d": {
+          "multiplicity": 3,
+          "letter": "d",
+          "coordinates": [
+            "x,y,0",
+            "-y,x-y,0",
+            "-x+y,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z+1",
+            "-y, x-y, -z+1",
+            "-x+y, -x, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-6",
+      "crystal_system": "Hexagonal"
+    },
+    "60": {
+      "group_number": 60,
+      "wyckoff_positions": {
+        "12f": {
+          "multiplicity": 12,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z",
+            "y,-x+y,z",
+            "x-y,x,z",
+            "-x,-y,-z",
+            "y,-x+y,-z",
+            "x-y,x,-z",
+            "x,y,-z",
+            "-y,x-y,-z",
+            "-x+y,-x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6e": {
+          "multiplicity": 6,
+          "letter": "e",
+          "coordinates": [
+            "x,y,1/2",
+            "-y,x-y,1/2",
+            "-x+y,-x,1/2",
+            "-x,-y,1/2",
+            "y,-x+y,1/2",
+            "x-y,x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,y,0",
+            "-y,x-y,0",
+            "-x+y,-x,0",
+            "-x,-y,0",
+            "y,-x+y,0",
+            "x-y,x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-x, -y, -z+1",
+            "y, -x+y, -z+1",
+            "x-y, x, -z+1",
+            "x, y, -z+1",
+            "-y, x-y, -z+1",
+            "-x+y, -x, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6/m",
+      "crystal_system": "Hexagonal"
+    },
+    "61": {
+      "group_number": 61,
+      "wyckoff_positions": {
+        "12e": {
+          "multiplicity": 12,
+          "letter": "e",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+1/2",
+            "x-y,x,z+1/2",
+            "-x,-y,-z",
+            "y,-x+y,-z",
+            "x-y,x,-z",
+            "x,y,-z+1/2",
+            "-y,x-y,-z+1/2",
+            "-x+y,-x,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z+1/2",
+            "-y, x-y, -z+1/2",
+            "-x+y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,y,1/4",
+            "-y,x-y,1/4",
+            "-x+y,-x,1/4",
+            "-x,-y,3/4",
+            "y,-x+y,3/4",
+            "x-y,x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1/2"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2",
+            "0,0,-z",
+            "0,0,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "-x, -y, -z",
+            "x, y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z+1/2",
+            "-y, x-y, -z+1/2",
+            "-x+y, -x, -z+1/2"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_3/m",
+      "crystal_system": "Hexagonal"
+    },
+    "62": {
+      "group_number": 62,
+      "wyckoff_positions": {
+        "12h": {
+          "multiplicity": 12,
+          "letter": "h",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z",
+            "y,-x+y,z",
+            "x-y,x,z",
+            "y,x,-z",
+            "x-y,-y,-z",
+            "-x,-x+y,-z",
+            "-y,-x,-z",
+            "-x+y,y,-z",
+            "x,x-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6g": {
+          "multiplicity": 6,
+          "letter": "g",
+          "coordinates": [
+            "x,-x,1/2",
+            "x,2x,1/2",
+            "-2x,-x,1/2",
+            "-x,x,1/2",
+            "-x,-2x,1/2",
+            "2x,x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+1"
+          ]
+        },
+        "6f": {
+          "multiplicity": 6,
+          "letter": "f",
+          "coordinates": [
+            "x,-x,0",
+            "x,2x,0",
+            "-2x,-x,0",
+            "-x,x,0",
+            "-x,-2x,0",
+            "2x,x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z"
+          ]
+        },
+        "6e": {
+          "multiplicity": 6,
+          "letter": "e",
+          "coordinates": [
+            "x,0,1/2",
+            "0,x,1/2",
+            "-x,-x,1/2",
+            "-x,0,1/2",
+            "0,-x,1/2",
+            "x,x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z+1"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,0,0",
+            "0,x,0",
+            "-x,-x,0",
+            "-x,0,0",
+            "0,-x,0",
+            "x,x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z+1",
+            "x-y, -y, -z+1",
+            "-x, -x+y, -z+1",
+            "-y, -x, -z+1",
+            "-x+y, y, -z+1",
+            "x, x-y, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p622",
+      "crystal_system": "Hexagonal"
+    },
+    "63": {
+      "group_number": 63,
+      "wyckoff_positions": {
+        "12c": {
+          "multiplicity": 12,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+1/3",
+            "-x+y,-x,z+2/3",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+5/6",
+            "x-y,x,z+1/6",
+            "y,x,-z+1/3",
+            "x-y,-y,-z",
+            "-x,-x+y,-z+2/3",
+            "-y,-x,-z+5/6",
+            "-x+y,y,-z+1/2",
+            "x,x-y,-z+1/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+5/6",
+            "x-y, x, z+1/6",
+            "y, x, -z+1/3",
+            "x-y, -y, -z",
+            "-x, -x+y, -z+2/3",
+            "-y, -x, -z+5/6",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/6"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,2x,1/4",
+            "-2x,-x,7/12",
+            "x,-x,11/12",
+            "-x,-2x,3/4",
+            "2x,x,1/12",
+            "-x,x,5/12"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+5/6",
+            "x-y, x, z+1/6"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z+1/2"
+          ]
+        },
+        "6a": {
+          "multiplicity": 6,
+          "letter": "a",
+          "coordinates": [
+            "x,0,0",
+            "0,x,1/3",
+            "-x,-x,2/3",
+            "-x,0,1/2",
+            "0,-x,5/6",
+            "x,x,1/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+5/6",
+            "x-y, x, z+1/6"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_122",
+      "crystal_system": "Hexagonal"
+    },
+    "64": {
+      "group_number": 64,
+      "wyckoff_positions": {
+        "12h": {
+          "multiplicity": 12,
+          "letter": "h",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+2/3",
+            "-x+y,-x,z+1/3",
+            "-x,-y,z",
+            "y,-x+y,z+2/3",
+            "x-y,x,z+1/3",
+            "y,x,-z+2/3",
+            "x-y,-y,-z",
+            "-x,-x+y,-z+1/3",
+            "-y,-x,-z+2/3",
+            "-x+y,y,-z",
+            "x,x-y,-z+1/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z",
+            "y, -x+y, z+2/3",
+            "x-y, x, z+1/3",
+            "y, x, -z+2/3",
+            "x-y, -y, -z",
+            "-x, -x+y, -z+1/3",
+            "-y, -x, -z+2/3",
+            "-x+y, y, -z",
+            "x, x-y, -z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6g": {
+          "multiplicity": 6,
+          "letter": "g",
+          "coordinates": [
+            "x,2x,1/2",
+            "-2x,-x,1/6",
+            "x,-x,5/6",
+            "-x,-2x,1/2",
+            "2x,x,1/6",
+            "-x,x,5/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z",
+            "y, -x+y, z+2/3",
+            "x-y, x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z+1"
+          ]
+        },
+        "6f": {
+          "multiplicity": 6,
+          "letter": "f",
+          "coordinates": [
+            "x,2x,0",
+            "-2x,-x,2/3",
+            "x,-x,1/3",
+            "-x,-2x,0",
+            "2x,x,2/3",
+            "-x,x,1/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z",
+            "y, -x+y, z+2/3",
+            "x-y, x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z"
+          ]
+        },
+        "6e": {
+          "multiplicity": 6,
+          "letter": "e",
+          "coordinates": [
+            "x,0,1/2",
+            "0,x,1/6",
+            "-x,-x,5/6",
+            "-x,0,1/2",
+            "0,-x,1/6",
+            "x,x,5/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z",
+            "y, -x+y, z+2/3",
+            "x-y, x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z+1"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,0,0",
+            "0,x,2/3",
+            "-x,-x,1/3",
+            "-x,0,0",
+            "0,-x,2/3",
+            "x,x,1/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z",
+            "y, -x+y, z+2/3",
+            "x-y, x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z"
+          ]
+        },
+        "6c": {
+          "multiplicity": 6,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+2/3",
+            "0,0,z+1/3",
+            "0,0,-z+2/3",
+            "0,0,-z",
+            "0,0,-z+1/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "y, x, -z+2/3",
+            "x-y, -y, -z",
+            "-x, -x+y, -z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "3b": {
+          "multiplicity": 3,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2",
+            "0,0,1/6",
+            "0,0,5/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "x-y, -y, -z+1",
+            "-x+y, y, -z+1"
+          ]
+        },
+        "3a": {
+          "multiplicity": 3,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,2/3",
+            "0,0,1/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "x-y, -y, -z",
+            "-x+y, y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_222",
+      "crystal_system": "Hexagonal"
+    },
+    "65": {
+      "group_number": 65,
+      "wyckoff_positions": {
+        "12f": {
+          "multiplicity": 12,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+1/2",
+            "x-y,x,z+1/2",
+            "y,x,-z",
+            "x-y,-y,-z",
+            "-x,-x+y,-z",
+            "-y,-x,-z+1/2",
+            "-x+y,y,-z+1/2",
+            "x,x-y,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6e": {
+          "multiplicity": 6,
+          "letter": "e",
+          "coordinates": [
+            "x,2x,1/4",
+            "-2x,-x,1/4",
+            "x,-x,1/4",
+            "-x,-2x,3/4",
+            "2x,x,3/4",
+            "-x,x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z+1/2"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,0,0",
+            "0,x,0",
+            "-x,-x,0",
+            "-x,0,1/2",
+            "0,-x,1/2",
+            "x,x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2",
+            "0,0,-z",
+            "0,0,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "y, x, -z",
+            "-y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_322",
+      "crystal_system": "Hexagonal"
+    },
+    "66": {
+      "group_number": 66,
+      "wyckoff_positions": {
+        "12h": {
+          "multiplicity": 12,
+          "letter": "h",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+1/3",
+            "-x+y,-x,z+2/3",
+            "-x,-y,z",
+            "y,-x+y,z+1/3",
+            "x-y,x,z+2/3",
+            "y,x,-z+1/3",
+            "x-y,-y,-z",
+            "-x,-x+y,-z+2/3",
+            "-y,-x,-z+1/3",
+            "-x+y,y,-z",
+            "x,x-y,-z+2/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z",
+            "y, -x+y, z+1/3",
+            "x-y, x, z+2/3",
+            "y, x, -z+1/3",
+            "x-y, -y, -z",
+            "-x, -x+y, -z+2/3",
+            "-y, -x, -z+1/3",
+            "-x+y, y, -z",
+            "x, x-y, -z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6g": {
+          "multiplicity": 6,
+          "letter": "g",
+          "coordinates": [
+            "x,2x,1/2",
+            "-2x,-x,5/6",
+            "x,-x,1/6",
+            "-x,-2x,1/2",
+            "2x,x,5/6",
+            "-x,x,1/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z",
+            "y, -x+y, z+1/3",
+            "x-y, x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z+1"
+          ]
+        },
+        "6f": {
+          "multiplicity": 6,
+          "letter": "f",
+          "coordinates": [
+            "x,2x,0",
+            "-2x,-x,1/3",
+            "x,-x,2/3",
+            "-x,-2x,0",
+            "2x,x,1/3",
+            "-x,x,2/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z",
+            "y, -x+y, z+1/3",
+            "x-y, x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z"
+          ]
+        },
+        "6e": {
+          "multiplicity": 6,
+          "letter": "e",
+          "coordinates": [
+            "x,0,1/2",
+            "0,x,5/6",
+            "-x,-x,1/6",
+            "-x,0,1/2",
+            "0,-x,5/6",
+            "x,x,1/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z",
+            "y, -x+y, z+1/3",
+            "x-y, x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z+1"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,0,0",
+            "0,x,1/3",
+            "-x,-x,2/3",
+            "-x,0,0",
+            "0,-x,1/3",
+            "x,x,2/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "-x, -y, z",
+            "y, -x+y, z+1/3",
+            "x-y, x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z"
+          ]
+        },
+        "6c": {
+          "multiplicity": 6,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/3",
+            "0,0,z+2/3",
+            "0,0,-z+1/3",
+            "0,0,-z",
+            "0,0,-z+2/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3",
+            "y, x, -z+1/3",
+            "x-y, -y, -z",
+            "-x, -x+y, -z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z"
+          ]
+        },
+        "3b": {
+          "multiplicity": 3,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2",
+            "0,0,5/6",
+            "0,0,1/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "x-y, -y, -z+1",
+            "-x+y, y, -z+1"
+          ]
+        },
+        "3a": {
+          "multiplicity": 3,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/3",
+            "0,0,2/3"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+1/3",
+            "-x+y, -x, z+2/3"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x, -y, z",
+            "x-y, -y, -z",
+            "-x+y, y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_422",
+      "crystal_system": "Hexagonal"
+    },
+    "67": {
+      "group_number": 67,
+      "wyckoff_positions": {
+        "12c": {
+          "multiplicity": 12,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z+2/3",
+            "-x+y,-x,z+1/3",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+1/6",
+            "x-y,x,z+5/6",
+            "y,x,-z+2/3",
+            "x-y,-y,-z",
+            "-x,-x+y,-z+1/3",
+            "-y,-x,-z+1/6",
+            "-x+y,y,-z+1/2",
+            "x,x-y,-z+5/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/6",
+            "x-y, x, z+5/6",
+            "y, x, -z+2/3",
+            "x-y, -y, -z",
+            "-x, -x+y, -z+1/3",
+            "-y, -x, -z+1/6",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+5/6"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,2x,3/4",
+            "-2x,-x,5/12",
+            "x,-x,1/12",
+            "-x,-2x,1/4",
+            "2x,x,11/12",
+            "-x,x,7/12"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/6",
+            "x-y, x, z+5/6"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z+3/2"
+          ]
+        },
+        "6a": {
+          "multiplicity": 6,
+          "letter": "a",
+          "coordinates": [
+            "x,0,0",
+            "0,x,2/3",
+            "-x,-x,1/3",
+            "-x,0,1/2",
+            "0,-x,1/6",
+            "x,x,5/6"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z+2/3",
+            "-x+y, -x, z+1/3",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/6",
+            "x-y, x, z+5/6"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_522",
+      "crystal_system": "Hexagonal"
+    },
+    "68": {
+      "group_number": 68,
+      "wyckoff_positions": {
+        "12d": {
+          "multiplicity": 12,
+          "letter": "d",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z",
+            "y,-x+y,z",
+            "x-y,x,z",
+            "-y,-x,z",
+            "-x+y,y,z",
+            "x,x-y,z",
+            "y,x,z",
+            "x-y,-y,z",
+            "-x,-x+y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6c": {
+          "multiplicity": 6,
+          "letter": "c",
+          "coordinates": [
+            "x,-x,z",
+            "x,2x,z",
+            "-2x,-x,z",
+            "-x,x,z",
+            "-x,-2x,z",
+            "2x,x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, z"
+          ]
+        },
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,0,z",
+            "0,x,z",
+            "-x,-x,z",
+            "-x,0,z",
+            "0,-x,z",
+            "x,x,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6mm",
+      "crystal_system": "Hexagonal"
+    },
+    "69": {
+      "group_number": 69,
+      "wyckoff_positions": {
+        "12b": {
+          "multiplicity": 12,
+          "letter": "b",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z",
+            "y,-x+y,z",
+            "x-y,x,z",
+            "-y,-x,z+1/2",
+            "-x+y,y,z+1/2",
+            "x,x-y,z+1/2",
+            "y,x,z+1/2",
+            "x-y,-y,z+1/2",
+            "-x,-x+y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-y, -x, z+1/2",
+            "-x+y, y, z+1/2",
+            "x, x-y, z+1/2",
+            "y, x, z+1/2",
+            "x-y, -y, z+1/2",
+            "-x, -x+y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6cc",
+      "crystal_system": "Hexagonal"
+    },
+    "70": {
+      "group_number": 70,
+      "wyckoff_positions": {
+        "12c": {
+          "multiplicity": 12,
+          "letter": "c",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+1/2",
+            "x-y,x,z+1/2",
+            "-y,-x,z",
+            "-x+y,y,z",
+            "x,x-y,z",
+            "y,x,z+1/2",
+            "x-y,-y,z+1/2",
+            "-x,-x+y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "y, x, z+1/2",
+            "x-y, -y, z+1/2",
+            "-x, -x+y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6b": {
+          "multiplicity": 6,
+          "letter": "b",
+          "coordinates": [
+            "x,-x,z",
+            "x,2x,z",
+            "-2x,-x,z",
+            "-x,x,z+1/2",
+            "-x,-2x,z+1/2",
+            "2x,x,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_3mc",
+      "crystal_system": "Hexagonal"
+    },
+    "71": {
+      "group_number": 71,
+      "wyckoff_positions": {
+        "12i": {
+          "multiplicity": 12,
+          "letter": "i",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "x,y,-z",
+            "-y,x-y,-z",
+            "-x+y,-x,-z",
+            "-y,-x,z",
+            "-x+y,y,z",
+            "x,x-y,z",
+            "-y,-x,-z",
+            "-x+y,y,-z",
+            "x,x-y,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6h": {
+          "multiplicity": 6,
+          "letter": "h",
+          "coordinates": [
+            "x,-x,z",
+            "x,2x,z",
+            "-2x,-x,z",
+            "x,-x,-z",
+            "x,2x,-z",
+            "-2x,-x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, z"
+          ]
+        },
+        "6g": {
+          "multiplicity": 6,
+          "letter": "g",
+          "coordinates": [
+            "x,y,1/2",
+            "-y,x-y,1/2",
+            "-x+y,-x,1/2",
+            "-y,-x,1/2",
+            "-x+y,y,1/2",
+            "x,x-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "6f": {
+          "multiplicity": 6,
+          "letter": "f",
+          "coordinates": [
+            "x,y,0",
+            "-y,x-y,0",
+            "-x+y,-x,0",
+            "-y,-x,0",
+            "-x+y,y,0",
+            "x,x-y,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "3e": {
+          "multiplicity": 3,
+          "letter": "e",
+          "coordinates": [
+            "x,-x,1/2",
+            "x,2x,1/2",
+            "-2x,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1",
+            "-y, -x, z",
+            "-y, -x, -z+1"
+          ]
+        },
+        "3d": {
+          "multiplicity": 3,
+          "letter": "d",
+          "coordinates": [
+            "x,-x,0",
+            "x,2x,0",
+            "-2x,-x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z",
+            "-y, -x, z",
+            "-y, -x, -z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z+1",
+            "-y, x-y, -z+1",
+            "-x+y, -x, -z+1",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "-y, -x, -z+1",
+            "-x+y, y, -z+1",
+            "x, x-y, -z+1"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-6m2",
+      "crystal_system": "Hexagonal"
+    },
+    "72": {
+      "group_number": 72,
+      "wyckoff_positions": {
+        "12f": {
+          "multiplicity": 12,
+          "letter": "f",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "x,y,-z",
+            "-y,x-y,-z",
+            "-x+y,-x,-z",
+            "-y,-x,z+1/2",
+            "-x+y,y,z+1/2",
+            "x,x-y,z+1/2",
+            "-y,-x,-z+1/2",
+            "-x+y,y,-z+1/2",
+            "x,x-y,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z",
+            "-y, -x, z+1/2",
+            "-x+y, y, z+1/2",
+            "x, x-y, z+1/2",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "6e": {
+          "multiplicity": 6,
+          "letter": "e",
+          "coordinates": [
+            "x,y,0",
+            "-y,x-y,0",
+            "-x+y,-x,0",
+            "-y,-x,1/2",
+            "-x+y,y,1/2",
+            "x,x-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z+1/2",
+            "-x+y, y, z+1/2",
+            "x, x-y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,-x,1/4",
+            "x,2x,1/4",
+            "-2x,-x,1/4",
+            "x,-x,3/4",
+            "x,2x,3/4",
+            "-2x,-x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, -x, -z+1/2"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z",
+            "0,0,z+1/2",
+            "0,0,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, y, -z",
+            "-y, -x, z+1/2",
+            "-y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "x, y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ]
+        }
+      },
+      "hermann_mauguin": "p-6c2",
+      "crystal_system": "Hexagonal"
+    },
+    "73": {
+      "group_number": 73,
+      "wyckoff_positions": {
+        "24l": {
+          "multiplicity": 24,
+          "letter": "l",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z",
+            "y,-x+y,z",
+            "x-y,x,z",
+            "y,x,-z",
+            "x-y,-y,-z",
+            "-x,-x+y,-z",
+            "-y,-x,-z",
+            "-x+y,y,-z",
+            "x,x-y,-z",
+            "-x,-y,-z",
+            "y,-x+y,-z",
+            "x-y,x,-z",
+            "x,y,-z",
+            "-y,x-y,-z",
+            "-x+y,-x,-z",
+            "-y,-x,z",
+            "-x+y,y,z",
+            "x,x-y,z",
+            "y,x,z",
+            "x-y,-y,z",
+            "-x,-x+y,z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "12k": {
+          "multiplicity": 12,
+          "letter": "k",
+          "coordinates": [
+            "x,y,1/2",
+            "-y,x-y,1/2",
+            "-x+y,-x,1/2",
+            "-x,-y,1/2",
+            "y,-x+y,1/2",
+            "x-y,x,1/2",
+            "y,x,1/2",
+            "x-y,-y,1/2",
+            "-x,-x+y,1/2",
+            "-y,-x,1/2",
+            "-x+y,y,1/2",
+            "x,x-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1"
+          ]
+        },
+        "12j": {
+          "multiplicity": 12,
+          "letter": "j",
+          "coordinates": [
+            "x,y,0",
+            "-y,x-y,0",
+            "-x+y,-x,0",
+            "-x,-y,0",
+            "y,-x+y,0",
+            "x-y,x,0",
+            "y,x,0",
+            "x-y,-y,0",
+            "-x,-x+y,0",
+            "-y,-x,0",
+            "-x+y,y,0",
+            "x,x-y,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "12i": {
+          "multiplicity": 12,
+          "letter": "i",
+          "coordinates": [
+            "x,2x,z",
+            "-2x,-x,z",
+            "x,-x,z",
+            "-x,-2x,z",
+            "2x,x,z",
+            "-x,x,z",
+            "2x,x,-z",
+            "-x,-2x,-z",
+            "-x,x,-z",
+            "-2x,-x,-z",
+            "x,2x,-z",
+            "x,-x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, z"
+          ]
+        },
+        "12h": {
+          "multiplicity": 12,
+          "letter": "h",
+          "coordinates": [
+            "x,0,z",
+            "0,x,z",
+            "-x,-x,z",
+            "-x,0,z",
+            "0,-x,z",
+            "x,x,z",
+            "0,x,-z",
+            "x,0,-z",
+            "-x,-x,-z",
+            "0,-x,-z",
+            "-x,0,-z",
+            "x,x,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, z"
+          ]
+        },
+        "6g": {
+          "multiplicity": 6,
+          "letter": "g",
+          "coordinates": [
+            "x,2x,1/2",
+            "-2x,-x,1/2",
+            "x,-x,1/2",
+            "-x,-2x,1/2",
+            "2x,x,1/2",
+            "-x,x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z+1",
+            "x, y, -z+1",
+            "-x+y, y, z"
+          ]
+        },
+        "6f": {
+          "multiplicity": 6,
+          "letter": "f",
+          "coordinates": [
+            "x,2x,0",
+            "-2x,-x,0",
+            "x,-x,0",
+            "-x,-2x,0",
+            "2x,x,0",
+            "-x,x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z",
+            "x, y, -z",
+            "-x+y, y, z"
+          ]
+        },
+        "6e": {
+          "multiplicity": 6,
+          "letter": "e",
+          "coordinates": [
+            "x,0,1/2",
+            "0,x,1/2",
+            "-x,-x,1/2",
+            "-x,0,1/2",
+            "0,-x,1/2",
+            "x,x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z+1",
+            "x, y, -z+1",
+            "x-y, -y, z"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,0,0",
+            "0,x,0",
+            "-x,-x,0",
+            "-x,0,0",
+            "0,-x,0",
+            "x,x,0"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z",
+            "x, y, -z",
+            "x-y, -y, z"
+          ]
+        },
+        "2c": {
+          "multiplicity": 2,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z"
+          ],
+          "generators": [
+            "x, y, z",
+            "y, x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ]
+        },
+        "1b": {
+          "multiplicity": 1,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z+1",
+            "x-y, -y, -z+1",
+            "-x, -x+y, -z+1",
+            "-y, -x, -z+1",
+            "-x+y, y, -z+1",
+            "x, x-y, -z+1",
+            "-x, -y, -z+1",
+            "y, -x+y, -z+1",
+            "x-y, x, -z+1",
+            "x, y, -z+1",
+            "-y, x-y, -z+1",
+            "-x+y, -x, -z+1",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ]
+        },
+        "1a": {
+          "multiplicity": 1,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0"
+          ],
+          "generators": [
+            "x, y, z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z",
+            "-x+y, y, -z",
+            "x, x-y, -z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "y, x, z",
+            "x-y, -y, z",
+            "-x, -x+y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6/mmm",
+      "crystal_system": "Hexagonal"
+    },
+    "74": {
+      "group_number": 74,
+      "wyckoff_positions": {
+        "24g": {
+          "multiplicity": 24,
+          "letter": "g",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z",
+            "y,-x+y,z",
+            "x-y,x,z",
+            "y,x,-z+1/2",
+            "x-y,-y,-z+1/2",
+            "-x,-x+y,-z+1/2",
+            "-y,-x,-z+1/2",
+            "-x+y,y,-z+1/2",
+            "x,x-y,-z+1/2",
+            "-x,-y,-z",
+            "y,-x+y,-z",
+            "x-y,x,-z",
+            "x,y,-z",
+            "-y,x-y,-z",
+            "-x+y,-x,-z",
+            "-y,-x,z+1/2",
+            "-x+y,y,z+1/2",
+            "x,x-y,z+1/2",
+            "y,x,z+1/2",
+            "x-y,-y,z+1/2",
+            "-x,-x+y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z+1/2",
+            "x-y, -y, -z+1/2",
+            "-x, -x+y, -z+1/2",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z",
+            "-y, -x, z+1/2",
+            "-x+y, y, z+1/2",
+            "x, x-y, z+1/2",
+            "y, x, z+1/2",
+            "x-y, -y, z+1/2",
+            "-x, -x+y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "12f": {
+          "multiplicity": 12,
+          "letter": "f",
+          "coordinates": [
+            "x,y,0",
+            "-y,x-y,0",
+            "-x+y,-x,0",
+            "-x,-y,0",
+            "y,-x+y,0",
+            "x-y,x,0",
+            "y,x,1/2",
+            "x-y,-y,1/2",
+            "-x,-x+y,1/2",
+            "-y,-x,1/2",
+            "-x+y,y,1/2",
+            "x,x-y,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z+1/2",
+            "x-y, -y, -z+1/2",
+            "-x, -x+y, -z+1/2",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z"
+          ]
+        },
+        "12e": {
+          "multiplicity": 12,
+          "letter": "e",
+          "coordinates": [
+            "x,2x,1/4",
+            "-2x,-x,1/4",
+            "x,-x,1/4",
+            "-x,-2x,1/4",
+            "2x,x,1/4",
+            "-x,x,1/4",
+            "2x,x,3/4",
+            "-x,-2x,3/4",
+            "-x,x,3/4",
+            "-2x,-x,3/4",
+            "x,2x,3/4",
+            "x,-x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z+1/2"
+          ]
+        },
+        "12d": {
+          "multiplicity": 12,
+          "letter": "d",
+          "coordinates": [
+            "x,0,1/4",
+            "0,x,1/4",
+            "-x,-x,1/4",
+            "-x,0,1/4",
+            "0,-x,1/4",
+            "x,x,1/4",
+            "-x,0,3/4",
+            "0,-x,3/4",
+            "x,x,3/4",
+            "x,0,3/4",
+            "0,x,3/4",
+            "-x,-x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z+1/2"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,-z+1/2",
+            "0,0,-z",
+            "0,0,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "y, x, -z+1/2",
+            "-x, -y, -z",
+            "-y, -x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "y, x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z",
+            "-y, x-y, -z",
+            "-x+y, -x, -z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, -z"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z",
+            "y, -x+y, z",
+            "x-y, x, z",
+            "y, x, -z+1/2",
+            "x-y, -y, -z+1/2",
+            "-x, -x+y, -z+1/2",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6/mcc",
+      "crystal_system": "Hexagonal"
+    },
+    "75": {
+      "group_number": 75,
+      "wyckoff_positions": {
+        "24h": {
+          "multiplicity": 24,
+          "letter": "h",
+          "coordinates": [
+            "x,y,z",
+            "-y,x-y,z",
+            "-x+y,-x,z",
+            "-x,-y,z+1/2",
+            "y,-x+y,z+1/2",
+            "x-y,x,z+1/2",
+            "y,x,-z",
+            "x-y,-y,-z",
+            "-x,-x+y,-z",
+            "-y,-x,-z+1/2",
+            "-x+y,y,-z+1/2",
+            "x,x-y,-z+1/2",
+            "-x,-y,-z",
+            "y,-x+y,-z",
+            "x-y,x,-z",
+            "x,y,-z+1/2",
+            "-y,x-y,-z+1/2",
+            "-x+y,-x,-z+1/2",
+            "-y,-x,z",
+            "-x+y,y,z",
+            "x,x-y,z",
+            "y,x,z+1/2",
+            "x-y,-y,z+1/2",
+            "-x,-x+y,z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z+1/2",
+            "-y, x-y, -z+1/2",
+            "-x+y, -x, -z+1/2",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z",
+            "y, x, z+1/2",
+            "x-y, -y, z+1/2",
+            "-x, -x+y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z"
+          ]
+        },
+        "12g": {
+          "multiplicity": 12,
+          "letter": "g",
+          "coordinates": [
+            "x,2x,z",
+            "-2x,-x,z",
+            "x,-x,z",
+            "-x,-2x,z+1/2",
+            "2x,x,z+1/2",
+            "-x,x,z+1/2",
+            "2x,x,-z",
+            "-x,-2x,-z",
+            "-x,x,-z",
+            "-2x,-x,-z+1/2",
+            "x,2x,-z+1/2",
+            "x,-x,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, z"
+          ]
+        },
+        "12f": {
+          "multiplicity": 12,
+          "letter": "f",
+          "coordinates": [
+            "x,y,1/4",
+            "-y,x-y,1/4",
+            "-x+y,-x,1/4",
+            "-x,-y,3/4",
+            "y,-x+y,3/4",
+            "x-y,x,3/4",
+            "y,x,3/4",
+            "x-y,-y,3/4",
+            "-x,-x+y,3/4",
+            "-y,-x,1/4",
+            "-x+y,y,1/4",
+            "x,x-y,1/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x, y, -z+1/2"
+          ]
+        },
+        "12e": {
+          "multiplicity": 12,
+          "letter": "e",
+          "coordinates": [
+            "x,0,0",
+            "0,x,0",
+            "-x,-x,0",
+            "-x,0,1/2",
+            "0,-x,1/2",
+            "x,x,1/2",
+            "-x,0,0",
+            "0,-x,0",
+            "x,x,0",
+            "x,0,1/2",
+            "0,x,1/2",
+            "-x,-x,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "x, y, -z+1/2",
+            "-y, x-y, -z+1/2",
+            "-x+y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "x-y, -y, -z"
+          ]
+        },
+        "6d": {
+          "multiplicity": 6,
+          "letter": "d",
+          "coordinates": [
+            "x,2x,1/4",
+            "-2x,-x,1/4",
+            "x,-x,1/4",
+            "-x,-2x,3/4",
+            "2x,x,3/4",
+            "-x,x,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-x, -y, z+1/2",
+            "y, -x+y, z+1/2",
+            "x-y, x, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-x+y, y, -z+1/2",
+            "x, y, -z+1/2",
+            "-x+y, y, z"
+          ]
+        },
+        "4c": {
+          "multiplicity": 4,
+          "letter": "c",
+          "coordinates": [
+            "0,0,z",
+            "0,0,z+1/2",
+            "0,0,-z",
+            "0,0,-z+1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2",
+            "y, x, -z",
+            "-y, -x, -z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ]
+        },
+        "2b": {
+          "multiplicity": 2,
+          "letter": "b",
+          "coordinates": [
+            "0,0,1/4",
+            "0,0,3/4"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "-y, -x, -z+1/2",
+            "-x+y, y, -z+1/2",
+            "x, x-y, -z+1/2",
+            "x, y, -z+1/2",
+            "-y, x-y, -z+1/2",
+            "-x+y, -x, -z+1/2",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ]
+        },
+        "2a": {
+          "multiplicity": 2,
+          "letter": "a",
+          "coordinates": [
+            "0,0,0",
+            "0,0,1/2"
+          ],
+          "generators": [
+            "x, y, z",
+            "-x, -y, z+1/2"
+          ],
+          "site_symmetry": [
+            "x, y, z",
+            "-y, x-y, z",
+            "-x+y, -x, z",
+            "y, x, -z",
+            "x-y, -y, -z",
+            "-x, -x+y, -z",
+            "-x, -y, -z",
+            "y, -x+y, -z",
+            "x-y, x, -z",
+            "-y, -x, z",
+            "-x+y, y, z",
+            "x, x-y, z"
+          ]
+        }
+      },
+      "hermann_mauguin": "p6_3/mmc",
+      "crystal_system": "Hexagonal"
+    }
+  }
+}

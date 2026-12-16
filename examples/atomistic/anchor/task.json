@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "free_energy"
+  },
+  "free_energy": {
+    "estimator": "frenkel_ladd",
+    "temperature_k": 300.0,
+    "lambda_grid": [
+      0.0,
+      1.0
+    ],
+    "derivatives_ev": [
+      [
+        0.0
+      ],
+      [
+        0.0
+      ]
+    ],
+    "reference_thz": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "site_count": 2,
+    "volume_a3": 40.0,
+    "anchor_mass_amu": 28.0855,
+    "output_prefix": "sample"
+  }
+}

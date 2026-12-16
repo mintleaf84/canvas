@@ -1,0 +1,10 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Analytical shifted Lennard\u2013Jones pair at 3.75 \u00c5",
+  "comparison_conditions": "One interacting pair with no other image in the cutoff.",
+  "checks": [
+    "Compare E with 4 \u03b5 [(\u03c3/r)^12 \u2212 (\u03c3/r)^6] minus its value at 5.5 \u00c5.",
+    "Forces are equal and opposite."
+  ]
+}

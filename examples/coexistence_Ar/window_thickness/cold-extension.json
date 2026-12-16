@@ -1,0 +1,9 @@
+{
+  "scope": "Optional continuation of the same cold pair within the original wall budget.",
+  "primary_window_remains_ps": [10,42],
+  "condition": "Both engines track both faces through 42 ps, the primary pair is unresolved, and at least 360 wall seconds remain. If either trajectory loses its reference, further sampling cannot complete a continuous window from 10 ps.",
+  "follow_up_window_ps": [10,74],
+  "target_step": 9250,
+  "stop": "Use the original deadline. Report both windows; do not replace the primary decision or count continuations as replicas.",
+  "selection": "Fixed from throughput before inspection of primary decision or interface data."
+}

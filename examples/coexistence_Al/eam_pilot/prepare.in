@@ -1,0 +1,39 @@
+# Relax a periodic FCC slab and melt the upper half with a pinned substrate.
+units metal
+atom_style atomic
+boundary p p p
+lattice fcc 4.135
+region box block 0 4 0 4 0 16
+create_box 1 box
+create_atoms 1 box
+pair_style eam/fs
+pair_coeff * * ${pot} Al
+mass 1 26.9815385
+neighbor 0.5 bin
+neigh_modify delay 0 every 1 check yes
+timestep 0.002
+velocity all create 930 824568 mom yes rot no dist gaussian
+thermo 250
+thermo_style custom step temp pe etotal press pzz lx lz
+thermo_modify flush yes
+fix solid all npt temp 930 930 0.2 iso 0 0 1.0 fixedpoint 0 0 0
+run 2500
+unfix solid
+region half block INF INF INF INF INF $(lz/2) units box
+group solid region half
+group mobile subtract all solid
+velocity solid set 0 0 0
+fix integrate mobile nve
+fix heat mobile langevin 2300 2300 0.1 574978
+run 1500
+unfix heat
+fix cool mobile langevin 930 930 0.1 574979
+run 750
+unfix cool
+unfix integrate
+velocity all create 930 815671 mom yes rot no dist gaussian
+fix settle all npt temp 930 930 0.15 z 0 0 0.8 fixedpoint 0 0 0
+run 2500
+unfix settle
+write_dump all custom initial.dump id x y z vx vy vz modify sort id format float %.17g
+write_data initial.data nocoeff

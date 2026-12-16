@@ -1,0 +1,43 @@
+{
+  "reference_version": "1.0",
+  "description": "Diamond cubic elastic stiffnesses",
+  "comparison_conditions": "Static athermal stiffnesses are compared with adiabatic ultrasound data at 298.15 K and 1 atm. Thermal and adiabatic/isothermal differences are not silently corrected.",
+  "sources": [
+    {
+      "title": "Elastic Moduli of Diamond as a Function of Pressure and Temperature",
+      "url": "https://doi.org/10.1063/1.1661636",
+      "authors": "H. J. McSkimin and P. Andreatch (1972)",
+      "metadata_url": "https://api.crossref.org/works/10.1063/1.1661636",
+      "temperature_k": 298.15,
+      "pressure_atm": 1.0,
+      "measurement": "ultrasonic adiabatic stiffness",
+      "doi": "10.1063/1.1661636"
+    }
+  ],
+  "observables": [
+    {
+      "property": "c11",
+      "value": 1079.0,
+      "uncertainty": 5.0,
+      "unit": "GPa",
+      "source_index": 0,
+      "temperature_k": 298.15
+    },
+    {
+      "property": "c12",
+      "value": 124.0,
+      "uncertainty": 5.0,
+      "unit": "GPa",
+      "source_index": 0,
+      "temperature_k": 298.15
+    },
+    {
+      "property": "c44",
+      "value": 578.0,
+      "uncertainty": 2.0,
+      "unit": "GPa",
+      "source_index": 0,
+      "temperature_k": 298.15
+    }
+  ]
+}

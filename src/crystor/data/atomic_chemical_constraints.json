@@ -1,0 +1,2872 @@
+{
+  "asset_type": "Universal Physical and Chemical Constraints Database",
+  "elements_properties": {
+    "H": {
+      "atomic_number": 1,
+      "full_name": "Hydrogen",
+      "atomic_mass": 1.008,
+      "valence": 1.0,
+      "valence_electrons": 1,
+      "covalent_radius": 0.31,
+      "vdw_radius": 1.2,
+      "metallic_radius": null
+    },
+    "He": {
+      "atomic_number": 2,
+      "full_name": "Helium",
+      "atomic_mass": 4.0026,
+      "valence": 0.5,
+      "valence_electrons": 2,
+      "covalent_radius": 0.28,
+      "vdw_radius": 1.4,
+      "metallic_radius": null
+    },
+    "Li": {
+      "atomic_number": 3,
+      "full_name": "Lithium",
+      "atomic_mass": 6.94,
+      "valence": 1.0,
+      "valence_electrons": 1,
+      "covalent_radius": 1.28,
+      "vdw_radius": 1.82,
+      "metallic_radius": 1.52
+    },
+    "Be": {
+      "atomic_number": 4,
+      "full_name": "Beryllium",
+      "atomic_mass": 9.0122,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 0.96,
+      "vdw_radius": 1.53,
+      "metallic_radius": 1.12
+    },
+    "B": {
+      "atomic_number": 5,
+      "full_name": "Boron",
+      "atomic_mass": 10.81,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 0.84,
+      "vdw_radius": 1.92,
+      "metallic_radius": null
+    },
+    "C": {
+      "atomic_number": 6,
+      "full_name": "Carbon",
+      "atomic_mass": 12.011,
+      "valence": 4.0,
+      "valence_electrons": 4,
+      "covalent_radius": 0.78,
+      "vdw_radius": 1.7,
+      "metallic_radius": null
+    },
+    "N": {
+      "atomic_number": 7,
+      "full_name": "Nitrogen",
+      "atomic_mass": 14.007,
+      "valence": 3.0,
+      "valence_electrons": 5,
+      "covalent_radius": 0.78,
+      "vdw_radius": 1.55,
+      "metallic_radius": null
+    },
+    "O": {
+      "atomic_number": 8,
+      "full_name": "Oxygen",
+      "atomic_mass": 15.999,
+      "valence": 2.0,
+      "valence_electrons": 6,
+      "covalent_radius": 0.7,
+      "vdw_radius": 1.52,
+      "metallic_radius": null
+    },
+    "F": {
+      "atomic_number": 9,
+      "full_name": "Fluorine",
+      "atomic_mass": 18.998,
+      "valence": 1.0,
+      "valence_electrons": 7,
+      "covalent_radius": 0.57,
+      "vdw_radius": 1.47,
+      "metallic_radius": null
+    },
+    "Ne": {
+      "atomic_number": 10,
+      "full_name": "Neon",
+      "atomic_mass": 20.18,
+      "valence": 0.5,
+      "valence_electrons": 8,
+      "covalent_radius": 0.58,
+      "vdw_radius": 1.54,
+      "metallic_radius": null
+    },
+    "Na": {
+      "atomic_number": 11,
+      "full_name": "Sodium",
+      "atomic_mass": 22.99,
+      "valence": 1.0,
+      "valence_electrons": 1,
+      "covalent_radius": 1.66,
+      "vdw_radius": 2.27,
+      "metallic_radius": 1.86
+    },
+    "Mg": {
+      "atomic_number": 12,
+      "full_name": "Magnesium",
+      "atomic_mass": 24.305,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 1.41,
+      "vdw_radius": 1.73,
+      "metallic_radius": 1.6
+    },
+    "Al": {
+      "atomic_number": 13,
+      "full_name": "Aluminium",
+      "atomic_mass": 26.982,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.21,
+      "vdw_radius": 1.84,
+      "metallic_radius": 1.43
+    },
+    "Si": {
+      "atomic_number": 14,
+      "full_name": "Silicon",
+      "atomic_mass": 28.085,
+      "valence": 4.0,
+      "valence_electrons": 4,
+      "covalent_radius": 1.11,
+      "vdw_radius": 2.1,
+      "metallic_radius": null
+    },
+    "P": {
+      "atomic_number": 15,
+      "full_name": "Phosphorus",
+      "atomic_mass": 30.974,
+      "valence": 3.0,
+      "valence_electrons": 5,
+      "covalent_radius": 1.07,
+      "vdw_radius": 1.8,
+      "metallic_radius": null
+    },
+    "S": {
+      "atomic_number": 16,
+      "full_name": "Sulfur",
+      "atomic_mass": 32.06,
+      "valence": 2.0,
+      "valence_electrons": 6,
+      "covalent_radius": 1.25,
+      "vdw_radius": 1.8,
+      "metallic_radius": null
+    },
+    "Cl": {
+      "atomic_number": 17,
+      "full_name": "Chlorine",
+      "atomic_mass": 35.45,
+      "valence": 1.0,
+      "valence_electrons": 7,
+      "covalent_radius": 1.02,
+      "vdw_radius": 1.75,
+      "metallic_radius": null
+    },
+    "Ar": {
+      "atomic_number": 18,
+      "full_name": "Argon",
+      "atomic_mass": 39.948,
+      "valence": 0.5,
+      "valence_electrons": 8,
+      "covalent_radius": 1.06,
+      "vdw_radius": 1.88,
+      "metallic_radius": null
+    },
+    "K": {
+      "atomic_number": 19,
+      "full_name": "Potassium",
+      "atomic_mass": 39.098,
+      "valence": 1.0,
+      "valence_electrons": 1,
+      "covalent_radius": 2.03,
+      "vdw_radius": 2.75,
+      "metallic_radius": 2.27
+    },
+    "Ca": {
+      "atomic_number": 20,
+      "full_name": "Calcium",
+      "atomic_mass": 40.078,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 1.76,
+      "vdw_radius": 2.31,
+      "metallic_radius": 1.97
+    },
+    "Sc": {
+      "atomic_number": 21,
+      "full_name": "Scandium",
+      "atomic_mass": 44.956,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.7,
+      "vdw_radius": 2.11,
+      "metallic_radius": 1.62
+    },
+    "Ti": {
+      "atomic_number": 22,
+      "full_name": "Titanium",
+      "atomic_mass": 47.867,
+      "valence": 4.0,
+      "valence_electrons": 4,
+      "covalent_radius": 1.6,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.47
+    },
+    "V": {
+      "atomic_number": 23,
+      "full_name": "Vanadium",
+      "atomic_mass": 50.942,
+      "valence": 4.0,
+      "valence_electrons": 5,
+      "covalent_radius": 1.53,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.34
+    },
+    "Cr": {
+      "atomic_number": 24,
+      "full_name": "Chromium",
+      "atomic_mass": 51.996,
+      "valence": 3.0,
+      "valence_electrons": 6,
+      "covalent_radius": 1.39,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.28
+    },
+    "Mn": {
+      "atomic_number": 25,
+      "full_name": "Manganese",
+      "atomic_mass": 54.938,
+      "valence": 4.0,
+      "valence_electrons": 5,
+      "covalent_radius": 1.39,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.27
+    },
+    "Fe": {
+      "atomic_number": 26,
+      "full_name": "Iron",
+      "atomic_mass": 55.845,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.32,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.26
+    },
+    "Co": {
+      "atomic_number": 27,
+      "full_name": "Cobalt",
+      "atomic_mass": 58.933,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.26,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.25
+    },
+    "Ni": {
+      "atomic_number": 28,
+      "full_name": "Nickel",
+      "atomic_mass": 58.693,
+      "valence": 2.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.24,
+      "vdw_radius": 1.63,
+      "metallic_radius": 1.24
+    },
+    "Cu": {
+      "atomic_number": 29,
+      "full_name": "Copper",
+      "atomic_mass": 63.546,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 1.32,
+      "vdw_radius": 1.4,
+      "metallic_radius": 1.28
+    },
+    "Zn": {
+      "atomic_number": 30,
+      "full_name": "Zinc",
+      "atomic_mass": 65.38,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 1.22,
+      "vdw_radius": 1.39,
+      "metallic_radius": 1.34
+    },
+    "Ga": {
+      "atomic_number": 31,
+      "full_name": "Gallium",
+      "atomic_mass": 69.723,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.22,
+      "vdw_radius": 1.87,
+      "metallic_radius": 1.35
+    },
+    "Ge": {
+      "atomic_number": 32,
+      "full_name": "Germanium",
+      "atomic_mass": 72.63,
+      "valence": 4.0,
+      "valence_electrons": 4,
+      "covalent_radius": 1.2,
+      "vdw_radius": 2.11,
+      "metallic_radius": null
+    },
+    "As": {
+      "atomic_number": 33,
+      "full_name": "Arsenic",
+      "atomic_mass": 74.922,
+      "valence": 3.0,
+      "valence_electrons": 5,
+      "covalent_radius": 1.19,
+      "vdw_radius": 1.85,
+      "metallic_radius": null
+    },
+    "Se": {
+      "atomic_number": 34,
+      "full_name": "Selenium",
+      "atomic_mass": 78.96,
+      "valence": 2.0,
+      "valence_electrons": 6,
+      "covalent_radius": 1.2,
+      "vdw_radius": 1.9,
+      "metallic_radius": null
+    },
+    "Br": {
+      "atomic_number": 35,
+      "full_name": "Bromine",
+      "atomic_mass": 79.904,
+      "valence": 1.0,
+      "valence_electrons": 7,
+      "covalent_radius": 1.2,
+      "vdw_radius": 1.85,
+      "metallic_radius": null
+    },
+    "Kr": {
+      "atomic_number": 36,
+      "full_name": "Krypton",
+      "atomic_mass": 83.798,
+      "valence": 0.5,
+      "valence_electrons": 8,
+      "covalent_radius": 1.16,
+      "vdw_radius": 2.02,
+      "metallic_radius": null
+    },
+    "Rb": {
+      "atomic_number": 37,
+      "full_name": "Rubidium",
+      "atomic_mass": 85.468,
+      "valence": 1.0,
+      "valence_electrons": 1,
+      "covalent_radius": 2.2,
+      "vdw_radius": 3.03,
+      "metallic_radius": 2.48
+    },
+    "Sr": {
+      "atomic_number": 38,
+      "full_name": "Strontium",
+      "atomic_mass": 87.62,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 1.95,
+      "vdw_radius": 2.49,
+      "metallic_radius": 2.15
+    },
+    "Y": {
+      "atomic_number": 39,
+      "full_name": "Yttrium",
+      "atomic_mass": 88.906,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.9,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.8
+    },
+    "Zr": {
+      "atomic_number": 40,
+      "full_name": "Zirconium",
+      "atomic_mass": 91.224,
+      "valence": 4.0,
+      "valence_electrons": 4,
+      "covalent_radius": 1.75,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.6
+    },
+    "Nb": {
+      "atomic_number": 41,
+      "full_name": "Niobium",
+      "atomic_mass": 92.906,
+      "valence": 5.0,
+      "valence_electrons": 5,
+      "covalent_radius": 1.64,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.46
+    },
+    "Mo": {
+      "atomic_number": 42,
+      "full_name": "Molybdenum",
+      "atomic_mass": 95.95,
+      "valence": 4.0,
+      "valence_electrons": 6,
+      "covalent_radius": 1.54,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.39
+    },
+    "Tc": {
+      "atomic_number": 43,
+      "full_name": "Technetium",
+      "atomic_mass": 98.0,
+      "valence": 4.0,
+      "valence_electrons": 5,
+      "covalent_radius": 1.47,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.36
+    },
+    "Ru": {
+      "atomic_number": 44,
+      "full_name": "Ruthenium",
+      "atomic_mass": 101.07,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.46,
+      "vdw_radius": 2.0,
+      "metallic_radius": 1.34
+    },
+    "Rh": {
+      "atomic_number": 45,
+      "full_name": "Rhodium",
+      "atomic_mass": 102.91,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.42,
+      "vdw_radius": 1.63,
+      "metallic_radius": 1.34
+    },
+    "Pd": {
+      "atomic_number": 46,
+      "full_name": "Palladium",
+      "atomic_mass": 106.42,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.39,
+      "vdw_radius": 1.72,
+      "metallic_radius": 1.37
+    },
+    "Ag": {
+      "atomic_number": 47,
+      "full_name": "Silver",
+      "atomic_mass": 107.87,
+      "valence": 1.0,
+      "valence_electrons": 2,
+      "covalent_radius": 1.45,
+      "vdw_radius": 1.58,
+      "metallic_radius": 1.44
+    },
+    "Cd": {
+      "atomic_number": 48,
+      "full_name": "Cadmium",
+      "atomic_mass": 112.41,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 1.44,
+      "vdw_radius": 1.93,
+      "metallic_radius": 1.51
+    },
+    "In": {
+      "atomic_number": 49,
+      "full_name": "Indium",
+      "atomic_mass": 114.82,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.42,
+      "vdw_radius": 2.17,
+      "metallic_radius": 1.67
+    },
+    "Sn": {
+      "atomic_number": 50,
+      "full_name": "Tin",
+      "atomic_mass": 118.71,
+      "valence": 4.0,
+      "valence_electrons": 4,
+      "covalent_radius": 1.39,
+      "vdw_radius": 2.06,
+      "metallic_radius": null
+    },
+    "Sb": {
+      "atomic_number": 51,
+      "full_name": "Antimony",
+      "atomic_mass": 121.76,
+      "valence": 3.0,
+      "valence_electrons": 5,
+      "covalent_radius": 1.39,
+      "vdw_radius": 2.06,
+      "metallic_radius": null
+    },
+    "Te": {
+      "atomic_number": 52,
+      "full_name": "Tellurium",
+      "atomic_mass": 127.6,
+      "valence": 2.0,
+      "valence_electrons": 6,
+      "covalent_radius": 1.38,
+      "vdw_radius": 2.06,
+      "metallic_radius": null
+    },
+    "I": {
+      "atomic_number": 53,
+      "full_name": "Iodine",
+      "atomic_mass": 126.9,
+      "valence": 1.0,
+      "valence_electrons": 7,
+      "covalent_radius": 1.39,
+      "vdw_radius": 1.98,
+      "metallic_radius": null
+    },
+    "Xe": {
+      "atomic_number": 54,
+      "full_name": "Xenon",
+      "atomic_mass": 131.29,
+      "valence": 0.5,
+      "valence_electrons": 8,
+      "covalent_radius": 1.4,
+      "vdw_radius": 2.16,
+      "metallic_radius": null
+    },
+    "Cs": {
+      "atomic_number": 55,
+      "full_name": "Caesium",
+      "atomic_mass": 132.91,
+      "valence": 1.0,
+      "valence_electrons": 1,
+      "covalent_radius": 2.44,
+      "vdw_radius": 3.43,
+      "metallic_radius": 2.65
+    },
+    "Ba": {
+      "atomic_number": 56,
+      "full_name": "Barium",
+      "atomic_mass": 137.33,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 2.15,
+      "vdw_radius": 2.68,
+      "metallic_radius": 2.22
+    },
+    "La": {
+      "atomic_number": 57,
+      "full_name": "Lanthanum",
+      "atomic_mass": 138.91,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 2.07,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.87
+    },
+    "Ce": {
+      "atomic_number": 58,
+      "full_name": "Cerium",
+      "atomic_mass": 140.12,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 2.04,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.818
+    },
+    "Pr": {
+      "atomic_number": 59,
+      "full_name": "Praseodymium",
+      "atomic_mass": 140.91,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 2.03,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.824
+    },
+    "Nd": {
+      "atomic_number": 60,
+      "full_name": "Neodymium",
+      "atomic_mass": 144.24,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 2.01,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.814
+    },
+    "Pm": {
+      "atomic_number": 61,
+      "full_name": "Promethium",
+      "atomic_mass": 145.0,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.99,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.834
+    },
+    "Sm": {
+      "atomic_number": 62,
+      "full_name": "Samarium",
+      "atomic_mass": 150.36,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.98,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.804
+    },
+    "Eu": {
+      "atomic_number": 63,
+      "full_name": "Europium",
+      "atomic_mass": 151.96,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.98,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.804
+    },
+    "Gd": {
+      "atomic_number": 64,
+      "full_name": "Gadolinium",
+      "atomic_mass": 157.25,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.96,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.804
+    },
+    "Tb": {
+      "atomic_number": 65,
+      "full_name": "Terbium",
+      "atomic_mass": 158.93,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.94,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.773
+    },
+    "Dy": {
+      "atomic_number": 66,
+      "full_name": "Dysprosium",
+      "atomic_mass": 162.5,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.92,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.781
+    },
+    "Ho": {
+      "atomic_number": 67,
+      "full_name": "Holmium",
+      "atomic_mass": 164.93,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.92,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.762
+    },
+    "Er": {
+      "atomic_number": 68,
+      "full_name": "Erbium",
+      "atomic_mass": 167.26,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.89,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.761
+    },
+    "Tm": {
+      "atomic_number": 69,
+      "full_name": "Thulium",
+      "atomic_mass": 168.93,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.9,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.759
+    },
+    "Yb": {
+      "atomic_number": 70,
+      "full_name": "Ytterbium",
+      "atomic_mass": 173.05,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.87,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.76
+    },
+    "Lu": {
+      "atomic_number": 71,
+      "full_name": "Lutetium",
+      "atomic_mass": 174.97,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.87,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.738
+    },
+    "Hf": {
+      "atomic_number": 72,
+      "full_name": "Hafnium",
+      "atomic_mass": 178.49,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.75,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.59
+    },
+    "Ta": {
+      "atomic_number": 73,
+      "full_name": "Tantalum",
+      "atomic_mass": 180.95,
+      "valence": 5.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.7,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.46
+    },
+    "W": {
+      "atomic_number": 74,
+      "full_name": "Tungsten",
+      "atomic_mass": 183.84,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.62,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.39
+    },
+    "Re": {
+      "atomic_number": 75,
+      "full_name": "Rhenium",
+      "atomic_mass": 186.21,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.51,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.37
+    },
+    "Os": {
+      "atomic_number": 76,
+      "full_name": "Osmium",
+      "atomic_mass": 190.23,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.44,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.35
+    },
+    "Ir": {
+      "atomic_number": 77,
+      "full_name": "Iridium",
+      "atomic_mass": 192.22,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.41,
+      "vdw_radius": 2.1,
+      "metallic_radius": 1.355
+    },
+    "Pt": {
+      "atomic_number": 78,
+      "full_name": "Platinum",
+      "atomic_mass": 195.08,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.36,
+      "vdw_radius": 1.75,
+      "metallic_radius": 1.385
+    },
+    "Au": {
+      "atomic_number": 79,
+      "full_name": "Gold",
+      "atomic_mass": 196.97,
+      "valence": 1.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.36,
+      "vdw_radius": 1.66,
+      "metallic_radius": 1.44
+    },
+    "Hg": {
+      "atomic_number": 80,
+      "full_name": "Mercury",
+      "atomic_mass": 200.59,
+      "valence": 2.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.32,
+      "vdw_radius": 1.55,
+      "metallic_radius": 1.51
+    },
+    "Tl": {
+      "atomic_number": 81,
+      "full_name": "Thallium",
+      "atomic_mass": 204.38,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.45,
+      "vdw_radius": 1.96,
+      "metallic_radius": 1.7
+    },
+    "Pb": {
+      "atomic_number": 82,
+      "full_name": "Lead",
+      "atomic_mass": 207.2,
+      "valence": 4.0,
+      "valence_electrons": 4,
+      "covalent_radius": 1.46,
+      "vdw_radius": 2.02,
+      "metallic_radius": null
+    },
+    "Bi": {
+      "atomic_number": 83,
+      "full_name": "Bismuth",
+      "atomic_mass": 208.98,
+      "valence": 3.0,
+      "valence_electrons": 5,
+      "covalent_radius": 1.48,
+      "vdw_radius": 2.07,
+      "metallic_radius": null
+    },
+    "Po": {
+      "atomic_number": 84,
+      "full_name": "Polonium",
+      "atomic_mass": 209.0,
+      "valence": 2.0,
+      "valence_electrons": 6,
+      "covalent_radius": 1.4,
+      "vdw_radius": 1.97,
+      "metallic_radius": null
+    },
+    "At": {
+      "atomic_number": 85,
+      "full_name": "Astatine",
+      "atomic_mass": 210.0,
+      "valence": 1.0,
+      "valence_electrons": 7,
+      "covalent_radius": 1.5,
+      "vdw_radius": 2.02,
+      "metallic_radius": null
+    },
+    "Rn": {
+      "atomic_number": 86,
+      "full_name": "Radon",
+      "atomic_mass": 222.0,
+      "valence": 0.5,
+      "valence_electrons": 8,
+      "covalent_radius": 1.5,
+      "vdw_radius": 2.2,
+      "metallic_radius": null
+    },
+    "Fr": {
+      "atomic_number": 87,
+      "full_name": "Francium",
+      "atomic_mass": 223.0,
+      "valence": 1.0,
+      "valence_electrons": 1,
+      "covalent_radius": 2.6,
+      "vdw_radius": 3.48,
+      "metallic_radius": null
+    },
+    "Ra": {
+      "atomic_number": 88,
+      "full_name": "Radium",
+      "atomic_mass": 226.0,
+      "valence": 2.0,
+      "valence_electrons": 2,
+      "covalent_radius": 2.21,
+      "vdw_radius": 2.83,
+      "metallic_radius": null
+    },
+    "Ac": {
+      "atomic_number": 89,
+      "full_name": "Actinium",
+      "atomic_mass": 227.0,
+      "valence": 3.0,
+      "valence_electrons": 3,
+      "covalent_radius": 2.15,
+      "vdw_radius": 2.2,
+      "metallic_radius": null
+    },
+    "Th": {
+      "atomic_number": 90,
+      "full_name": "Thorium",
+      "atomic_mass": 232.04,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 2.06,
+      "vdw_radius": 2.2,
+      "metallic_radius": 1.79
+    },
+    "Pa": {
+      "atomic_number": 91,
+      "full_name": "Protactinium",
+      "atomic_mass": 231.04,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 2.0,
+      "vdw_radius": 2.2,
+      "metallic_radius": 1.63
+    },
+    "U": {
+      "atomic_number": 92,
+      "full_name": "Uranium",
+      "atomic_mass": 238.03,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.96,
+      "vdw_radius": 2.2,
+      "metallic_radius": 1.56
+    },
+    "Np": {
+      "atomic_number": 93,
+      "full_name": "Neptunium",
+      "atomic_mass": 237.0,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.9,
+      "vdw_radius": 2.2,
+      "metallic_radius": 1.55
+    },
+    "Pu": {
+      "atomic_number": 94,
+      "full_name": "Plutonium",
+      "atomic_mass": 244.0,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.87,
+      "vdw_radius": 2.2,
+      "metallic_radius": 1.59
+    },
+    "Am": {
+      "atomic_number": 95,
+      "full_name": "Americium",
+      "atomic_mass": 243.0,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.8,
+      "vdw_radius": 2.2,
+      "metallic_radius": 1.73
+    },
+    "Cm": {
+      "atomic_number": 96,
+      "full_name": "Curium",
+      "atomic_mass": 247.0,
+      "valence": 4.0,
+      "valence_electrons": 3,
+      "covalent_radius": 1.69,
+      "vdw_radius": 2.2,
+      "metallic_radius": 1.74
+    }
+  },
+  "pair_bond_limits": {
+    "C-C": 1.89,
+    "C-H": 1.32,
+    "C-O": 1.6,
+    "C-N": 1.8,
+    "C-S": 2.0,
+    "C-P": 1.95,
+    "C-Si": 2.0,
+    "C-F": 1.45,
+    "C-Cl": 1.9,
+    "C-Br": 2.1,
+    "C-I": 2.3,
+    "H-C": 1.32,
+    "H-H": 0.8,
+    "H-O": 1.15,
+    "H-N": 1.22,
+    "H-S": 1.7,
+    "H-P": 1.5,
+    "H-Si": 1.5,
+    "H-F": 0.9,
+    "H-Cl": 1.4,
+    "H-Br": 1.6,
+    "H-I": 1.8,
+    "O-C": 1.6,
+    "O-H": 1.15,
+    "O-O": 1.6,
+    "O-N": 1.65,
+    "O-S": 2.0,
+    "O-P": 1.9,
+    "O-Si": 2.0,
+    "O-F": 1.4,
+    "O-Cl": 1.8,
+    "O-Br": 2.0,
+    "O-I": 2.3,
+    "N-C": 1.8,
+    "N-H": 1.22,
+    "N-O": 1.65,
+    "N-N": 1.56,
+    "N-S": 2.05,
+    "N-P": 1.95,
+    "N-Si": 1.95,
+    "N-F": 1.35,
+    "N-Cl": 1.8,
+    "N-Br": 1.98,
+    "N-I": 2.17,
+    "S-C": 2.0,
+    "S-H": 1.79,
+    "S-O": 2.0,
+    "S-N": 2.05,
+    "S-S": 2.5,
+    "S-P": 2.32,
+    "S-Si": 2.36,
+    "S-F": 1.82,
+    "S-Cl": 2.27,
+    "S-Br": 2.45,
+    "S-I": 2.64,
+    "P-C": 1.95,
+    "P-H": 1.5,
+    "P-O": 1.9,
+    "P-N": 1.95,
+    "P-S": 2.32,
+    "P-P": 2.64,
+    "P-Si": 2.18,
+    "P-F": 1.64,
+    "P-Cl": 2.09,
+    "P-Br": 2.27,
+    "P-I": 2.46,
+    "Si-C": 2.0,
+    "Si-H": 1.5,
+    "Si-O": 2.0,
+    "Si-N": 1.95,
+    "Si-S": 2.36,
+    "Si-P": 2.18,
+    "Si-Si": 2.22,
+    "Si-F": 1.68,
+    "Si-Cl": 2.13,
+    "Si-Br": 2.31,
+    "Si-I": 2.5,
+    "F-C": 1.45,
+    "F-H": 0.9,
+    "F-O": 1.4,
+    "F-N": 1.35,
+    "F-S": 1.82,
+    "F-P": 1.64,
+    "F-Si": 1.68,
+    "F-F": 1.14,
+    "F-Cl": 1.59,
+    "F-Br": 1.77,
+    "F-I": 1.96,
+    "Cl-C": 1.9,
+    "Cl-H": 1.4,
+    "Cl-O": 1.8,
+    "Cl-N": 1.8,
+    "Cl-S": 2.27,
+    "Cl-P": 2.09,
+    "Cl-Si": 2.13,
+    "Cl-F": 1.59,
+    "Cl-Cl": 2.04,
+    "Cl-Br": 2.22,
+    "Cl-I": 2.41,
+    "Br-C": 2.1,
+    "Br-H": 1.6,
+    "Br-O": 2.0,
+    "Br-N": 1.98,
+    "Br-S": 2.45,
+    "Br-P": 2.27,
+    "Br-Si": 2.31,
+    "Br-F": 1.77,
+    "Br-Cl": 2.22,
+    "Br-Br": 2.4,
+    "Br-I": 2.59,
+    "I-C": 2.3,
+    "I-H": 1.8,
+    "I-O": 2.3,
+    "I-N": 2.17,
+    "I-S": 2.64,
+    "I-P": 2.46,
+    "I-Si": 2.5,
+    "I-F": 1.96,
+    "I-Cl": 2.41,
+    "I-Br": 2.59,
+    "I-I": 2.78
+  },
+  "atomic_scattering_factors": {
+    "Ru": [
+      [
+        4.358,
+        27.881
+      ],
+      [
+        3.298,
+        5.179
+      ],
+      [
+        1.323,
+        0.594
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Re": [
+      [
+        5.695,
+        28.968
+      ],
+      [
+        4.74,
+        5.156
+      ],
+      [
+        2.064,
+        0.575
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ra": [
+      [
+        6.215,
+        28.382
+      ],
+      [
+        5.17,
+        5.002
+      ],
+      [
+        2.316,
+        0.562
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Rb": [
+      [
+        4.776,
+        140.782
+      ],
+      [
+        3.859,
+        18.991
+      ],
+      [
+        2.234,
+        3.701
+      ],
+      [
+        0.868,
+        0.419
+      ]
+    ],
+    "Rn": [
+      [
+        4.078,
+        38.406
+      ],
+      [
+        4.978,
+        11.02
+      ],
+      [
+        3.096,
+        2.355
+      ],
+      [
+        1.326,
+        0.299
+      ]
+    ],
+    "Rh": [
+      [
+        4.431,
+        27.911
+      ],
+      [
+        3.343,
+        5.153
+      ],
+      [
+        1.345,
+        0.592
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Be": [
+      [
+        1.25,
+        60.804
+      ],
+      [
+        1.334,
+        18.591
+      ],
+      [
+        0.36,
+        3.653
+      ],
+      [
+        0.106,
+        0.416
+      ]
+    ],
+    "Ba": [
+      [
+        7.821,
+        117.657
+      ],
+      [
+        6.004,
+        18.778
+      ],
+      [
+        3.28,
+        3.263
+      ],
+      [
+        1.103,
+        0.376
+      ]
+    ],
+    "Bi": [
+      [
+        3.841,
+        50.261
+      ],
+      [
+        4.679,
+        11.999
+      ],
+      [
+        3.192,
+        2.56
+      ],
+      [
+        1.363,
+        0.318
+      ]
+    ],
+    "Bk": [
+      [
+        6.502,
+        28.375
+      ],
+      [
+        5.478,
+        4.975
+      ],
+      [
+        2.51,
+        0.561
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Br": [
+      [
+        2.166,
+        33.899
+      ],
+      [
+        2.904,
+        10.497
+      ],
+      [
+        1.395,
+        2.041
+      ],
+      [
+        0.589,
+        0.307
+      ]
+    ],
+    "H": [
+      [
+        0.202,
+        30.868
+      ],
+      [
+        0.244,
+        8.544
+      ],
+      [
+        0.082,
+        1.273
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "D": [
+      [
+        0.202,
+        30.868
+      ],
+      [
+        0.244,
+        8.544
+      ],
+      [
+        0.082,
+        1.273
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "P": [
+      [
+        1.888,
+        44.876
+      ],
+      [
+        2.469,
+        13.538
+      ],
+      [
+        0.805,
+        2.642
+      ],
+      [
+        0.32,
+        0.361
+      ]
+    ],
+    "Os": [
+      [
+        5.75,
+        28.933
+      ],
+      [
+        4.773,
+        5.139
+      ],
+      [
+        2.079,
+        0.573
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ge": [
+      [
+        2.447,
+        55.893
+      ],
+      [
+        2.702,
+        14.393
+      ],
+      [
+        1.616,
+        2.446
+      ],
+      [
+        0.601,
+        0.342
+      ]
+    ],
+    "Gd": [
+      [
+        5.225,
+        29.158
+      ],
+      [
+        4.314,
+        5.259
+      ],
+      [
+        1.827,
+        0.586
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ga": [
+      [
+        2.321,
+        65.602
+      ],
+      [
+        2.486,
+        15.458
+      ],
+      [
+        1.688,
+        2.581
+      ],
+      [
+        0.599,
+        0.351
+      ]
+    ],
+    "Pr": [
+      [
+        5.085,
+        28.588
+      ],
+      [
+        4.043,
+        5.143
+      ],
+      [
+        1.684,
+        0.581
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Pt": [
+      [
+        5.803,
+        29.016
+      ],
+      [
+        4.87,
+        5.15
+      ],
+      [
+        2.127,
+        0.572
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Pu": [
+      [
+        6.415,
+        28.836
+      ],
+      [
+        5.419,
+        5.022
+      ],
+      [
+        2.449,
+        0.561
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "C": [
+      [
+        0.731,
+        36.995
+      ],
+      [
+        1.195,
+        11.297
+      ],
+      [
+        0.456,
+        2.814
+      ],
+      [
+        0.125,
+        0.346
+      ]
+    ],
+    "Pb": [
+      [
+        3.51,
+        52.914
+      ],
+      [
+        4.552,
+        11.884
+      ],
+      [
+        3.154,
+        2.571
+      ],
+      [
+        1.359,
+        0.321
+      ]
+    ],
+    "Pa": [
+      [
+        6.306,
+        28.688
+      ],
+      [
+        5.303,
+        5.026
+      ],
+      [
+        2.386,
+        0.561
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Pd": [
+      [
+        4.436,
+        28.67
+      ],
+      [
+        3.454,
+        5.269
+      ],
+      [
+        1.383,
+        0.595
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Cd": [
+      [
+        2.574,
+        55.675
+      ],
+      [
+        3.259,
+        11.838
+      ],
+      [
+        2.547,
+        2.784
+      ],
+      [
+        0.838,
+        0.322
+      ]
+    ],
+    "Po": [
+      [
+        6.07,
+        28.075
+      ],
+      [
+        4.997,
+        4.999
+      ],
+      [
+        2.232,
+        0.563
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Pm": [
+      [
+        5.201,
+        28.079
+      ],
+      [
+        4.094,
+        5.081
+      ],
+      [
+        1.719,
+        0.576
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ho": [
+      [
+        5.376,
+        28.773
+      ],
+      [
+        4.403,
+        5.174
+      ],
+      [
+        1.884,
+        0.582
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Hf": [
+      [
+        5.588,
+        29.001
+      ],
+      [
+        4.619,
+        5.164
+      ],
+      [
+        1.997,
+        0.579
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Hg": [
+      [
+        2.682,
+        42.822
+      ],
+      [
+        4.241,
+        9.856
+      ],
+      [
+        2.755,
+        2.295
+      ],
+      [
+        1.27,
+        0.307
+      ]
+    ],
+    "He": [
+      [
+        0.091,
+        18.183
+      ],
+      [
+        0.181,
+        6.212
+      ],
+      [
+        0.11,
+        1.803
+      ],
+      [
+        0.036,
+        0.284
+      ]
+    ],
+    "Mg": [
+      [
+        2.268,
+        73.67
+      ],
+      [
+        1.803,
+        20.175
+      ],
+      [
+        0.839,
+        3.013
+      ],
+      [
+        0.289,
+        0.405
+      ]
+    ],
+    "K": [
+      [
+        3.951,
+        137.075
+      ],
+      [
+        2.545,
+        22.402
+      ],
+      [
+        1.98,
+        4.532
+      ],
+      [
+        0.482,
+        0.434
+      ]
+    ],
+    "Mn": [
+      [
+        2.747,
+        67.786
+      ],
+      [
+        2.456,
+        15.674
+      ],
+      [
+        1.792,
+        3.0
+      ],
+      [
+        0.498,
+        0.357
+      ]
+    ],
+    "O": [
+      [
+        0.455,
+        23.78
+      ],
+      [
+        0.917,
+        7.622
+      ],
+      [
+        0.472,
+        2.144
+      ],
+      [
+        0.138,
+        0.296
+      ]
+    ],
+    "S": [
+      [
+        1.659,
+        36.65
+      ],
+      [
+        2.386,
+        11.488
+      ],
+      [
+        0.79,
+        2.469
+      ],
+      [
+        0.321,
+        0.34
+      ]
+    ],
+    "W": [
+      [
+        5.709,
+        28.782
+      ],
+      [
+        4.677,
+        5.084
+      ],
+      [
+        2.019,
+        0.572
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Zn": [
+      [
+        1.942,
+        54.162
+      ],
+      [
+        1.95,
+        12.518
+      ],
+      [
+        1.619,
+        2.416
+      ],
+      [
+        0.543,
+        0.33
+      ]
+    ],
+    "Eu": [
+      [
+        6.267,
+        100.298
+      ],
+      [
+        4.844,
+        16.066
+      ],
+      [
+        3.202,
+        2.98
+      ],
+      [
+        1.2,
+        0.367
+      ]
+    ],
+    "Zr": [
+      [
+        4.105,
+        28.492
+      ],
+      [
+        3.144,
+        5.277
+      ],
+      [
+        1.229,
+        0.601
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Er": [
+      [
+        5.436,
+        28.655
+      ],
+      [
+        4.437,
+        5.117
+      ],
+      [
+        1.891,
+        0.577
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ni": [
+      [
+        2.21,
+        58.727
+      ],
+      [
+        2.134,
+        13.553
+      ],
+      [
+        1.689,
+        2.609
+      ],
+      [
+        0.524,
+        0.339
+      ]
+    ],
+    "Na": [
+      [
+        2.241,
+        108.004
+      ],
+      [
+        1.333,
+        24.505
+      ],
+      [
+        0.907,
+        3.391
+      ],
+      [
+        0.286,
+        0.435
+      ]
+    ],
+    "Nb": [
+      [
+        4.237,
+        27.415
+      ],
+      [
+        3.105,
+        5.074
+      ],
+      [
+        1.234,
+        0.593
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Nd": [
+      [
+        5.151,
+        28.304
+      ],
+      [
+        4.075,
+        5.073
+      ],
+      [
+        1.683,
+        0.571
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ne": [
+      [
+        0.303,
+        17.64
+      ],
+      [
+        0.72,
+        5.86
+      ],
+      [
+        0.475,
+        1.762
+      ],
+      [
+        0.153,
+        0.266
+      ]
+    ],
+    "Np": [
+      [
+        6.323,
+        29.142
+      ],
+      [
+        5.414,
+        5.096
+      ],
+      [
+        2.453,
+        0.568
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Fr": [
+      [
+        6.201,
+        28.2
+      ],
+      [
+        5.121,
+        4.954
+      ],
+      [
+        2.275,
+        0.556
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Fe": [
+      [
+        2.544,
+        64.424
+      ],
+      [
+        2.343,
+        14.88
+      ],
+      [
+        1.759,
+        2.854
+      ],
+      [
+        0.506,
+        0.35
+      ]
+    ],
+    "B": [
+      [
+        0.945,
+        46.444
+      ],
+      [
+        1.312,
+        14.178
+      ],
+      [
+        0.419,
+        3.223
+      ],
+      [
+        0.116,
+        0.377
+      ]
+    ],
+    "F": [
+      [
+        0.387,
+        20.239
+      ],
+      [
+        0.811,
+        6.609
+      ],
+      [
+        0.475,
+        1.931
+      ],
+      [
+        0.146,
+        0.279
+      ]
+    ],
+    "Sr": [
+      [
+        5.848,
+        104.972
+      ],
+      [
+        4.003,
+        19.367
+      ],
+      [
+        2.342,
+        3.737
+      ],
+      [
+        0.88,
+        0.414
+      ]
+    ],
+    "N": [
+      [
+        0.572,
+        28.847
+      ],
+      [
+        1.043,
+        9.054
+      ],
+      [
+        0.465,
+        2.421
+      ],
+      [
+        0.131,
+        0.317
+      ]
+    ],
+    "Kr": [
+      [
+        2.034,
+        29.999
+      ],
+      [
+        2.927,
+        9.598
+      ],
+      [
+        1.342,
+        1.952
+      ],
+      [
+        0.589,
+        0.299
+      ]
+    ],
+    "Si": [
+      [
+        2.129,
+        57.775
+      ],
+      [
+        2.533,
+        16.476
+      ],
+      [
+        0.835,
+        2.88
+      ],
+      [
+        0.322,
+        0.386
+      ]
+    ],
+    "Sn": [
+      [
+        3.45,
+        59.104
+      ],
+      [
+        3.735,
+        14.179
+      ],
+      [
+        2.118,
+        2.855
+      ],
+      [
+        0.877,
+        0.327
+      ]
+    ],
+    "Sm": [
+      [
+        5.255,
+        28.016
+      ],
+      [
+        4.113,
+        5.037
+      ],
+      [
+        1.743,
+        0.577
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "V": [
+      [
+        3.245,
+        76.379
+      ],
+      [
+        2.698,
+        17.726
+      ],
+      [
+        1.86,
+        3.363
+      ],
+      [
+        0.486,
+        0.374
+      ]
+    ],
+    "Sc": [
+      [
+        3.966,
+        88.96
+      ],
+      [
+        2.917,
+        20.606
+      ],
+      [
+        1.925,
+        3.856
+      ],
+      [
+        0.48,
+        0.399
+      ]
+    ],
+    "Sb": [
+      [
+        3.564,
+        50.487
+      ],
+      [
+        3.844,
+        13.316
+      ],
+      [
+        2.687,
+        2.691
+      ],
+      [
+        0.864,
+        0.316
+      ]
+    ],
+    "Se": [
+      [
+        2.298,
+        38.83
+      ],
+      [
+        2.854,
+        11.536
+      ],
+      [
+        1.456,
+        2.146
+      ],
+      [
+        0.59,
+        0.316
+      ]
+    ],
+    "Co": [
+      [
+        2.367,
+        61.431
+      ],
+      [
+        2.236,
+        14.18
+      ],
+      [
+        1.724,
+        2.725
+      ],
+      [
+        0.515,
+        0.344
+      ]
+    ],
+    "Cm": [
+      [
+        6.46,
+        28.396
+      ],
+      [
+        5.469,
+        4.97
+      ],
+      [
+        2.471,
+        0.554
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Cl": [
+      [
+        1.452,
+        30.935
+      ],
+      [
+        2.292,
+        9.98
+      ],
+      [
+        0.787,
+        2.234
+      ],
+      [
+        0.322,
+        0.323
+      ]
+    ],
+    "Ca": [
+      [
+        4.47,
+        99.523
+      ],
+      [
+        2.971,
+        22.696
+      ],
+      [
+        1.97,
+        4.195
+      ],
+      [
+        0.482,
+        0.417
+      ]
+    ],
+    "Cf": [
+      [
+        6.548,
+        28.461
+      ],
+      [
+        5.526,
+        4.965
+      ],
+      [
+        2.52,
+        0.557
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ce": [
+      [
+        5.007,
+        28.283
+      ],
+      [
+        3.98,
+        5.183
+      ],
+      [
+        1.678,
+        0.589
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Xe": [
+      [
+        3.366,
+        35.509
+      ],
+      [
+        4.147,
+        11.117
+      ],
+      [
+        2.443,
+        2.294
+      ],
+      [
+        0.829,
+        0.289
+      ]
+    ],
+    "Tm": [
+      [
+        5.441,
+        29.149
+      ],
+      [
+        4.51,
+        5.264
+      ],
+      [
+        1.956,
+        0.59
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Cs": [
+      [
+        6.062,
+        155.837
+      ],
+      [
+        5.986,
+        19.695
+      ],
+      [
+        3.303,
+        3.335
+      ],
+      [
+        1.096,
+        0.379
+      ]
+    ],
+    "Cr": [
+      [
+        2.307,
+        78.405
+      ],
+      [
+        2.334,
+        15.785
+      ],
+      [
+        1.823,
+        3.157
+      ],
+      [
+        0.49,
+        0.364
+      ]
+    ],
+    "Cu": [
+      [
+        1.579,
+        62.94
+      ],
+      [
+        1.82,
+        12.453
+      ],
+      [
+        1.658,
+        2.504
+      ],
+      [
+        0.532,
+        0.333
+      ]
+    ],
+    "La": [
+      [
+        4.94,
+        28.716
+      ],
+      [
+        3.968,
+        5.245
+      ],
+      [
+        1.663,
+        0.594
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Li": [
+      [
+        1.611,
+        107.638
+      ],
+      [
+        1.246,
+        30.48
+      ],
+      [
+        0.326,
+        4.533
+      ],
+      [
+        0.099,
+        0.495
+      ]
+    ],
+    "Tl": [
+      [
+        5.932,
+        29.086
+      ],
+      [
+        4.972,
+        5.126
+      ],
+      [
+        2.195,
+        0.572
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Lu": [
+      [
+        5.553,
+        28.907
+      ],
+      [
+        4.58,
+        5.16
+      ],
+      [
+        1.969,
+        0.577
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Th": [
+      [
+        6.264,
+        28.651
+      ],
+      [
+        5.263,
+        5.03
+      ],
+      [
+        2.367,
+        0.563
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ti": [
+      [
+        3.565,
+        81.982
+      ],
+      [
+        2.818,
+        19.049
+      ],
+      [
+        1.893,
+        3.59
+      ],
+      [
+        0.483,
+        0.386
+      ]
+    ],
+    "Te": [
+      [
+        4.785,
+        27.999
+      ],
+      [
+        3.688,
+        5.083
+      ],
+      [
+        1.5,
+        0.581
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Tb": [
+      [
+        5.272,
+        29.046
+      ],
+      [
+        4.347,
+        5.226
+      ],
+      [
+        1.844,
+        0.585
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Tc": [
+      [
+        4.318,
+        28.246
+      ],
+      [
+        3.27,
+        5.148
+      ],
+      [
+        1.287,
+        0.59
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ta": [
+      [
+        5.659,
+        28.807
+      ],
+      [
+        4.63,
+        5.114
+      ],
+      [
+        2.014,
+        0.578
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Yb": [
+      [
+        5.529,
+        28.927
+      ],
+      [
+        4.533,
+        5.144
+      ],
+      [
+        1.945,
+        0.578
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Dy": [
+      [
+        5.332,
+        28.888
+      ],
+      [
+        4.37,
+        5.198
+      ],
+      [
+        1.863,
+        0.581
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "I": [
+      [
+        3.473,
+        39.441
+      ],
+      [
+        4.06,
+        11.816
+      ],
+      [
+        2.522,
+        2.415
+      ],
+      [
+        0.84,
+        0.298
+      ]
+    ],
+    "U": [
+      [
+        6.767,
+        85.951
+      ],
+      [
+        6.729,
+        15.642
+      ],
+      [
+        4.014,
+        2.936
+      ],
+      [
+        1.561,
+        0.335
+      ]
+    ],
+    "Y": [
+      [
+        4.129,
+        27.548
+      ],
+      [
+        3.012,
+        5.088
+      ],
+      [
+        1.179,
+        0.591
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ac": [
+      [
+        6.278,
+        28.323
+      ],
+      [
+        5.195,
+        4.949
+      ],
+      [
+        2.321,
+        0.557
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ag": [
+      [
+        2.036,
+        61.497
+      ],
+      [
+        3.272,
+        11.824
+      ],
+      [
+        2.511,
+        2.846
+      ],
+      [
+        0.837,
+        0.327
+      ]
+    ],
+    "Ir": [
+      [
+        5.754,
+        29.159
+      ],
+      [
+        4.851,
+        5.152
+      ],
+      [
+        2.096,
+        0.57
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Am": [
+      [
+        6.378,
+        29.156
+      ],
+      [
+        5.495,
+        5.102
+      ],
+      [
+        2.495,
+        0.565
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Al": [
+      [
+        2.276,
+        72.322
+      ],
+      [
+        2.428,
+        19.773
+      ],
+      [
+        0.858,
+        3.08
+      ],
+      [
+        0.317,
+        0.408
+      ]
+    ],
+    "As": [
+      [
+        2.399,
+        45.718
+      ],
+      [
+        2.79,
+        12.817
+      ],
+      [
+        1.529,
+        2.28
+      ],
+      [
+        0.594,
+        0.328
+      ]
+    ],
+    "Ar": [
+      [
+        1.274,
+        26.682
+      ],
+      [
+        2.19,
+        8.813
+      ],
+      [
+        0.793,
+        2.219
+      ],
+      [
+        0.326,
+        0.307
+      ]
+    ],
+    "Au": [
+      [
+        2.388,
+        42.866
+      ],
+      [
+        4.226,
+        9.743
+      ],
+      [
+        2.689,
+        2.264
+      ],
+      [
+        1.255,
+        0.307
+      ]
+    ],
+    "At": [
+      [
+        6.133,
+        28.047
+      ],
+      [
+        5.031,
+        4.957
+      ],
+      [
+        2.239,
+        0.558
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "In": [
+      [
+        3.153,
+        66.649
+      ],
+      [
+        3.557,
+        14.449
+      ],
+      [
+        2.818,
+        2.976
+      ],
+      [
+        0.884,
+        0.335
+      ]
+    ],
+    "Mo": [
+      [
+        3.12,
+        72.464
+      ],
+      [
+        3.906,
+        14.642
+      ],
+      [
+        2.361,
+        3.237
+      ],
+      [
+        0.85,
+        0.366
+      ]
+    ]
+  }
+}

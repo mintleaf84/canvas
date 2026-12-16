@@ -1,0 +1,30 @@
+[system]
+task_type = "anharmonic"
+input_structure = "POSCAR"
+pbc_dimension = 3
+[plot]
+auto_plot = .FALSE.
+[potential]
+potential_type = "lj"
+lj_cutoff = 4.5
+[anharmonic]
+output_prefix = "sample"
+supercell_matrix = [3, 3, 3]
+auto_relax = .FALSE.
+symmetry_prec = 1e-05
+displacement_symmetry = .TRUE.
+calculate_scattering = .TRUE.
+qpoint_mesh = [3, 3, 3]
+temperatures = [300.0]
+qpoint_symmetry = .TRUE.
+triplet_symmetry = .TRUE.
+disp_step = 0.0025
+ifc2_disp = 0.0025
+scattering_memory_mb = 64
+symmetry_check = .TRUE.
+asr_mode = iterative
+asr_iters = 50
+asr_tol = 1e-10
+s3_symmetrize = .TRUE.
+pair_cutoff = 4.0
+smearing_width = 0.08

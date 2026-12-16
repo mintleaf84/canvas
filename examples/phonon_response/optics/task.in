@@ -1,0 +1,21 @@
+[system]
+task_type = "phonon"
+input_structure = "POSCAR"
+pbc_dimension = 3
+[phonon]
+output_prefix = "sample"
+auto_relax = false
+auto_kpath = false
+input_fc_file = "fc2.dat"
+ifc_supercell_file = "SPOSCAR"
+supercell_matrix = [-2, 2, 2, 2, -2, 2, 2, 2, -2]
+qpath_spacing = 0.18
+calculate_dos = false
+nac_born_file = "BORN"
+atomic_masses = [22.989769, 35.453]
+calculate_ir = true
+raman_file = "raman.dat"
+laser_wavelength_nm = 532.0
+temperature_k = 300.0
+qpoint_mesh = [3, 3, 3]
+scattering_qpoints = [1.12, 0.07, 0.03, 0.08, 1.16, 0.12]

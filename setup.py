@@ -1,0 +1,88 @@
+"""
+CANVAS: Computational Atomistic Neural-network Versatile Analysis Suite
+Editable build configuration and packaging distribution script.
+"""
+
+from __future__ import annotations
+
+import runpy
+from setuptools import find_packages, setup
+from setuptools.command.build_py import build_py
+
+# Dynamically load metadata without triggering external scientific package imports
+settings_dict = runpy.run_path("src/settings.py")
+pkg_version = str(settings_dict["__version__"])
+pkg_author = str(settings_dict["__author__"])
+pkg_desc = str(settings_dict["__description__"])
+pkg_url = str(settings_dict["__url__"])
+
+# Map flat 'src/' directory structure into the 'canvas' namespace
+sub_packages = find_packages(where="src")
+all_packages = ["canvas"] + [f"canvas.{pkg}" for pkg in sub_packages]
+
+package_dir = {"canvas": "src"}
+for pkg in sub_packages:
+    package_dir[f"canvas.{pkg}"] = "src/" + pkg.replace(".", "/")
+
+class BuildPy(build_py):
+    def find_package_modules(self, package, package_dir):
+        modules = super().find_package_modules(package, package_dir)
+        return [item for item in modules if item[1].isidentifier() and item[1] != "test"]
+
+
+setup(
+    cmdclass={"build_py": BuildPy},
+    name="canvas",
+    version=pkg_version,
+    author=pkg_author,
+    description=pkg_desc,
+    url=pkg_url,
+    license="GPL-3.0-only",
+    license_files=["LICENSE"],
+    packages=all_packages,
+    package_dir=package_dir,
+    package_data={
+        "canvas.crystor": ["data/*.json"],
+        "canvas.potentials.mace_core": ["LICENSE.md", "README.md"],
+        "canvas.geometry": ["README.md"],
+        **{
+            f"canvas.potentials.networks.{provider}": ["LICENSE.txt"]
+            for provider in ("chgnet", "sevenn", "mattersim", "orb_models")
+        },
+    },
+    include_package_data=True,
+    # --------------------------------------------------------------------------
+    entry_points={
+        "console_scripts": [
+            "canvas = canvas.cli:main",
+        ],
+    },
+    install_requires=[
+        "numpy>=1.24",
+        "scipy>=1.10",
+        "matplotlib>=3.8",
+        "spglib>=2.0",
+        "periodictable>=2.0",
+        "threadpoolctl>=3.1",
+        "requests>=2.31",
+        "sympy>=1.12",
+    ],
+    extras_require={
+        "validation": ["PyYAML>=6", "psutil>=5.9"],
+        "chgnet": ["torch>=2.2", "pymatgen>=2024.9", "tqdm"],
+        "sevennet": ["torch>=2.2", "e3nn>=0.5,<0.6", "torch-geometric", "pandas", "tqdm"],
+        "mattersim": ["torch>=2.2", "e3nn>=0.4.4", "pymatgen>=2024.9", "torch-runstats",
+                      "scikit-learn", "loguru", "opt_einsum_fx", "tqdm"],
+        "orb": ["torch>=2.2", "dm-tree"],
+        "nep": ["torch>=2.0"],
+        "mace": ["torch>=2.2,<2.6", "numpy<2", "e3nn>=0.4.4,<0.6",
+                 "opt_einsum_fx", "opt_einsum"],
+    },
+    python_requires=">=3.9",
+    classifiers=[
+        "Programming Language :: Python :: 3",
+        "Topic :: Scientific/Engineering :: Physics",
+        "Topic :: Scientific/Engineering :: Chemistry",
+        "Operating System :: OS Independent",
+    ],
+)

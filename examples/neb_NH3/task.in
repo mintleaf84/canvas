@@ -1,0 +1,92 @@
+# CANVAS example: equivalent Python / task.in / JSON parameters.
+# Run from this directory; see README.md for workflow dependencies.
+
+[workflow]
+example_version = '1.0'
+
+[job.initial_relax.meta]
+
+[job.initial_relax.system]
+task_type = 'relax'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 0
+resume_calc = false
+
+[job.initial_relax.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+dataset_type = 'omol'
+
+[job.initial_relax.relax]
+relax_mode = 'positions'
+force_tol = 0.01
+relax_steps = 150
+output_prefix = '../../benchmark/example_outputs/neb_NH3/initial_relax'
+
+[job.initial_relax.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.final_relax.meta]
+
+[job.final_relax.system]
+task_type = 'relax'
+input_structure = 'final.POSCAR'
+pbc_dimension = 0
+resume_calc = false
+
+[job.final_relax.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+dataset_type = 'omol'
+
+[job.final_relax.relax]
+relax_mode = 'positions'
+force_tol = 0.01
+relax_steps = 150
+output_prefix = '../../benchmark/example_outputs/neb_NH3/final_relax'
+
+[job.final_relax.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.neb.meta]
+structure_from = 'initial_relax'
+final_from = 'final_relax'
+
+[job.neb.system]
+task_type = 'neb'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 0
+resume_calc = false
+
+[job.neb.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+dataset_type = 'omol'
+
+[job.neb.neb]
+final_structure = 'final.POSCAR'
+image_count = 5
+climb_image = true
+spring_constant = 3.0
+interp_method = 'idpp'
+force_tol = 0.02
+max_iters = 250
+optimizer_type = 'fire'
+print_interval = 5
+use_mic = false
+output_prefix = '../../benchmark/example_outputs/neb_NH3/neb'
+
+[job.neb.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1

@@ -1,0 +1,10 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Locate the constrained collinear H + H2 exchange saddle.",
+  "checks": [
+    "See README.md and the archived independent comparisons."
+  ],
+  "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+  "sources": []
+}

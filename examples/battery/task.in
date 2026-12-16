@@ -1,0 +1,11 @@
+[system]
+task_type = battery
+
+[battery]
+working_ion = Li
+metal_energy_ev = -1.5
+host_mass_g_mol = 100.0
+mass_basis = loaded
+insertion_states = [{"x": 0, "energy_ev": -10, "volume_a3": 50}, {"x": 0.5, "energy_ev": -11, "volume_a3": 52}, {"x": 1, "energy_ev": -14.5, "volume_a3": 55}, {"x": 2, "energy_ev": -17, "volume_a3": 60}]
+transport_points = [{"temperature_k":300,"diffusion_cm2_s":1e-8,"density_a3_inv":0.01},{"temperature_k":400,"diffusion_cm2_s":1e-7,"density_a3_inv":0.01},{"temperature_k":600,"diffusion_cm2_s":1e-6,"density_a3_inv":0.01}]
+output_prefix = sample

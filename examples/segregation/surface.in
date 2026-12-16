@@ -1,0 +1,14 @@
+[system]
+task_type = segregation
+input_structure = surface.extxyz
+pbc_dimension = 2
+
+[potential]
+potential_type = eam
+potential_file = CuNi.eam.alloy
+
+[segregation]
+dopant = Ni
+reference_site = 25
+defect_sites = [1, 9, 17, 25, 33, 41, 49, 57]
+output_prefix = ../../benchmark/segregation/cli/surface_in

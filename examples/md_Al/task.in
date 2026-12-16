@@ -1,0 +1,203 @@
+# CANVAS example: equivalent Python / task.in / JSON parameters.
+# Run from this directory; see README.md for workflow dependencies.
+
+[workflow]
+example_version = '1.0'
+
+[job.nvt_bussi.meta]
+
+[job.nvt_bussi.system]
+task_type = 'md'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.nvt_bussi.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.nvt_bussi.md]
+ensemble_type = 'nvt_bussi'
+cell_mode = 'isotropic'
+total_steps = 200
+timestep_fs = 0.5
+temperature_k = 300.0
+pressure_gpa = 0.0
+random_seed = 42
+print_interval = 50
+traj_interval = 5
+auto_plot = true
+output_prefix = '../../benchmark/example_outputs/md_Al/nvt_bussi'
+
+[job.nvt_bussi.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.nvt_nhc.meta]
+
+[job.nvt_nhc.system]
+task_type = 'md'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.nvt_nhc.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.nvt_nhc.md]
+ensemble_type = 'nvt_nhc'
+cell_mode = 'isotropic'
+total_steps = 200
+timestep_fs = 0.5
+temperature_k = 300.0
+pressure_gpa = 0.0
+random_seed = 42
+print_interval = 50
+traj_interval = 5
+auto_plot = true
+output_prefix = '../../benchmark/example_outputs/md_Al/nvt_nhc'
+
+[job.nvt_nhc.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.nvt_langevin.meta]
+
+[job.nvt_langevin.system]
+task_type = 'md'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.nvt_langevin.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.nvt_langevin.md]
+ensemble_type = 'nvt_langevin'
+cell_mode = 'isotropic'
+total_steps = 200
+timestep_fs = 0.5
+temperature_k = 300.0
+pressure_gpa = 0.0
+random_seed = 42
+print_interval = 50
+traj_interval = 5
+auto_plot = true
+output_prefix = '../../benchmark/example_outputs/md_Al/nvt_langevin'
+
+[job.nvt_langevin.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.npt_isotropic.meta]
+
+[job.npt_isotropic.system]
+task_type = 'md'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.npt_isotropic.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.npt_isotropic.md]
+ensemble_type = 'npt_mtk'
+cell_mode = 'isotropic'
+total_steps = 200
+timestep_fs = 0.5
+temperature_k = 300.0
+pressure_gpa = 0.0
+random_seed = 42
+print_interval = 50
+traj_interval = 5
+auto_plot = true
+output_prefix = '../../benchmark/example_outputs/md_Al/npt_isotropic'
+
+[job.npt_isotropic.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.npt_anisotropic.meta]
+
+[job.npt_anisotropic.system]
+task_type = 'md'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.npt_anisotropic.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.npt_anisotropic.md]
+ensemble_type = 'npt_mtk'
+cell_mode = 'anisotropic'
+total_steps = 200
+timestep_fs = 0.5
+temperature_k = 300.0
+pressure_gpa = 0.0
+random_seed = 42
+print_interval = 50
+traj_interval = 5
+auto_plot = true
+output_prefix = '../../benchmark/example_outputs/md_Al/npt_anisotropic'
+
+[job.npt_anisotropic.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.nph_flexible.meta]
+
+[job.nph_flexible.system]
+task_type = 'md'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.nph_flexible.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.nph_flexible.md]
+ensemble_type = 'nph_pr'
+cell_mode = 'flexible'
+total_steps = 200
+timestep_fs = 0.5
+temperature_k = 300.0
+pressure_gpa = 0.0
+random_seed = 42
+print_interval = 50
+traj_interval = 5
+auto_plot = true
+output_prefix = '../../benchmark/example_outputs/md_Al/nph_flexible'
+
+[job.nph_flexible.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1

@@ -1,0 +1,11 @@
+[system]
+task_type = database
+
+[database]
+database_file = results/materials.sqlite
+formula = Ar
+model = lj
+property_name = soec
+status = passed
+max_hull_ev_atom = 0.05
+output_prefix = shortlist

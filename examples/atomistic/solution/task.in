@@ -1,0 +1,7 @@
+[system]
+task_type = "phase"
+[phase]
+solution_ev_atom = [0.12]
+temperatures_k = [400.0, 800.0]
+solute_fractions = [0.4]
+output_prefix = "sample"

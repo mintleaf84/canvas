@@ -1,0 +1,22 @@
+{
+  "reference_version": "1.0",
+  "description": "Monolayer graphene in-plane Young modulus",
+  "comparison_conditions": "Compare the mean static in-plane Young modulus of a flat periodic sheet with the membrane modulus inferred from suspended-sheet AFM indentation. No assumed sheet thickness or C11 substitution is used.",
+  "sources": [
+    {
+      "title": "Measurement of the Elastic Properties and Intrinsic Strength of Monolayer Graphene",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18635798/",
+      "authors": "C. Lee, X. Wei, J. W. Kysar and J. Hone (2008)",
+      "measurement": "AFM nanoindentation of suspended monolayer membranes",
+      "doi": "10.1126/science.1157996"
+    }
+  ],
+  "observables": [
+    {
+      "property": "youngs_2d_mean",
+      "value": 340.0,
+      "unit": "N/m",
+      "source_index": 0
+    }
+  ]
+}

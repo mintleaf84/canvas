@@ -1,0 +1,172 @@
+# CANVAS example: equivalent Python / task.in / JSON parameters.
+# Run from this directory; see README.md for workflow dependencies.
+
+[workflow]
+example_version = '1.0'
+
+[job.canonical.meta]
+
+[job.canonical.system]
+task_type = 'mc'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.canonical.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.canonical.mc]
+mc_mode = 'canonical'
+total_steps = 40
+temperature_k = 800.0
+initial_temperature_k = 800.0
+random_seed = 42
+neighbor_cutoff = 3.0
+relax_substeps = 0
+print_interval = 10
+output_prefix = '../../benchmark/example_outputs/mc_FeNi/canonical'
+
+[job.canonical.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.sgcmc.meta]
+
+[job.sgcmc.system]
+task_type = 'mc'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.sgcmc.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.sgcmc.mc]
+mc_mode = 'sgcmc'
+total_steps = 40
+temperature_k = 800.0
+initial_temperature_k = 800.0
+random_seed = 42
+neighbor_cutoff = 3.0
+relax_substeps = 0
+print_interval = 10
+chemical_potentials = {'Fe': 0.0, 'Ni': 0.0}
+output_prefix = '../../benchmark/example_outputs/mc_FeNi/sgcmc'
+
+[job.sgcmc.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.pt.meta]
+
+[job.pt.system]
+task_type = 'mc'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.pt.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.pt.mc]
+mc_mode = 'pt'
+total_steps = 40
+temperature_k = 800.0
+initial_temperature_k = 800.0
+random_seed = 42
+neighbor_cutoff = 3.0
+relax_substeps = 0
+print_interval = 10
+tempering_replicas = 3
+tempering_temperatures = [400.0, 800.0, 1200.0]
+tempering_swap_interval = 5
+output_prefix = '../../benchmark/example_outputs/mc_FeNi/pt'
+
+[job.pt.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.ga.meta]
+
+[job.ga.system]
+task_type = 'mc'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.ga.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.ga.mc]
+mc_mode = 'ga'
+total_steps = 40
+temperature_k = 800.0
+initial_temperature_k = 800.0
+random_seed = 42
+neighbor_cutoff = 3.0
+relax_substeps = 0
+print_interval = 10
+population_size = 6
+total_generations = 5
+elite_count = 1
+tournament_size = 2
+output_prefix = '../../benchmark/example_outputs/mc_FeNi/ga'
+
+[job.ga.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1
+
+[job.kmc.meta]
+
+[job.kmc.system]
+task_type = 'mc'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 3
+resume_calc = false
+
+[job.kmc.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.kmc.mc]
+mc_mode = 'kmc'
+total_steps = 40
+temperature_k = 800.0
+initial_temperature_k = 800.0
+random_seed = 42
+neighbor_cutoff = 3.0
+relax_substeps = 0
+print_interval = 10
+kmc_mode = 'exchange'
+attempt_frequency = 10000000000000.0
+base_barrier = 0.65
+bep_alpha = 0.5
+output_prefix = '../../benchmark/example_outputs/mc_FeNi/kmc'
+
+[job.kmc.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1

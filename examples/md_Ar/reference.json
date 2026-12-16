@@ -1,0 +1,9 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Check NVE energy drift and trajectory sampling. This short trajectory is not a converged transport measurement.",
+  "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+  "checks": [
+    "Check NVE energy drift and trajectory sampling. This short trajectory is not a converged transport measurement."
+  ]
+}

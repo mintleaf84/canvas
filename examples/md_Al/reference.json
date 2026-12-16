@@ -1,0 +1,9 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Independent NVT, isotropic/anisotropic NPT and flexible-cell NPH runs start from the same orthogonal 32-atom Al cell. Check thermostat/barostat conserved quantities where applicable, temperature, stress and cell trajectories. A 100 fs trajectory cannot establish equilibrium moduli or diffusion.",
+  "comparison_conditions": "Demonstration settings require convergence checks. No direct experimental scalar comparison is implemented; the guidance below is not an executed certification.",
+  "checks": [
+    "Independent NVT, isotropic/anisotropic NPT and flexible-cell NPH runs start from the same orthogonal 32-atom Al cell. Check thermostat/barostat conserved quantities where applicable, temperature, stress and cell trajectories. A 100 fs trajectory cannot establish equilibrium moduli or diffusion."
+  ]
+}

@@ -1,0 +1,28 @@
+[system]
+task_type = "phonon"
+input_structure = "POSCAR"
+pbc_dimension = 3
+[plot]
+auto_plot = .FALSE.
+[potential]
+potential_type = "lj"
+lj_cutoff = 4.5
+[phonon]
+output_prefix = "sample"
+supercell_matrix = [3, 3, 3]
+auto_relax = .FALSE.
+symmetry_prec = 1e-05
+displacement_symmetry = .TRUE.
+symmetry_check = .TRUE.
+phonon_method = "tdep"
+finite_disp = 0.0025
+temperature_k = 8.0
+tdep_mode = "stochastic"
+tdep_samples = 10
+tdep_symmetrize = .TRUE.
+tdep_random_seed = 18
+calculate_dos = .FALSE.
+auto_kpath = .FALSE.
+qpath_segments = [["G", [0, 0, 0], "X", [0.5, 0, 0.5], 5]]
+asr_mode = iterative
+output_fc_file = "fc.npz"

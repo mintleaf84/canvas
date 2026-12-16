@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "relax",
+    "input_structure": "initial.POSCAR",
+    "pbc_dimension": 3,
+    "resume_calc": false
+  },
+  "potential": {
+    "potential_type": "mace",
+    "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+    "dataset_type": "omat_pbe",
+    "compute_device": "cpu",
+    "tensor_dtype": "float64"
+  },
+  "relax": {
+    "relax_method": "single",
+    "relax_mode": "positions",
+    "force_tol": 0.0001,
+    "relax_steps": 35,
+    "output_prefix": "../../benchmark/example_outputs/relax_Si/relax",
+    "optimizer_type": "lbfgs"
+  },
+  "execution": {
+    "cpu_threads": 1,
+    "num_workers": 1,
+    "inference_batch": 1
+  }
+}

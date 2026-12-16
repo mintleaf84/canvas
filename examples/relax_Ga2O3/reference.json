@@ -1,0 +1,9 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Check final force/stress convergence and the relaxed lattice.",
+  "comparison_conditions": "No direct experimental scalar comparison is implemented for this workflow. The checks below are validation guidance, not an executed scientific certification.",
+  "checks": [
+    "Check final force/stress convergence and the relaxed lattice."
+  ]
+}

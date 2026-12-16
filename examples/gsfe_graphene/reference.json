@@ -1,0 +1,10 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Evaluate the rigid bilayer graphene sliding surface at fixed separation.",
+  "checks": [
+    "See README.md and the archived independent comparisons."
+  ],
+  "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+  "sources": []
+}

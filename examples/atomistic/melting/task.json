@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "free_energy"
+  },
+  "free_energy": {
+    "estimator": "melting",
+    "enthalpy_table": [
+      [
+        65.0,
+        0.006
+      ],
+      [
+        90.0,
+        0.006
+      ]
+    ],
+    "reference_delta_g": [
+      0.0006
+    ],
+    "output_prefix": "sample"
+  }
+}

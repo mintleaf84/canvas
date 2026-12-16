@@ -1,0 +1,12 @@
+{
+  "cold": {"temperature_K": 70, "source": "lj-steady/T070.00_r00", "seed": 151976296, "repeats": [4,4,10], "bins": 32, "production_steps": 5250, "primary_ps": [10,42], "diagnostic_windows_ps": [[10,26],[10,32]]},
+  "hot": {"temperature_K": 79, "source": "lj-steady/T079.00_r00", "seed": 194355479, "repeats": [4,4,15], "nominal_solid_cells": 10, "nominal_liquid_cells": 5, "bins": 48, "production_steps": 3250, "primary_ps": [10,26], "diagnostic_windows_ps": [[10,18]]},
+  "tracking_origin_ps": 8.0, "dt_fs": 8.0, "frame_stride": 25,
+  "pressure_GPa": 0.0, "thermostat_fs": 1800.0, "barostat_fs": 1800.0,
+  "pair": {"epsilon_eV": 0.01032, "sigma_A": 3.405, "cutoff_A": 8.5125, "mass_u": 39.95, "energy_shift": true, "tail": false},
+  "thermo_limits": {"mean_T_error_K": 1.0, "half_T_difference_K": 2.0, "mean_Pzz_error_GPa": 0.003, "half_Pzz_difference_GPa": 0.004},
+  "q6_cutoff_A": 4.8, "q6_overlap": 0.7, "min_solid_bonds": 7, "profile_level": 0.5,
+  "absolute_velocity_margin_m_s": 1.0, "relative_velocity_margin": 0.25,
+  "wall_budget_s": 900, "md_stop_s": 770,
+  "selection": "Replica r00 of each existing endpoint, chosen by ID. One shared preparation per engine pair. Fit only fully covered predeclared windows. Diagnostic windows cannot replace the primary decision."
+}

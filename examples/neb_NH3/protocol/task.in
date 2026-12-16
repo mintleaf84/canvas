@@ -1,0 +1,24 @@
+[system]
+task_type = neb
+input_structure = initial_relaxed.vasp
+pbc_dimension = 0
+
+[potential]
+potential_type = mace
+potential_file = ../../../models/mace_model.model
+dataset_type = omol
+compute_device = cpu
+tensor_dtype = float64
+
+[neb]
+final_structure = final_relaxed.vasp
+image_count = 5
+climb_image = true
+spring_constant = 3.0
+interp_method = idpp
+force_tol = 0.02
+max_iters = 250
+optimizer_type = fire
+print_interval = 5
+use_mic = false
+output_prefix = canvas

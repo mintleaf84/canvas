@@ -1,0 +1,22 @@
+{
+  "cold": {
+    "prepare": true,
+    "compare_archive_prefix": false,
+    "source": "lj-steady/T070.00_r00",
+    "repeats": [4, 4, 15],
+    "nominal_solid_cells": 5,
+    "nominal_liquid_cells": 10,
+    "bins": 48,
+    "production_steps": 5250,
+    "primary_ps": [10, 42],
+    "diagnostic_windows_ps": [[10, 26], [10, 32]]
+  },
+  "hot": {
+    "prepare": false,
+    "source": "lj-window-thickness-20261212/79K",
+    "prepared_sha256": "c421c2ef5fcc74f61ab86a09f19f748922ced4ecadfd92a3e14a16419fb6a65b",
+    "production_steps": 7250,
+    "primary_ps": [10, 58],
+    "diagnostic_windows_ps": [[10, 26], [10, 42], [26, 58]]
+  }
+}

@@ -1,0 +1,17 @@
+[system]
+task_type = fracture
+input_structure = NiSigma5.extxyz
+pbc_dimension = 3
+
+[potential]
+potential_type = eam
+potential_file = CuNi.eam.alloy
+
+[fracture]
+fracture_type = grain_boundary
+separation_range = [-0.4, 8.0]
+separation_step = 0.05
+split_after = 8
+dopant = Cu
+solute_sites = [71]
+output_prefix = ../../benchmark/fracture/cli/NiSigma5_in

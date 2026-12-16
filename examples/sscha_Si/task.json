@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "sscha",
+    "input_structure": "initial.POSCAR",
+    "pbc_dimension": 3,
+    "resume_calc": false
+  },
+  "potential": {
+    "potential_type": "mace",
+    "potential_file": "../../benchmark/tutorial_runs/environment_snapshot/mace-mh-1.model",
+    "dataset_type": "omat_pbe",
+    "compute_device": "cpu",
+    "tensor_dtype": "float64"
+  },
+  "sscha": {
+    "supercell_matrix": [
+      1,
+      1,
+      1
+    ],
+    "auto_relax": false,
+    "temperature_k": 100.0,
+    "init_disp_delta": 0.004,
+    "seed": 42,
+    "num_samples": 10,
+    "max_iters": 1,
+    "freq_conv_tol": 0.1,
+    "relax_positions": false,
+    "extract_fc3": false,
+    "calculate_scattering": false,
+    "output_prefix": "../../benchmark/example_outputs/sscha_Si/sscha"
+  },
+  "execution": {
+    "cpu_threads": 1,
+    "num_workers": 1,
+    "inference_batch": 1
+  }
+}

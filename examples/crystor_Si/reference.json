@@ -1,0 +1,9 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Small-budget silicon structure search. The supplied cell is a launch input; stochastic trials generate candidates. Search completeness is not guaranteed by this example.",
+  "comparison_conditions": "No direct experimental scalar comparison is implemented; inspect convergence and numerical consistency before scientific interpretation.",
+  "checks": [
+    "Small-budget silicon structure search. The supplied cell is a launch input; stochastic trials generate candidates. Search completeness is not guaranteed by this example."
+  ]
+}

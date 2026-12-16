@@ -1,0 +1,26 @@
+{
+  "reference_version": "1.0",
+  "description": "Silicon zone-centre Raman optical phonon",
+  "comparison_conditions": "The mean of the three Gamma optical branches of the relaxed two-atom primitive is compared in cm^-1 with a 300 K Raman line. The harmonic calculation does not include a finite-temperature line shift.",
+  "sources": [
+    {
+      "title": "Raman Scattering by Silicon and Germanium",
+      "url": "https://doi.org/10.1103/PhysRev.155.712",
+      "authors": "J. H. Parker, Jr., D. W. Feldman and M. Ashkin (1967)",
+      "temperature_k": 300.0,
+      "measurement": "first-order Raman scattering",
+      "doi": "10.1103/PhysRev.155.712"
+    }
+  ],
+  "observables": [
+    {
+      "property": "gamma_optical_cm1",
+      "job": "phonon",
+      "value": 520.2,
+      "uncertainty": 0.5,
+      "unit": "cm^-1",
+      "temperature_k": 300.0,
+      "source_index": 0
+    }
+  ]
+}

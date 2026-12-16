@@ -1,0 +1,43 @@
+# CANVAS example: equivalent Python / task.in / JSON parameters.
+# Run from this directory; see README.md for workflow dependencies.
+
+[workflow]
+example_version = '1.0'
+
+[job.search.meta]
+
+[job.search.system]
+task_type = 'crystor'
+input_structure = 'initial.POSCAR'
+pbc_dimension = 2
+resume_calc = false
+
+[job.search.potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+dataset_type = 'omat_pbe'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[job.search.crystor]
+target_formula = 'MoS2'
+lattice_dim = '2D'
+formula_units = '1'
+symmetry_groups = '72,78'
+target_phases = 2
+max_trials = 10
+random_seed = 42
+relax_atoms = true
+relax_cell = true
+relax_axes = 'xy'
+relax_method = 'fire_lbfgs'
+relax_steps = 200
+force_tol = 0.02
+export_format = 'both'
+output_directory = '../../benchmark/example_outputs/crystor_MoS2/structures'
+output_prefix = '../../benchmark/example_outputs/crystor_MoS2/crystor'
+
+[job.search.execution]
+cpu_threads = none
+num_workers = 1
+inference_batch = 1

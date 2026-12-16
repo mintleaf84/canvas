@@ -1,0 +1,202 @@
+[
+  {
+    "canvas_entry": "task:anharmonic.symmetry_prec",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The resolver exposes symmetry_prec and symprec. IFC3 uses real-space cutoff and index/translation symmetrization without consuming this precision.",
+    "evidence": "src/anharmonic/schema.py:85,497; src/anharmonic/engine.py:120,262,475"
+  },
+  {
+    "canvas_entry": "task:anharmonic.q_grid_type",
+    "option": "mp",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The runtime rejects shifted Monkhorst-Pack grids before solving because the gamma-centered integer momentum triplet construction does not close on the shifted grid.",
+    "evidence": "src/anharmonic/scattering.py:130-138,559-564"
+  },
+  {
+    "canvas_entry": "task:qha.hermitian_tol",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "partial",
+    "reason": "QHA forwards this value to the harmonic solver, but the fixed-volume comparisons do not vary non-Hermitian errors around the tolerance threshold.",
+    "evidence": "src/qha/engine.py:210-250; closure_qha_acoustic_modes"
+  },
+  {
+    "canvas_entry": "task:sscha.asr_iters",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "partial",
+    "reason": "SSCHA runs stochastic IFC3 ASR, but the harmonic fixed point has zero IFC3 and does not discriminate iteration budgets. The independent triplet projection check validates the projector separately.",
+    "evidence": "src/sscha/engine.py:535-553; schema_sscha_harmonic_controls; schema_ifc3_asr_iterative"
+  },
+  {
+    "canvas_entry": "task:unfolding.asr_type",
+    "option": "reciprocal",
+    "owner": "",
+    "disposition": "partial",
+    "reason": "Both IFC extraction and unfolding rewrite reciprocal to simple. The simple ASR returns an independently verified spectrum, but the reciprocal execution route is bypassed.",
+    "evidence": "src/unfolding/schema.py:407-413; src/unfolding/dynmat.py:36-42; schema_unfolding_asr_projection"
+  },
+  {
+    "canvas_entry": "task:unfolding.mesh_symmetry",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The unfolded DOS always deduplicates time-reversal partners. The mesh_symmetry switch does not enable the crystallographic mesh covariance path in this solver.",
+    "evidence": "src/unfolding/engine.py:330-415; src/phonon/dos.py:313-331"
+  },
+  {
+    "canvas_entry": "task:unfolding.auto_kpath",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "partial",
+    "reason": "The controller can standardize the geometry during IFC extraction, but the unfolding path falls back to its internal geometry heuristic when a path is omitted. The standardized path constructed during extraction is not consumed.",
+    "evidence": "src/controller.py:403-423; src/phonon/engine.py:175-191; src/unfolding/engine.py:164-198,498-502"
+  },
+  {
+    "canvas_entry": "task:unfolding.sort_bands",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The controller only extracts IFCs from the harmonic engine. Mode weights and bands are reconstructed by the unfolding engine without consulting sort_bands.",
+    "evidence": "src/controller.py:403-423; src/unfolding/engine.py:550-625"
+  },
+  {
+    "canvas_entry": "task:unfolding.calculate_velocity",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The unfolding workflow does not evaluate or export group velocities. The harmonic velocity stage is skipped because the controller calls extract_ifc() only.",
+    "evidence": "src/controller.py:403-423; src/unfolding/result.py:25-54; closure_phonon_chain_modes"
+  },
+  {
+    "canvas_entry": "task:unfolding.calculate_adp",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The unfolding workflow never evaluates or exports atomic displacement tensors. The harmonic ADP stage is outside extract_ifc().",
+    "evidence": "src/controller.py:403-423; src/unfolding/result.py:25-54; src/phonon/engine.py:1129"
+  },
+  {
+    "canvas_entry": "task:unfolding.adp_temperatures",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "No unfolding atomic displacement tensor is produced at any temperature. The harmonic path supports temperatures after IFC extraction.",
+    "evidence": "src/controller.py:403-423; src/unfolding/result.py:25-54; src/phonon/engine.py:1129"
+  },
+  {
+    "canvas_entry": "task:unfolding.animate_band",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "Unfolding does not export eigenmode animations. Its spectral result lacks the mode eigenvectors and exporter available through harmonic PhononResult.",
+    "evidence": "src/unfolding/result.py:25-54; src/phonon/result.py:888"
+  },
+  {
+    "canvas_entry": "task:unfolding.animate_qpoint",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "Unfolding does not call the mode exporter, so the selected q-point cannot alter an animation.",
+    "evidence": "src/controller.py:403-423; src/unfolding/result.py:25-54; src/phonon/result.py:888"
+  },
+  {
+    "canvas_entry": "task:unfolding.animate_format",
+    "option": "vesta",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The vesta animation writer is reachable through harmonic PhononEngine.run(). The unfolding controller invokes extract_ifc() only and UnfoldingResult has no equivalent writer.",
+    "evidence": "src/controller.py:403-423; src/unfolding/result.py:25-54; src/phonon/result.py:888"
+  },
+  {
+    "canvas_entry": "task:unfolding.animate_format",
+    "option": "axsf",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The axsf animation writer is reachable through harmonic PhononEngine.run(). The unfolding controller invokes extract_ifc() only and UnfoldingResult has no equivalent writer.",
+    "evidence": "src/controller.py:403-423; src/unfolding/result.py:25-54; src/phonon/result.py:888"
+  },
+  {
+    "canvas_entry": "task:unfolding.animate_format",
+    "option": "extxyz",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The extxyz animation writer is reachable through harmonic PhononEngine.run(). The unfolding controller invokes extract_ifc() only and UnfoldingResult has no equivalent writer.",
+    "evidence": "src/controller.py:403-423; src/unfolding/result.py:25-54; src/phonon/result.py:888"
+  },
+  {
+    "canvas_entry": "task:unfolding.animate_scale",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "Unfolding does not call an exporter for mode animations or arrows, leaving the amplitude setting without a consumer.",
+    "evidence": "src/unfolding/result.py:25-54; src/phonon/result.py:888"
+  },
+  {
+    "canvas_entry": "task:unfolding.unfold_band",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The controller always runs the unfolding engine on this explicit task. The master switch is normalized by the schema but never read during dispatch or solving.",
+    "evidence": "src/unfolding/schema.py:62-68,543; src/controller.py:396-423; src/unfolding/engine.py:492-650"
+  },
+  {
+    "canvas_entry": "task:unfolding.unfold_supercell",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The canonical mapping dimension is documented independently of IFC sampling. The engine takes its matrix from the input IFC container, so this field does not establish an independent unfolding geometry.",
+    "evidence": "src/unfolding/schema.py:70-77,365-372; src/controller.py:403-423; src/unfolding/engine.py:87-96"
+  },
+  {
+    "canvas_entry": "task:unfolding.relax_mode",
+    "option": "positions",
+    "owner": "",
+    "disposition": "partial",
+    "reason": "The positions choice passes schema validation but PhononEngine chooses ionic-only versus full relaxation using its vacuum heuristic, independent of this input.",
+    "evidence": "src/unfolding/schema.py:93-100; src/controller.py:403-415; src/phonon/engine.py:443-491"
+  },
+  {
+    "canvas_entry": "task:unfolding.relax_mode",
+    "option": "full",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The full choice passes schema validation but PhononEngine chooses ionic-only versus full relaxation using its vacuum heuristic, independent of this input.",
+    "evidence": "src/unfolding/schema.py:93-100; src/controller.py:403-415; src/phonon/engine.py:443-491"
+  },
+  {
+    "canvas_entry": "task:unfolding.relax_mode",
+    "option": "clamped",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The clamped choice passes schema validation but PhononEngine chooses ionic-only versus full relaxation using its vacuum heuristic, independent of this input.",
+    "evidence": "src/unfolding/schema.py:93-100; src/controller.py:403-415; src/phonon/engine.py:443-491"
+  },
+  {
+    "canvas_entry": "task:unfolding.max_iters",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The unfolding schema defines an optimizer budget, but the actual pre-relaxation uses the internal hard-coded 200-step call in PhononEngine.",
+    "evidence": "src/unfolding/schema.py:112-119; src/controller.py:403-415; src/phonon/engine.py:484-489"
+  },
+  {
+    "canvas_entry": "task:unfolding.q_symmetry_prec",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The mapper checks fractional quotient coset matching with fixed thresholds. The user-visible reciprocal matching tolerance is never passed to the mapper.",
+    "evidence": "src/unfolding/schema.py:287-294; src/unfolding/mapper.py:303-326"
+  },
+  {
+    "canvas_entry": "task:unfolding.degen_tol",
+    "option": "parameter",
+    "owner": "",
+    "disposition": "blocked",
+    "reason": "The branch reconstruction reads the weight threshold and operating solver order. Delegation does not pass the configurable degeneracy tolerance to a clustering calculation.",
+    "evidence": "src/unfolding/schema.py:306-312; src/unfolding/engine.py:550-625; src/unfolding/dynmat.py:297-312"
+  }
+]

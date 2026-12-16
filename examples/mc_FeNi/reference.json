@@ -1,0 +1,9 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Canonical swaps, semi-grand transmutation, parallel tempering, genetic search and exchange KMC demonstrate different algorithms. SGCMC chemical potentials are explicit illustrative model values, not calibrated phase-equilibrium references. KMC attempt frequency and barrier are illustrative inputs, not measured FeNi kinetics. Genetic search is optimization, not equilibrium sampling.",
+  "comparison_conditions": "Demonstration settings require convergence checks. No direct experimental scalar comparison is implemented; the guidance below is not an executed certification.",
+  "checks": [
+    "Canonical swaps, semi-grand transmutation, parallel tempering, genetic search and exchange KMC demonstrate different algorithms. SGCMC chemical potentials are explicit illustrative model values, not calibrated phase-equilibrium references. KMC attempt frequency and barrier are illustrative inputs, not measured FeNi kinetics. Genetic search is optimization, not equilibrium sampling."
+  ]
+}

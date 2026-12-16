@@ -1,0 +1,10 @@
+{
+  "reference_version": "1.0",
+  "reference_kind": "validation_plan",
+  "description": "Return a distorted two-atom silicon basis to its fixed-cell minimum.",
+  "checks": [
+    "See README.md and the archived independent comparisons."
+  ],
+  "comparison_conditions": "Compare the numerical method via the ASE calculator or analytical training labels. These controls do not measure model accuracy.",
+  "sources": []
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "system": {
+    "task_type": "free_energy"
+  },
+  "free_energy": {
+    "estimator": "umbrella",
+    "temperature_k": 300,
+    "windows": [
+      {
+        "center": -0.5,
+        "stiffness": 0.05,
+        "samples": [
+          -1.5,
+          -1.0,
+          -0.5,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "center": 0.5,
+        "stiffness": 0.05,
+        "samples": [
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          1.5
+        ]
+      }
+    ],
+    "bin_edges": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "output_prefix": "sample"
+  }
+}

@@ -1,0 +1,40 @@
+[system]
+task_type = 'coexistence'
+input_structure = 'initial.POSCAR'
+output_prefix = '../../benchmark/coexistence/al-independent-scout/al'
+pbc_dimension = 3
+
+[potential]
+potential_type = 'mace'
+potential_file = '../../models/mace_model.model'
+compute_device = 'cpu'
+tensor_dtype = 'float64'
+
+[coexistence]
+temperature_grid_k = [850, 1050]
+melting_prepare_temperature_k = 2800
+target_pressure = 0.000101325
+timestep_fs = 4
+taut_fs = 200
+taup_fs = 800
+solid_equil_steps = 250
+melt_steps = 350
+cool_steps = 150
+settle_steps = 500
+production_steps = 1250
+trajectory_interval = 5
+site_cutoff = 3.6
+profile_bins = 48
+profile_level = 0.5
+fit_window_ps = [1, 5]
+fit_temperature_relative_tolerance = 0.05
+fit_pressure_tolerance_gpa = 0.1
+steady_velocity_tolerance_m_s = 1
+steady_velocity_relative_tolerance = 0.25
+replicas = 1
+random_seed = 20261212
+output_directory = '../../benchmark/coexistence/al-independent-scout'
+auto_plot = True
+
+[execution]
+cpu_threads = 1

@@ -1,0 +1,47 @@
+{
+  "example_version": "1.0",
+  "jobs": [
+    {
+      "id": "search",
+      "config": {
+        "schema_version": "1.0",
+        "system": {
+          "task_type": "crystor",
+          "input_structure": "initial.POSCAR",
+          "pbc_dimension": 2,
+          "resume_calc": false
+        },
+        "potential": {
+          "potential_type": "mace",
+          "potential_file": "../../models/mace_model.model",
+          "dataset_type": "omat_pbe",
+          "compute_device": "cpu",
+          "tensor_dtype": "float64"
+        },
+        "crystor": {
+          "target_formula": "MoS2",
+          "lattice_dim": "2D",
+          "formula_units": "1",
+          "symmetry_groups": "72,78",
+          "target_phases": 2,
+          "max_trials": 10,
+          "random_seed": 42,
+          "relax_atoms": true,
+          "relax_cell": true,
+          "relax_axes": "xy",
+          "relax_method": "fire_lbfgs",
+          "relax_steps": 200,
+          "force_tol": 0.02,
+          "export_format": "both",
+          "output_directory": "../../benchmark/example_outputs/crystor_MoS2/structures",
+          "output_prefix": "../../benchmark/example_outputs/crystor_MoS2/crystor"
+        },
+        "execution": {
+          "cpu_threads": null,
+          "num_workers": 1,
+          "inference_batch": 1
+        }
+      }
+    }
+  ]
+}

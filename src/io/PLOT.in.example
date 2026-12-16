@@ -1,0 +1,64 @@
+# Copy this file to plot.in in the working directory.
+# Explicit method arguments take precedence over these settings.
+plot_preset = 'paper'
+figure_format = 'pdf'
+figure_width = 8.0
+figure_height = 5.0
+figure_dpi = 300
+# Save each property in its own file; retain comparisons within one property.
+separate_figures = .TRUE.
+transparent_background = .FALSE.
+save_bbox = 'tight'
+save_pad_inches = 0.1
+
+font_family = 'sans-serif'
+global_font_size = 11.0
+label_font_size = 12.0
+title_font_size = 13.0
+tick_font_size = 10.0
+legend_font_size = 10.0
+
+line_colors = [
+    '#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd',
+    '#8c564b', '#e377c2', '#7f7f7f', '#bcbd22', '#17becf',
+    '#aec7e8', '#ffbb78', '#98df8a', '#ff9896', '#c5b0d5',
+    '#c49c94', '#f7b6d2', '#c7c7c7', '#dbdb8d', '#9edae5',
+]
+marker_colors = [
+    '#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd',
+    '#8c564b', '#e377c2', '#7f7f7f', '#bcbd22', '#17becf',
+    '#aec7e8', '#ffbb78', '#98df8a', '#ff9896', '#c5b0d5',
+    '#c49c94', '#f7b6d2', '#c7c7c7', '#dbdb8d', '#9edae5',
+]
+line_styles = ['-']
+line_widths = [1.5]
+line_alpha = [1.0]
+marker_symbols = ['None']
+marker_sizes = [16.0]
+marker_alpha = [1.0]
+marker_scale = 1.0
+marker_follow_line = .TRUE.
+
+show_legend = .TRUE.
+legend_location = 'best'
+legend_columns = 1
+legend_frame = .TRUE.
+show_grid = .TRUE.
+grid_color = '#b0b0b0'
+grid_style = ':'
+grid_width = 0.8
+grid_alpha = 0.5
+
+# Leave scientific labels, limits, and axis scales to individual plotters.
+x_label = None
+y_label = None
+x_limits = None
+y_limits = None
+
+# Colormap and colorbar settings apply to scalar-colored plots.
+color_map = 'viridis'
+contour_levels = 50
+contour_limits = None
+display_colorbar = .TRUE.
+colorbar_shrink = 0.8
+colorbar_orientation = 'vertical'

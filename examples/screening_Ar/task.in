@@ -1,0 +1,26 @@
+[system]
+task_type = "crystor"
+[plot]
+auto_plot = false
+[potential]
+potential_type = "lj"
+lj_cutoff = 5.5
+[crystor]
+target_formula = "Ar"
+formula_units = "4"
+symmetry_groups = "225"
+group_sampling = "adaptive"
+max_trials = 1
+random_seed = 73
+stop_on_target_phases = false
+relax_steps = 100
+force_tol = 0.005
+relax_method = "fire_lbfgs"
+relax_cell = true
+relax_atoms = true
+output_directory = "results"
+resume_search = true
+save_database = true
+screen_tasks = ["soec"]
+volume_factor = 1.6
+output_prefix = "sample"

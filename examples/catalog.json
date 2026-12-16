@@ -1,0 +1,249 @@
+[
+  {
+    "folder": "single_point_Ar",
+    "name": "input",
+    "scripts": [],
+    "notes": "Verify potential energy, forces, and stress for a single interacting pair."
+  },
+  {
+    "folder": "eos_diamond",
+    "name": "input",
+    "scripts": [],
+    "notes": ""
+  },
+  {
+    "folder": "soec_diamond",
+    "name": "input",
+    "scripts": [],
+    "notes": ""
+  },
+  {
+    "folder": "soec_graphene",
+    "name": "input",
+    "scripts": [],
+    "notes": ""
+  },
+  {
+    "folder": "phonon_Si",
+    "name": "input",
+    "scripts": [],
+    "notes": ""
+  },
+  {
+    "folder": "qha_Si",
+    "name": "input",
+    "scripts": [],
+    "notes": "Semiconductor and metal provide distinct experimental heat-capacity checks. Supercell, mesh and volume-window convergence must be assessed for research."
+  },
+  {
+    "folder": "qha_Al",
+    "name": "input",
+    "scripts": [],
+    "notes": "Semiconductor and metal provide distinct experimental heat-capacity checks. Supercell, mesh and volume-window convergence must be assessed for research."
+  },
+  {
+    "folder": "relax_Ga2O3",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check final force/stress convergence and the relaxed lattice."
+  },
+  {
+    "folder": "gsfe_BN",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check periodic gamma-surface closure and reference-energy subtraction; negative energies remain allowed."
+  },
+  {
+    "folder": "toec_diamond",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check strain-window convergence and symmetry of the nonlinear elastic response."
+  },
+  {
+    "folder": "tensile_Al",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check initial stress, deformation increments and relaxation convergence; ideal strength is not a measured sample tensile strength."
+  },
+  {
+    "folder": "anharmonic_diamond",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check IFC exchange/translation constraints and mesh/supercell convergence before comparing thermal conductivity."
+  },
+  {
+    "folder": "md_Ar",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check NVE energy drift and trajectory sampling. This short trajectory is not a converged transport measurement."
+  },
+  {
+    "folder": "mc_CuAu",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check fixed composition, acceptance statistics and ordering with multiple independent annealing seeds."
+  },
+  {
+    "folder": "neb_NH3",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "final.POSCAR",
+      "initial.POSCAR"
+    ],
+    "notes": "Check endpoint relaxation, identical atom ordering, saddle forces and image-count convergence."
+  },
+  {
+    "folder": "unfolding_graphene",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Check projection weight sums and recovery of primitive branches for a pristine repeated crystal."
+  },
+  {
+    "folder": "train_CHO",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "solvent_mace_small1_train.xyz"
+    ],
+    "notes": "Check species reference energies, train/validation split and held-out energy/force errors. Training labels are not experimental observations."
+  },
+  {
+    "folder": "sscha_Al",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Small sampling demonstration; increase samples, iterations and supercell and verify convergence before finite-temperature interpretation."
+  },
+  {
+    "folder": "crystor_Si",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Small-budget silicon structure search. The supplied cell is a launch input; stochastic trials generate candidates. Search completeness is not guaranteed by this example."
+  },
+  {
+    "folder": "phonon_diamond",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Compare FD, stochastic TDEP and classical-MD TDEP at the same fixed cell. Examine IFC symmetry, force-fit residuals and sampling convergence. Finite-temperature effective IFCs need not equal 0 K FD; 400 MD steps are a workflow demonstration only."
+  },
+  {
+    "folder": "md_Al",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Independent NVT, isotropic/anisotropic NPT and flexible-cell NPH runs start from the same orthogonal 32-atom Al cell. Check thermostat/barostat conserved quantities where applicable, temperature, stress and cell trajectories. A 100 fs trajectory cannot establish equilibrium moduli or diffusion."
+  },
+  {
+    "folder": "mc_FeNi",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Canonical swaps, semi-grand transmutation, parallel tempering, genetic search and exchange KMC demonstrate different algorithms. SGCMC chemical potentials are explicit illustrative model values, not calibrated phase-equilibrium references. KMC attempt frequency and barrier are illustrative inputs, not measured FeNi kinetics. Genetic search is optimization, not equilibrium sampling."
+  },
+  {
+    "folder": "crystor_MoS2",
+    "name": "input",
+    "scripts": [],
+    "input_files": [
+      "initial.POSCAR"
+    ],
+    "notes": "Low-budget monolayer search across layer groups 72 and 78 with in-plane cell relaxation. Input coordinates are a launch structure, not search constraints. Only converged candidates are ranked. Inspect relaxed geometry to distinguish H/T coordination; initial layer-group labels do not certify relaxed symmetry or search completeness."
+  },
+  {
+    "folder": "anharmonic_H2",
+    "name": "input",
+    "scripts": [],
+    "notes": "Check the axial IFC3 of H2 by numerical differentiation of MACE forces."
+  },
+  {
+    "folder": "eos_Al",
+    "name": "input",
+    "scripts": [],
+    "notes": "Fit the equation of state of fcc Al and compare with the ASE BM3 fit."
+  },
+  {
+    "folder": "gsfe_graphene",
+    "name": "input",
+    "scripts": [],
+    "notes": "Evaluate the rigid bilayer graphene sliding surface at fixed separation."
+  },
+  {
+    "folder": "neb_H3",
+    "name": "input",
+    "scripts": [],
+    "notes": "Locate the constrained collinear H + H2 exchange saddle."
+  },
+  {
+    "folder": "relax_Si",
+    "name": "input",
+    "scripts": [],
+    "notes": "Return a distorted two-atom silicon basis to its fixed-cell minimum."
+  },
+  {
+    "folder": "sscha_Si",
+    "name": "input",
+    "scripts": [],
+    "notes": "Compare zone-center trial and auxiliary SCHA frequencies of silicon."
+  },
+  {
+    "folder": "tensile_Si",
+    "name": "input",
+    "scripts": [],
+    "notes": "Check clamped uniaxial silicon stress for strains up to 3 percent."
+  },
+  {
+    "folder": "toec_C",
+    "name": "input",
+    "scripts": [],
+    "notes": "Extract the clamped axial third-order coefficient of a uniform carbon chain."
+  },
+  {
+    "folder": "train_H2",
+    "name": "input",
+    "scripts": [],
+    "notes": "Fit and deploy a real CPU MACE model using labeled harmonic dimers."
+  },
+  {
+    "folder": "unfolding_Al",
+    "name": "input",
+    "scripts": [],
+    "notes": "Recover the primitive fcc aluminium bands from a pristine repeated cell."
+  }
+]
