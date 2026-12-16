@@ -7,22 +7,22 @@ formulas; `train_CHO` names the C/H/O species present in its labelled dataset.
 
 | Task | Example folders |
 | --- | --- |
-| anharmonic | anharmonic_diamond, anharmonic_H2 |
-| crystor | crystor_Si, crystor_MoS2 |
-| eos | eos_diamond, eos_Al |
-| gsfe | gsfe_BN, gsfe_graphene |
-| mc | mc_CuAu, mc_FeNi |
-| md | md_Ar, md_Al |
-| neb | neb_NH3, neb_H3 |
-| phonon | phonon_Si, phonon_diamond |
-| qha | qha_Si, qha_Al |
-| relax | relax_Ga2O3, relax_Si |
-| soec | soec_diamond, soec_graphene |
-| sscha | sscha_Al, sscha_Si |
-| tensile | tensile_Al, tensile_Si |
-| toec | toec_diamond, toec_C |
-| train | train_CHO, train_H2 |
-| unfolding | unfolding_graphene, unfolding_Al |
+| anharmonic | [anharmonic_diamond](./anharmonic_diamond/README.md), [anharmonic_H2](./anharmonic_H2/README.md) |
+| crystor | [crystor_Si](./crystor_Si/README.md), [crystor_MoS2](./crystor_MoS2/README.md) |
+| eos | [eos_diamond](./eos_diamond/README.md), [eos_Al](./eos_Al/README.md) |
+| gsfe | [gsfe_BN](./gsfe_BN/README.md), [gsfe_graphene](./gsfe_graphene/README.md) |
+| mc | [mc_CuAu](./mc_CuAu/README.md), [mc_FeNi](./mc_FeNi/README.md) |
+| md | [md_Ar](./md_Ar/README.md), [md_Al](./md_Al/README.md) |
+| neb | [neb_NH3](./neb_NH3/README.md), [neb_H3](./neb_H3/README.md) |
+| phonon | [phonon_Si](./phonon_Si/README.md), [phonon_diamond](./phonon_diamond/README.md) |
+| qha | [qha_Si](./qha_Si/README.md), [qha_Al](./qha_Al/README.md) |
+| relax | [relax_Ga2O3](./relax_Ga2O3/README.md), [relax_Si](./relax_Si/README.md) |
+| soec | [soec_diamond](./soec_diamond/README.md), [soec_graphene](./soec_graphene/README.md) |
+| sscha | [sscha_Al](./sscha_Al/README.md), [sscha_Si](./sscha_Si/README.md) |
+| tensile | [tensile_Al](./tensile_Al/README.md), [tensile_Si](./tensile_Si/README.md) |
+| toec | [toec_diamond](./toec_diamond/README.md), [toec_C](./toec_C/README.md) |
+| train | [train_CHO](./train_CHO/README.md), [train_H2](./train_H2/README.md) |
+| unfolding | [unfolding_graphene](./unfolding_graphene/README.md), [unfolding_Al](./unfolding_Al/README.md) |
 
 Each native calculation folder contains equivalent `run.py`, `task.in`, and
 `task.json` templates,
