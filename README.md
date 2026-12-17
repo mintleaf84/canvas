@@ -163,9 +163,25 @@ five invocation methods using the installed CANVAS package.
 
 ### Install the skill
 
-Install CANVAS using the instructions above. From the cloned repository root,
-copy the entire skill directory into your agent's skill directory. For example,
-to install it in a per-user Codex skill directory, run:
+With Node.js and npm available, install the skill directly from GitHub using
+the [skills CLI](https://github.com/vercel-labs/skills).
+
+```sh
+npx skills add vaspkit/canvas
+```
+
+To install the CANVAS skill globally for Codex without interactive prompts,
+use:
+
+```sh
+npx skills add vaspkit/canvas --skill canvas -g -a codex -y
+```
+
+The skill requires an installed CANVAS Python environment for calculations.
+Install CANVAS using the package installation instructions above.
+
+For a manual installation, copy the entire skill directory from the cloned
+repository root into your agent's skill directory. For example, for Codex:
 
 ```sh
 mkdir -p ~/.agents/skills
