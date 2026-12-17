@@ -94,3 +94,17 @@
 /src/**/*.bk/
 /src/**/*.bak/
 /src/**/*.egg-info/
+
+# Distributable CANVAS invocation skill.
+!/skills/
+/skills/*
+!/skills/canvas/
+/skills/canvas/*
+!/skills/canvas/SKILL.md
+!/skills/canvas/README.md
+!/skills/canvas/references/
+/skills/canvas/references/*
+!/skills/canvas/references/*.md
+!/skills/canvas/scripts/
+/skills/canvas/scripts/*
+!/skills/canvas/scripts/*.py
