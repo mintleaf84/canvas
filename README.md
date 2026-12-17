@@ -154,6 +154,54 @@ discover operations and `canvas --task single_point --help` for task-specific
 options. The [CLI and Python guide](src/cli/README.md) shows the five routes for
 the same calculation.
 
+## CANVAS Skill for AI agents
+
+The [CANVAS Skill](skills/canvas/) gives skill-compatible AI coding assistants
+and research agents access to CANVAS's operation catalog, input preparation,
+validation, calculation workflows and result interpretation. It covers all
+five invocation methods using the installed CANVAS package.
+
+### Install the skill
+
+Install CANVAS using the instructions above. From the cloned repository root,
+copy the entire skill directory into your agent's skill directory. For example,
+to install it in a per-user Codex skill directory, run:
+
+```sh
+mkdir -p ~/.agents/skills
+cp -R skills/canvas ~/.agents/skills/
+```
+
+For other skill-compatible clients, use their configured skill directory.
+Keep `SKILL.md`, `references/` and `scripts/` together. Ensure that the agent
+can access the Python environment in which CANVAS is installed.
+
+### Use the skill
+
+Select the CANVAS skill in your agent or explicitly ask the agent to use it.
+For example:
+
+> Use the CANVAS skill to prepare and validate a two-atom argon single-point
+> calculation with the built-in Lennard–Jones potential. Run the calculation
+> and report the total energy and units.
+
+The skill guides the agent through operation discovery, input validation,
+authorized execution and interpretation of the saved results. For MCP-based
+execution, configure a compatible stdio client using the
+[MCP setup and execution guide](skills/canvas/references/mcp.md).
+
+| Interface | Skill reference |
+| --- | --- |
+| INI input files | [INI guide](skills/canvas/references/ini.md) |
+| Command line (CLI) | [CLI guide](skills/canvas/references/cli.md) |
+| JSON requests | [JSON guide](skills/canvas/references/json.md) |
+| Python API | [Python guide](skills/canvas/references/python.md) |
+| Model Context Protocol (MCP) | [MCP guide](skills/canvas/references/mcp.md) |
+
+See the [skill directory](skills/), [installation and quick-start guide](skills/canvas/README.md)
+and [SKILL.md](skills/canvas/SKILL.md) for more details and a reproducible
+argon example.
+
 ## License
 
 CANVAS-authored code is licensed under the GNU General Public License,
