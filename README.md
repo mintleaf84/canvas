@@ -107,11 +107,21 @@ For models fitted to residual energies after subtracting short-range ZBL
 repulsion, set `zbl_inner` and `zbl_outer` in Å to restore that contribution.
 Leave both at zero for models that already include it.
 
+Classical potential files are available from the
+[NIST Interatomic Potentials Repository](https://www.ctcms.nist.gov/potentials/)
+and the [LAMMPS potential library](https://github.com/lammps/lammps/tree/develop/potentials).
+Examples of individual files include
+[Al EAM/FS](https://raw.githubusercontent.com/lammps/lammps/develop/potentials/Al_mm.eam.fs),
+[Cu--Ni EAM/alloy](https://raw.githubusercontent.com/lammps/lammps/develop/potentials/CuNi.eam.alloy),
+[Si Stillinger–Weber](https://raw.githubusercontent.com/lammps/lammps/develop/potentials/Si.sw),
+and [Si Tersoff](https://raw.githubusercontent.com/lammps/lammps/develop/potentials/Si.tersoff).
+Select parameters for the actual material and use the appropriate file format.
+
 ### Machine-learning potentials
 
 The default installation includes the six backends marked below. Supply a
-trusted local checkpoint in `potential_file`. CANVAS does not download weights or substitute another
-potential when a file is missing.
+trusted local checkpoint in `potential_file`. CANVAS does not download
+weights or substitute another potential when a file is missing.
 
 | Backend | `potential_type` | Installation | Accepted model or setting | Inference device |
 | --- | --- | --- | --- | --- |
@@ -123,9 +133,51 @@ potential when a file is missing.
 | ORB | `orb` | Default | ORB-D3-XS-v2 direct-force weights. | CPU |
 | DeePMD | `deepmd` | `.[deepmd]` (optional) | A model readable by `deepmd.infer.DeepPot`. Use `dataset_type` to select a head if needed. | CPU |
 
+#### Pretrained model downloads
+
+Download model weights from the original providers. The following table
+lists representative general-purpose models, with direct file links where
+available. The models are distributed under their respective licenses.
+
+| Backend | Model version | Download | Model information |
+| --- | --- | --- | --- |
+| MACE | MACE-MH-1 | [mace-mh-1.model](https://github.com/ACEsuit/mace-foundations/releases/download/mace_mh_1/mace-mh-1.model) | [Model card](https://huggingface.co/mace-foundations/mace-mh-1) |
+| NEP | UNEP-v1 (16 metals) | [UNEP-v1 .txt](https://raw.githubusercontent.com/brucefan1983/GPUMD/master/potentials/nep/Song-2024-UNEP-v1-AgAlAuCrCuMgMoNiPbPdPtTaTiVWZr.txt) | [NEP model library](https://github.com/brucefan1983/GPUMD-Tutorials/blob/main/potentials/nep/readme.md) |
+| NEP | NEP89 (2025-04-09) | [nep89_20250409.txt](https://raw.githubusercontent.com/brucefan1983/GPUMD/master/potentials/nep/nep89_20250409/nep89_20250409.txt) | [Model and dataset record](https://zenodo.org/records/19440424) |
+| CHGNet | 0.3.0 | [chgnet_0.3.0_e29f68s314m37.pth.tar](https://raw.githubusercontent.com/CederGroupHub/chgnet/main/chgnet/pretrained/0.3.0/chgnet_0.3.0_e29f68s314m37.pth.tar) | [CHGNet](https://chgnet.lbl.gov/) |
+| SevenNet | SevenNet-0 (11 July 2024) | [checkpoint_sevennet_0.pth](https://raw.githubusercontent.com/MDIL-SNU/SevenNet/main/sevenn/pretrained_potentials/SevenNet_0__11Jul2024/checkpoint_sevennet_0.pth) | [Checkpoint notes](https://github.com/MDIL-SNU/SevenNet/blob/main/sevenn/pretrained_potentials/SevenNet_0__11Jul2024/README.md) |
+| MatterSim | v1.0.0-1M / 5M | [1M weights](https://raw.githubusercontent.com/microsoft/mattersim/main/pretrained_models/mattersim-v1.0.0-1M.pth) · [5M weights](https://raw.githubusercontent.com/microsoft/mattersim/main/pretrained_models/mattersim-v1.0.0-5M.pth) | [Pretrained models](https://github.com/microsoft/mattersim#pre-trained-models) |
+| ORB | ORB-D3-XS-v2 (20241011) | [orb-d3-xs-v2-20241011.ckpt](https://orbitalmaterials-public-models.s3.us-west-1.amazonaws.com/forcefields/orb-d3-xs-v2-20241011.ckpt) | [Model descriptions](https://github.com/orbital-materials/orb-models/blob/main/MODELS.md) |
+| DeePMD | DPA-2.4-7M | [Training checkpoint (.pt)](https://huggingface.co/deepmodelingcommunity/DPA-2.4-7M/resolve/main/dpa-2.4-7M.pt?download=true) | [Model card and freezing instructions](https://huggingface.co/deepmodelingcommunity/DPA-2.4-7M) |
+
+Model availability and CANVAS compatibility are distinct. In particular:
+
+- MACE-MH-1 uses multiple heads. Select the one appropriate for the target
+  material and reference electronic-structure method.
+- NEP currently accepts standard NEP4 energy models and GPUMD format
+  version 1 energy files with zero explicit reference energies. Check the
+  downloaded UNEP-v1 or NEP89 variant before use. Full compatibility of these
+  universal checkpoints has not been established.
+- ORB-D3-XS-v2 predicts forces and stress directly. Check energy–force
+  consistency before calculations that require derivatives of an energy.
+- The optional DeePMD installation uses DeePMD-kit 3.0.2 with PyTorch 2.2.2.
+  The DPA-2.4-7M download is a training checkpoint for a different runtime
+  version and requires a compatible frozen inference model. Consult its model
+  card before attempting to use it in CANVAS.
+
+For example, download the MACE-MH-1 checkpoint into your calculation
+directory:
+
+```sh
+curl -L --fail --retry 3 \
+  -o mace-mh-1.model \
+  https://github.com/ACEsuit/mace-foundations/releases/download/mace_mh_1/mace-mh-1.model
+```
+
 To evaluate the same Si structure with MACE-MH-1, place `mace-mh-1.model`
-beside `task.in` and replace its `[potential]` section with the following block. The same swap works in a molecular dynamics input
-without changing the integrator, temperature or time step.
+beside `task.in` and replace its `[potential]` section with the following
+block. The same swap works in a molecular dynamics input without changing
+the integrator, temperature or time step.
 
 ```ini
 [potential]
