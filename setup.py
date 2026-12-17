@@ -24,6 +24,49 @@ package_dir = {"canvas": "src"}
 for pkg in sub_packages:
     package_dir[f"canvas.{pkg}"] = "src/" + pkg.replace(".", "/")
 
+CORE_REQUIREMENTS = [
+    "numpy>=1.25,<2",
+    "scipy>=1.13",
+    "matplotlib>=3.8",
+    "spglib>=2.0",
+    "periodictable>=2.0",
+    "threadpoolctl>=3.1",
+    "requests>=2.31",
+    "sympy>=1.12",
+    "h5py>=3.10",
+    "PyYAML>=6",
+]
+
+BACKEND_REQUIREMENTS = {
+    "mace": [
+        "torch>=2.2,<2.6",
+        "e3nn>=0.5,<0.6",
+        "opt_einsum_fx",
+        "opt_einsum",
+    ],
+    "nep": ["torch>=2.2,<2.6"],
+    "chgnet": ["torch>=2.2,<2.6", "pymatgen>=2024.9,<2026", "tqdm"],
+    "sevennet": [
+        "torch>=2.2,<2.6", "e3nn>=0.5,<0.6", "torch-geometric",
+        "pandas", "tqdm",
+    ],
+    "mattersim": [
+        "torch>=2.2,<2.6", "e3nn>=0.5,<0.6", "pymatgen>=2024.9,<2026",
+        "torch-runstats", "scikit-learn", "loguru", "opt_einsum_fx", "tqdm",
+    ],
+    "orb": ["torch>=2.2,<2.6", "dm-tree"],
+}
+
+ML_REQUIREMENTS = list(dict.fromkeys(
+    requirement
+    for requirements in BACKEND_REQUIREMENTS.values()
+    for requirement in requirements
+))
+# DeePMD PyTorch extensions require an exact torch ABI match.
+DEEPMD_REQUIREMENTS = ["deepmd-kit[torch]==3.0.2"]
+VALIDATION_REQUIREMENTS = ["psutil>=5.9"]
+
+
 class BuildPy(build_py):
     def find_package_modules(self, package, package_dir):
         modules = super().find_package_modules(package, package_dir)
@@ -57,28 +100,14 @@ setup(
             "canvas = canvas.cli:main",
         ],
     },
-    install_requires=[
-        "numpy>=1.24",
-        "scipy>=1.10",
-        "matplotlib>=3.8",
-        "spglib>=2.0",
-        "periodictable>=2.0",
-        "threadpoolctl>=3.1",
-        "requests>=2.31",
-        "sympy>=1.12",
-    ],
+    install_requires=CORE_REQUIREMENTS + ML_REQUIREMENTS,
     extras_require={
-        "validation": ["PyYAML>=6", "psutil>=5.9"],
-        "chgnet": ["torch>=2.2", "pymatgen>=2024.9", "tqdm"],
-        "sevennet": ["torch>=2.2", "e3nn>=0.5,<0.6", "torch-geometric", "pandas", "tqdm"],
-        "mattersim": ["torch>=2.2", "e3nn>=0.4.4", "pymatgen>=2024.9", "torch-runstats",
-                      "scikit-learn", "loguru", "opt_einsum_fx", "tqdm"],
-        "orb": ["torch>=2.2", "dm-tree"],
-        "nep": ["torch>=2.0"],
-        "mace": ["torch>=2.2,<2.6", "numpy<2", "e3nn>=0.4.4,<0.6",
-                 "opt_einsum_fx", "opt_einsum"],
+        **BACKEND_REQUIREMENTS,
+        "validation": VALIDATION_REQUIREMENTS,
+        "deepmd": DEEPMD_REQUIREMENTS,
+        "all": DEEPMD_REQUIREMENTS + VALIDATION_REQUIREMENTS,
     },
-    python_requires=">=3.9",
+    python_requires=">=3.10,<3.13",
     classifiers=[
         "Programming Language :: Python :: 3",
         "Topic :: Scientific/Engineering :: Physics",

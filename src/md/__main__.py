@@ -91,30 +91,14 @@ def build_cli_parser() -> argparse.ArgumentParser:
         metavar=("CENTER", "NEIGHBOR"),
         help="Compute partial RDF g(r) between CENTER and NEIGHBOR species (e.g., --rdf Fe H).",
     )
-    analysis_group.add_argument(
-        "--skip-steps",
-        type=int,
-        default=0,
-        help="Number of initial integration steps to discard (equilibration phase).",
-    )
-    analysis_group.add_argument(
-        "--stride",
-        type=int,
-        default=1,
-        help="Frame subsampling stride (loads every N-th frame).",
-    )
-    analysis_group.add_argument(
-        "--dt",
-        type=float,
-        default=1.0,
-        help="Integration timestep in femtoseconds (fs).",
-    )
-    analysis_group.add_argument(
-        "--traj-interval",
-        type=int,
-        default=10,
-        help="Number of MD integration steps between consecutive trajectory frames.",
-    )
+    from canvas.md.request import TRAJECTORY_SPECS
+
+    for spec in TRAJECTORY_SPECS:
+        analysis_group.add_argument(
+            "--" + spec.name.replace("_", "-"),
+            type=spec.type, default=spec.default, choices=spec.choices,
+            help=spec.description,
+        )
 
     # Live Molecular Dynamics Simulation Controls
     sim_group = parser.add_argument_group("Live Simulation Controls")
@@ -198,10 +182,6 @@ def build_cli_parser() -> argparse.ArgumentParser:
     )
 
     # Additive generic advanced-analysis CLI; does not change existing flags.
-    analysis_group.add_argument("--traj-format", choices=("auto","xdatcar","extxyz"),default="auto")
-    analysis_group.add_argument("--frame-spacing",type=float,help="Time between original saved frames (fs).")
-    analysis_group.add_argument("--frame-start",type=int,help="First retained frame (one-based).")
-    analysis_group.add_argument("--frame-end",type=int,help="Last eligible frame (inclusive).")
     replot_mode = analysis_group.add_mutually_exclusive_group()
     replot_mode.add_argument(
         "--plot-only", action="store_true",
@@ -218,7 +198,6 @@ def build_cli_parser() -> argparse.ArgumentParser:
     analysis_group.add_argument(
         "--plot-output", metavar="FILE", help="Plot file or MD property filename prefix.",
     )
-    analysis_group.add_argument("--velocity-file",help="XDATCAR velocities: frame atom vx vy vz (Å/ps).")
     analysis_group.add_argument(
         "--analysis", choices=ANALYSIS_CHOICES,
         help="Select an analysis to run or identify the type of saved plot data.",

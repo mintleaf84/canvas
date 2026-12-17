@@ -4,11 +4,11 @@ import argparse
 from collections import Counter
 from configparser import ConfigParser, Error
 import json
+import math
+import re
 
 from canvas.cli.discovery import describe_operation, operations
-from canvas.io.json_config import task_specs
-from canvas.io.plot_config import PLOT_SPECS
-from canvas.io.schema import EXECUTION_SPECS, POTENTIAL_SPECS, SYSTEM_SPECS
+from canvas.io.json_config import calculation_sections, _lookup
 from canvas.workflow.schema import strict_json_loads
 
 
@@ -21,21 +21,13 @@ def _layout(name):
             raise ValueError("Repeated calculation task")
         if len(tasks) > 1 and "train" in tasks:
             raise ValueError("Training must be a standalone calculation")
-        sections = {
-            **{task: task_specs(task) for task in tasks},
-            "system": SYSTEM_SPECS,
-            "potential": POTENTIAL_SPECS,
-            "execution": EXECUTION_SPECS,
-            "plot": PLOT_SPECS,
-        }
+        sections = calculation_sections(tasks)
         fields = {
             (section, spec.name): (spec.type.__name__, spec.description)
             for section, specs in sections.items()
             for spec in specs
             if spec.name != "task_type"
         }
-        if tasks == ["train"]:
-            fields["potential", "potential_path"] = ("str", "Training model path")
         selector = tasks[0] if len(tasks) == 1 else tasks
         return {"schema_version": "1.0", "system": {"task_type": selector}}, fields
 
@@ -74,15 +66,18 @@ def _options(fields):
         "result_data",
         "task",
     }
-    # The phonon and anharmonic schemas use different historical ASR names.
-    # Preserve every existing canonical flag in multi-task requests.
-    aliases = {
-        (section, spec.name): spec.aliases
-        for section in ("phonon", "anharmonic")
-        if any(owner == section for owner, _ in fields)
-        for spec in task_specs(section)
-        if spec.name in ("asr_mode", "asr_type", "s3_symmetrize")
-    }
+    # Register aliases from the same specifications used for JSON and INI.
+    # A canonical key always wins within a section.
+    catalog = operations()
+    tasks = [section for section in dict.fromkeys(s for s, _ in fields)
+             if catalog.get(section, {}).get("family") == "calculation"]
+    aliases = {}
+    if tasks or ("system", "input_structure") in fields:
+        for section, specs in calculation_sections(tasks).items():
+            registry = _lookup(specs)
+            for name, spec in registry.items():
+                if name != spec.name and (section, spec.name) in fields:
+                    aliases.setdefault((section, spec.name), []).append(name)
     alias_counts = Counter(key for names in aliases.values() for key in names)
     for (section, key), meta in fields.items():
         names = [f"{section}.{key}"] if section else []
@@ -105,9 +100,16 @@ def _value(text, kind):
         return text
     if kind == "bool":
         token = text.lower().strip(".")
-        if token in ("true", "false", "yes", "no", "on", "off", "1", "0"):
-            return token in ("true", "yes", "on", "1")
+        if token in ("true", "false", "yes", "no", "on", "off", "t", "f", "1", "0"):
+            return token in ("true", "yes", "on", "t", "1")
         raise ValueError("expected true or false")
+    if kind == "float" and re.fullmatch(
+        r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?", text
+    ):
+        number = float(text)
+        if not math.isfinite(number):
+            raise ValueError("expected a finite number")
+        return number
     if kind in (None, "object") and not text.startswith(("[", "{")):
         try:
             return strict_json_loads(text)

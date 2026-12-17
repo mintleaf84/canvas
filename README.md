@@ -1,5 +1,7 @@
 # CANVAS
 
+**Version 1.0.1** (2026-12-17)
+
 ![CANVAS logo](logo/logo.svg)
 
 CANVAS is a Python framework for atomistic simulations and materials property
@@ -10,13 +12,16 @@ pass relaxed structures, force constants and trajectories to downstream tasks
 and reuse compatible results.
 
 The base installation includes native simulation engines and classical
-potential evaluators. It runs without ASE, LAMMPS or GPUMD. Some examples use
-these packages for comparison or analyze externally generated data. Neural
-backends require compatible model files and additional Python dependencies.
+potential evaluators and six machine-learning backends. It runs without ASE,
+LAMMPS or GPUMD. Some examples use these packages for comparison or analyze
+externally generated data. Machine-learning backends require compatible local
+model files.
 
 ## Installation
 
-From the repository root, create a Python environment and install the package.
+From the repository root, create a Python 3.10–3.12 environment and install
+the package. A fresh environment avoids conflicts with independently
+installed model-provider packages.
 
 ```sh
 python3 -m venv .venv
@@ -26,10 +31,30 @@ canvas --version
 canvas --help
 ```
 
-Install a backend extra when needed, for example `python -m pip install '.[mace]'`
-or `python -m pip install '.[nep]'`. See [setup.py](setup.py) for the extras and
-their version constraints. Provide potential parameter files or neural model
-weights separately where the selected example requires them.
+The default installation includes all five classical potential families and
+MACE, NEP, CHGNet, SevenNet, MatterSim and ORB. DeePMD uses a separate
+installation option because its compiled extensions require a matching
+PyTorch version.
+
+| Installation command | Included backends and dependencies |
+| --- | --- |
+| `python -m pip install .` | All classical potentials and six machine-learning backends |
+| `python -m pip install '.[deepmd]'` | Default installation plus DeePMD 3.0.2 with PyTorch 2.2.2 |
+| `python -m pip install '.[all]'` | Default installation, DeePMD and validation dependencies |
+| `python -m pip install '.[mace]'` | Compatibility alias for the default installation |
+
+The repository's `install.sh` also installs the default dependencies. See
+[setup.py](setup.py) for version constraints. Provide potential parameter
+files or neural model weights separately where required.
+
+## What's new in v1.0.1
+
+- One-command installation of the native classical and six machine-learning
+  backends, with DeePMD available as an optional dependency.
+- Shared operation discovery, template generation and validation across the
+  five invocation routes, including MD trajectory analysis controls.
+- A distributable [CANVAS Skill](skills/canvas/) with one-command installation
+  for compatible AI agents.
 
 ## Quick start
 
@@ -84,24 +109,22 @@ Leave both at zero for models that already include it.
 
 ### Machine-learning potentials
 
-Install the extra shown below from the repository root, for example
-`python -m pip install '.[mace]'`. Supply a trusted local checkpoint in
-`potential_file`. CANVAS does not download weights or substitute another
+The default installation includes the six backends marked below. Supply a
+trusted local checkpoint in `potential_file`. CANVAS does not download weights or substitute another
 potential when a file is missing.
 
 | Backend | `potential_type` | Installation | Accepted model or setting | Inference device |
 | --- | --- | --- | --- | --- |
-| MACE | `mace` | `.[mace]` | Compatible energy checkpoint, e.g. MACE-MH-1. Select the model head with `dataset_type`. | CPU, CUDA, MPS |
-| Neuroevolution potential (NEP) | `nep` | `.[nep]` | Standard NEP4 text energy model or GPUMD format version 1 energy model with zero explicit reference energies. | CPU, CUDA, MPS |
-| CHGNet | `chgnet` | `.[chgnet]` | Local CHGNet checkpoint, e.g. pretrained 0.3.0 weights. | CPU |
-| SevenNet | `sevennet` | `.[sevennet]` | Local checkpoint. Select a modality with `dataset_type` for multimodal models. | CPU |
-| MatterSim | `mattersim` | `.[mattersim]` | Compatible MatterSim checkpoint, e.g. MatterSim-v1.0.0-1M. | CPU |
-| ORB | `orb` | `.[orb]` | ORB-D3-XS-v2 direct-force weights. | CPU |
-| DeePMD | `deepmd` | Install `deepmd-kit` separately | A model readable by `deepmd.infer.DeepPot`. Use `dataset_type` to select a head if needed. | CPU |
+| MACE | `mace` | Default | Compatible energy checkpoint, e.g. MACE-MH-1. Select the model head with `dataset_type`. | CPU, CUDA, MPS |
+| Neuroevolution potential (NEP) | `nep` | Default | Standard NEP4 text energy model or GPUMD format version 1 energy model with zero explicit reference energies. | CPU, CUDA, MPS |
+| CHGNet | `chgnet` | Default | Local CHGNet checkpoint, e.g. pretrained 0.3.0 weights. | CPU |
+| SevenNet | `sevennet` | Default | Local checkpoint. Select a modality with `dataset_type` for multimodal models. | CPU |
+| MatterSim | `mattersim` | Default | Compatible MatterSim checkpoint, e.g. MatterSim-v1.0.0-1M. | CPU |
+| ORB | `orb` | Default | ORB-D3-XS-v2 direct-force weights. | CPU |
+| DeePMD | `deepmd` | `.[deepmd]` (optional) | A model readable by `deepmd.infer.DeepPot`. Use `dataset_type` to select a head if needed. | CPU |
 
-To evaluate the same Si structure with MACE-MH-1, install the MACE extra,
-place `mace-mh-1.model` beside `task.in` and replace its `[potential]` section
-with the following block. The same swap works in a molecular dynamics input
+To evaluate the same Si structure with MACE-MH-1, place `mace-mh-1.model`
+beside `task.in` and replace its `[potential]` section with the following block. The same swap works in a molecular dynamics input
 without changing the integrator, temperature or time step.
 
 ```ini

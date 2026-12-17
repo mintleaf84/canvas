@@ -185,13 +185,13 @@ class TemplateEmitter:
                 overriding automated module discovery.
             include_aliases (bool): Whether to include runtime aliases in comments.
         """
-        from canvas.io.json_config import canonical_task
+        from canvas.io.json_config import canonical_task, task_specs
 
         self.task = (
             task.lower().strip() if custom_specs else canonical_task(task)
         )
         self.include_aliases = include_aliases
-        self.specs = list(custom_specs) if custom_specs else self._discover_specs(self.task)
+        self.specs = list(custom_specs) if custom_specs else task_specs(self.task)
 
     @staticmethod
     def _discover_specs(task: str) -> List[ParamSpec]:
@@ -250,15 +250,11 @@ class TemplateEmitter:
             potential_train_specs = [
                 s for s in POTENTIAL_SPECS if s.name in ("potential_type", "compute_device", "tensor_dtype")
             ]
-            potential_train_specs.append(
-                ParamSpec(
-                    name="potential_path",
-                    default="none",
-                    type=str,
-                    section="POTENTIAL",
-                    category="Model Checkpoint",
-                    description="Base checkpoint for fine-tuning (leave 'none' for training from scratch).",
-                )
+            from canvas.io.json_config import calculation_sections
+
+            potential_train_specs.extend(
+                spec for spec in calculation_sections(["train"])["potential"]
+                if spec.name == "potential_path"
             )
 
             return {
@@ -321,6 +317,11 @@ class TemplateEmitter:
             str: Pristine, fully formatted INI text deck ready to be saved to disk.
         """
         sections = self._assemble_sections()
+        from canvas.io.json_config import task_specs
+
+        if (self.task in discover_available_tasks()
+                and self.specs == self._discover_specs(self.task)):
+            sections[self.task.upper()] = task_specs(self.task)
         lines: List[str] = [
             "#" * width,
             f"# CANVAS SIMULATION CONFIGURATION DECK: {self.task.upper()}",

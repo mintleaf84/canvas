@@ -89,9 +89,9 @@ def _smart_cast(val_str: str) -> Any:
     Infers and casts string values into boolean, integer, float, or list objects.
     """
     lower_str = val_str.lower()
-    if lower_str in ("true", "yes", "on"):
+    if lower_str in ("true", "yes", "on", ".true."):
         return True
-    if lower_str in ("false", "no", "off"):
+    if lower_str in ("false", "no", "off", ".false."):
         return False
     if lower_str in ('none', 'null'):
         return None
@@ -135,61 +135,29 @@ def read_input(filename: str = "task.in", *, explicit_only: bool = False) -> Dic
 
         return read_json_config(filename)
 
-    defaults: Dict[str, Any] = {
-        "task_type": ["opt"],
-        "input_structure": "POSCAR",
-        "final_structure": "relax.vasp",
-        "output_prefix": "canvas",
-        "print_interval": 1,
-        "traj_interval": None,
-        "pbc_dimension": 3,
-        "resume_calc": False,
-        "potential_type": "lj",
-        "lj_epsilon": 0.01032,
-        "lj_sigma": 3.405,
-        "lj_cutoff": 5.50,
-        "potential_file": "mace_model.model",
-        "compute_device": "cpu",
-        "tensor_dtype": "auto",
-        "dataset_type": None,
+    from canvas.io.schema import (
+        EXECUTION_SPECS, POTENTIAL_SPECS, SYSTEM_SPECS, specs_to_aliases,
+        specs_to_defaults,
+    )
+
+    # Retain the historical minimal INI defaults, deriving their values from
+    # the shared registry. A deck without a potential still selects LJ.
+    legacy_keys = {
+        "task_type", "input_structure", "final_structure", "output_prefix",
+        "print_interval", "traj_interval", "pbc_dimension", "resume_calc",
+        "potential_type", "lj_epsilon", "lj_sigma", "lj_cutoff",
+        "potential_file", "compute_device", "tensor_dtype", "dataset_type",
     }
+    shared = [*SYSTEM_SPECS, *POTENTIAL_SPECS]
+    defaults = {key: value for key, value in specs_to_defaults(shared).items()
+                if key in legacy_keys}
+    defaults["task_type"] = parse_task_types(defaults["task_type"])
+    defaults["potential_type"] = "lj"
 
     params: Dict[str, Any] = {}
-
     raw_qpath_lines: List[str] = []
-
-    global_k_map = {
-        "task": "task_type",
-        "run_type": "task_type",
-        "tasks": "task_type",
-        "structure": "input_structure",
-        "structure_file": "input_structure",
-        "poscar": "input_structure",
-        "poscar_file": "input_structure",
-        "final_poscar": "final_structure",
-        "fs": "final_structure",
-        "prefix": "output_prefix",
-        "logfile": "output_logfile",
-        "output_filename": "output_logfile",
-        "resume": "resume_calc",
-        "restart": "resume_calc",
-        "continue": "resume_calc",
-        "potential": "potential_type",
-        "model_path": "potential_file",
-        "model_file": "potential_file",
-        "potential_path": "potential_file",
-        "device": "compute_device",
-        "dtype": "tensor_dtype",
-        "dimension": "pbc_dimension",
-        "nprint": "print_interval",
-        "ntraj": "traj_interval",
-        # Aliases mapped to canonical dataset_type
-        "head": "dataset_type",
-        "target_dataset": "dataset_type",
-        "model_head": "dataset_type",
-        "model_task": "dataset_type",
-        "dataset": "dataset_type",
-    }
+    global_k_map = specs_to_aliases(shared)
+    execution_keys = specs_to_aliases(EXECUTION_SPECS)
 
     if os.path.exists(filename):
         with open(filename, "r", encoding="utf-8") as f_in:
@@ -208,10 +176,12 @@ def read_input(filename: str = "task.in", *, explicit_only: bool = False) -> Dic
                     continue
                 k, v = map(str.strip, line.split(delimiter, 1))
                 k = k.lower()
-                if section == 'execution' and k not in (
-                    'cpu_threads', 'num_workers', 'inference_batch'
-                ):
-                    raise ValueError(f'{filename}:{number}: unknown execution parameter {k!r}')
+                if section == 'execution':
+                    if k not in execution_keys:
+                        raise ValueError(
+                            f'{filename}:{number}: unknown execution parameter {k!r}'
+                        )
+                    k = execution_keys[k]
 
                 v = _uncomment(v).strip()
 
@@ -282,9 +252,9 @@ def read_input(filename: str = "task.in", *, explicit_only: bool = False) -> Dic
 
 def read_calculation_input(filepath, *, expected_task=None, overrides=None):
     """Read a calculation deck with paths relative to the deck directory."""
-    from canvas.io.json_config import canonical_task, read_json_config, task_specs
-    from canvas.io.plot_config import PLOT_SPECS
-    from canvas.io.schema import POTENTIAL_SPECS, SYSTEM_SPECS
+    from canvas.io.json_config import (
+        calculation_sections, canonical_task, read_json_config,
+    )
 
     path = Path(filepath).expanduser().resolve()
     if path.suffix.lower() == ".json":
@@ -302,9 +272,8 @@ def read_calculation_input(filepath, *, expected_task=None, overrides=None):
         if "traj_interval" in values:
             for scope in params.get("__task_parameters__", {}).values():
                 scope.pop("traj_interval", None)
-    specs = [*SYSTEM_SPECS, *POTENTIAL_SPECS, *PLOT_SPECS]
-    for task in tasks:
-        specs.extend(task_specs(task))
+    specs = [spec for section in calculation_sections(tasks).values()
+             for spec in section]
     path_keys = {
         key.lower()
         for spec in specs if spec.is_path
@@ -327,11 +296,11 @@ def read_calculation_input(filepath, *, expected_task=None, overrides=None):
 
 def preflight_calculation(params, manifest, *, receipt=None):
     """Check concrete input files and the explicit result destination."""
-    import importlib
-
     from canvas.controller import _UNFOLDING_TASKS, _requires_no_potential
     from canvas.io.config_paths import check_output_path
-    from canvas.io.json_config import canonical_task
+    from canvas.io.json_config import (
+        canonical_task, validate_legacy_scalars, validate_task_parameters,
+    )
     from canvas.unfolding.workflow import unfolding_disabled
 
     tasks = [canonical_task(name) for name in parse_task_types(params["task_type"])]
@@ -378,10 +347,10 @@ def preflight_calculation(params, manifest, *, receipt=None):
         "fc3_supercell_file", "plot_config_file",
     )
     for task in tasks:
-        module = importlib.import_module(f"canvas.{task}.schema")
         values = {**params, **scopes.get(task, {})}
-        resolver = getattr(module, f"resolve_{task}_params")
-        resolved = resolver(dict(values))
+        if Path(manifest).suffix.lower() == ".in":
+            validate_legacy_scalars(task, values)
+        resolved = validate_task_parameters(task, values)
         if task == "md" and resolved.get("calculate_thermal_conductivity"):
             if params.get("potential_type", "mace") not in ("lj", "eam"):
                 raise ValueError("Heat current requires native LJ or EAM")

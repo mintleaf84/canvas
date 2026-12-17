@@ -55,8 +55,107 @@ def task_specs(task):
 
     name = canonical_task(task)
     module = importlib.import_module(f'canvas.{name}.schema')
-    return list(getattr(module, 'JSON_SPECS',
-                        TemplateEmitter._discover_specs(name)))
+    specs = getattr(module, 'JSON_SPECS', None)
+    return list(specs if specs is not None else TemplateEmitter._discover_specs(name))
+
+
+def calculation_sections(tasks):
+    """Return the full input registry, including task-specific shared fields."""
+    from canvas.io.plot_config import PLOT_SPECS
+
+    system = list(SYSTEM_SPECS)
+    potential = list(POTENTIAL_SPECS)
+    if tasks == ['train']:
+        system = [
+            replace(spec, is_path=False) if spec.name == 'output_prefix' else spec
+            for spec in system
+        ]
+        potential = [spec for spec in potential if spec.name != 'potential_file']
+        potential.append(ParamSpec(
+            'potential_path', 'none', str, section='POTENTIAL',
+            category='Model Checkpoint', is_path=True,
+            aliases=('potential_file', 'model_file', 'model_path'),
+            description="Base checkpoint for fine-tuning (none trains from scratch).",
+        ))
+    return {
+        'system': system, 'potential': potential, 'execution': EXECUTION_SPECS,
+        'plot': PLOT_SPECS, **{task: task_specs(task) for task in tasks},
+    }
+
+
+def validate_legacy_scalars(task, values):
+    """Check native INI scalars after its historical text coercion.
+
+    Flat decks retain their resolver-specific list syntax, alias precedence
+    and optional sentinels. Numeric and boolean scalars cannot silently fall
+    back to a default on a malformed value.
+    """
+    sections = calculation_sections([task])
+    registry = {}
+    for specs in sections.values():
+        registry.update(_lookup(specs))
+    for key, value in values.items():
+        spec = registry.get(key)
+        if spec is None or value is None:
+            continue
+        location = f'{task}.{key}'
+        if spec.type is bool:
+            if isinstance(value, str):
+                token = value.lower().strip('.')
+                if token not in ('true', 'false', 'yes', 'no', 'on', 'off',
+                                 't', 'f', '1', '0'):
+                    raise ValueError(f'{location}: expected bool')
+                value = token in ('true', 'yes', 'on', 't', '1')
+            elif type(value) is int and value in (0, 1):
+                value = bool(value)
+            _typed_value(value, spec, location)
+        elif spec.type in (int, float):
+            if isinstance(value, bool):
+                raise ValueError(f'{location}: expected {spec.type.__name__}')
+            try:
+                number = float(value)
+            except (TypeError, ValueError) as exc:
+                raise ValueError(f'{location}: expected {spec.type.__name__}') from exc
+            if not math.isfinite(number):
+                raise ValueError(f'{location}: numbers must be finite')
+            if spec.type is int and number.is_integer():
+                number = int(number)
+            _typed_value(number, spec, location)
+    for name in ('system', 'potential'):
+        for spec in sections[name]:
+            value = values.get(spec.name)
+            if spec.choices and value is not None and value not in spec.choices:
+                raise ValueError(f'{name}.{spec.name}: choose from {spec.choices!r}')
+    _validate_lj_fields(values)
+
+
+def _validate_lj_fields(values):
+    """Reject invalid explicit LJ scales independently of the selected model."""
+    for key in ('lj_epsilon', 'lj_sigma', 'lj_cutoff'):
+        if key in values and (values[key] is None or float(values[key]) <= 0):
+            raise ValueError(f'potential.{key}: must be positive')
+
+
+def validate_task_parameters(task, values):
+    """Apply the same task resolver and resolved choices for every transport."""
+    from canvas.core.execution import validate_execution_support
+
+    validate_execution_support(values, task)
+    schema = importlib.import_module(f'canvas.{task}.schema')
+    resolver = getattr(schema, 'validate_json_params',
+                       getattr(schema, f'resolve_{task}_params'))
+    try:
+        resolved = resolver(dict(values))
+        for spec in task_specs(task):
+            if not spec.choices:
+                continue
+            value = (resolved.get(spec.name) if isinstance(resolved, dict)
+                     else getattr(resolved, spec.name, None))
+            if value is not None and value not in spec.choices:
+                raise ValueError(f'{spec.name}: choose from {spec.choices!r}')
+    except (ValueError, TypeError, KeyError, FileNotFoundError) as exc:
+        raise ValueError(f'{task}: {exc}') from exc
+    return resolved
 
 
 def _lookup(specs):
@@ -88,11 +187,16 @@ def _finite_values(value, location):
         raise ValueError(f'{location}: expected a JSON-native value')
 
 
+def allows_null(spec):
+    """Use one optional-value rule for validation and schema publication."""
+    return (spec.default in (None, '', 'none', 'null')
+            or spec.section == 'PLOT' and spec.name == 'save_bbox')
+
+
 def _typed_value(value, spec, location):
     """Check JSON types before legacy resolvers can coerce invalid values."""
     if value is None:
-        nullable_plot = spec.section == 'PLOT' and spec.name == 'save_bbox'
-        if spec.default not in (None, '', 'none', 'null') and not nullable_plot:
+        if not allows_null(spec):
             raise ValueError(f'{location}: null is not allowed')
         return None
     kind = spec.type
@@ -168,8 +272,6 @@ def parse_json_config(payload, *, base_dir=None, expected_task=None,
     isolated until controller dispatch. ``validate=False`` skips physical and
     required-file checks in task resolvers, but retains strict JSON validation.
     """
-    from canvas.io.plot_config import PLOT_SPECS
-
     if not isinstance(payload, dict):
         raise ValueError('Manifest root must be a JSON object')
     _finite_values(payload, '$')
@@ -202,33 +304,20 @@ def parse_json_config(payload, *, base_dir=None, expected_task=None,
     unknown = set(payload) - allowed
     if unknown:
         raise ValueError(f'Unknown manifest sections: {sorted(unknown)}')
-    potential_specs = list(POTENTIAL_SPECS)
-    if tasks == ['train']:
-        if 'output_prefix' in system:
-            train_system_specs = [
-                replace(spec, is_path=False) if spec.name == 'output_prefix' else spec
-                for spec in SYSTEM_SPECS
-            ]
-            system = _section(payload['system'], train_system_specs,
-                              'system', base, sources)
-        potential_specs.append(ParamSpec(
-            'potential_path', None, str, is_path=True,
-            aliases=('potential_file', 'model_file', 'model_path'),
-        ))
-        # TrainEngine owns model initialization; paths are not global aliases.
-        potential_specs = [s for s in potential_specs if s.name != 'potential_file']
-    potential = _section(payload.get('potential', {}), potential_specs,
+    sections = calculation_sections(tasks)
+    if tasks == ['train'] and 'output_prefix' in system:
+        system = _section(payload['system'], sections['system'],
+                          'system', base, sources)
+    potential = _section(payload.get('potential', {}), sections['potential'],
                          'potential', base, sources)
-    for key in ('lj_epsilon', 'lj_sigma', 'lj_cutoff'):
-        if key in potential and potential[key] <= 0:
-            raise ValueError(f'potential.{key}: must be positive')
-    plot = _section(payload.get('plot', {}), PLOT_SPECS,
+    _validate_lj_fields(potential)
+    plot = _section(payload.get('plot', {}), sections['plot'],
                     'plot', base, sources)
     common = _merge(system, potential, 'potential')
     common = _merge(common, plot, 'plot')
     from canvas.core.execution import resolve_execution_params
 
-    execution = _section(payload.get('execution', {}), EXECUTION_SPECS,
+    execution = _section(payload.get('execution', {}), sections['execution'],
                          'execution', base, sources)
     common = _merge(common, resolve_execution_params(execution), 'execution')
     common['task_type'] = tasks
@@ -237,7 +326,7 @@ def parse_json_config(payload, *, base_dir=None, expected_task=None,
         sources['system.input_structure'] = 'schema default'
     scoped = {}
     for task in tasks:
-        specs = task_specs(task)
+        specs = sections[task]
         values = _section(payload.get(task, {}), specs, task, base, sources)
         log_file = resolve_output_logfile(_merge(common, values, task))
         # Bind default path locations to the manifest, without materializing
@@ -250,28 +339,12 @@ def parse_json_config(payload, *, base_dir=None, expected_task=None,
                 values.update(default)
                 sources[f'{task}.{spec.name}'] = 'schema default'
         merged = _merge(common, values, task)
-        from canvas.core.execution import validate_execution_support
-
-        validate_execution_support(merged, task)
         if validate:
-            schema = importlib.import_module(f'canvas.{task}.schema')
-            resolver = getattr(schema, 'validate_json_params',
-                               getattr(schema, f'resolve_{task}_params'))
-            try:
-                resolved = resolver(dict(merged))
-                for spec in specs:
-                    if not spec.choices:
-                        continue
-                    value = (
-                        resolved.get(spec.name) if isinstance(resolved, dict)
-                        else getattr(resolved, spec.name, None)
-                    )
-                    if value is not None and value not in spec.choices:
-                        raise ValueError(
-                            f'{spec.name}: choose from {spec.choices!r}'
-                        )
-            except (ValueError, TypeError, KeyError, FileNotFoundError) as exc:
-                raise ValueError(f'{task}: {exc}') from exc
+            validate_task_parameters(task, merged)
+        else:
+            from canvas.core.execution import validate_execution_support
+
+            validate_execution_support(merged, task)
         if not common.get("output_logfile"):
             values["output_logfile"] = log_file
         scoped[task] = values
@@ -305,7 +378,11 @@ def read_json_config(filename, *, expected_task=None, validate=True, overrides=N
     except (json.JSONDecodeError, ValueError) as exc:
         raise ValueError(f'{path}: {exc}') from exc
     for section, values in (overrides or {}).items():
-        specs = {"system": SYSTEM_SPECS, "potential": POTENTIAL_SPECS}.get(section)
+        declared = payload.get('system', {}).get('task_type', expected_task)
+        names = [declared] if isinstance(declared, str) else declared or []
+        tasks = [canonical_task(name) for name in names]
+        sections = calculation_sections(tasks)
+        specs = sections.get(section)
         registry = _lookup(task_specs(section) if specs is None else specs)
         original = payload.setdefault(section, {})
         if not isinstance(original, dict):

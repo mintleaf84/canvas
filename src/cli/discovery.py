@@ -3,8 +3,7 @@
 import inspect
 import json
 
-from canvas.io.json_config import task_specs
-from canvas.io.schema import EXECUTION_SPECS, POTENTIAL_SPECS, SYSTEM_SPECS
+from canvas.io.json_config import allows_null, calculation_sections
 from canvas.io.template import TemplateEmitter, discover_available_tasks
 
 
@@ -57,6 +56,8 @@ def parameter(spec, default):
         "type": spec.type.__name__,
         "default": default,
         "choices": spec.choices,
+        "aliases": list(spec.aliases),
+        "nullable": allows_null(spec),
         "path": spec.is_path,
         "description": spec.description,
     }
@@ -136,45 +137,27 @@ def describe_operation(name):
     family = entry["family"]
     short_name = name.rsplit(".", 1)[-1]
     if family == "calculation":
-        from canvas.io.plot_config import PLOT_SPECS
-
         document = json.loads(TemplateEmitter(name).render_json())
-        groups = {
-            "system": SYSTEM_SPECS, "potential": POTENTIAL_SPECS, "plot": PLOT_SPECS,
-            "execution": EXECUTION_SPECS, name: task_specs(name),
-        }
+        groups = calculation_sections([name])
         entry["sections"] = {
             section: {
                 spec.name: parameter(
                     spec, document.get(section, {}).get(spec.name, spec.default)
                 )
                 for spec in specs
-                if spec.name in document.get(section, {})
-                or (section in {"plot", "potential"} and section not in document)
             }
             for section, specs in groups.items()
         }
     elif family == "md_analysis":
-        from canvas.md.request import template
+        from canvas.md.request import TRAJECTORY_SPECS, template
 
         document = template(short_name)
         fields, entry["method_help"] = _md_parameters(short_name)
         entry["sections"] = {
             "analysis_params": fields,
             "trajectory_options": {
-                key: {"type": kind, "default": default, "path": key == "velocity_file",
-                      "description": description}
-                for key, (kind, default, description) in {
-                    "frame_spacing": ("float", None, "Time between saved frames, in fs."),
-                    "dt": ("float", 1.0, "Integrator time step in fs."),
-                    "traj_interval": ("int", 1, "Integrator steps between saved frames."),
-                    "frame_start": ("int", None, "First frame number, using one-based indexing."),
-                    "frame_end": ("int", None, "Last frame number, inclusive."),
-                    "skip_steps": ("int", 0, "Skip this many initial integrator steps."),
-                    "stride": ("int", 1, "Read every nth saved frame."),
-                    "traj_format": ("str", "auto", "Trajectory file format."),
-                    "velocity_file": ("str", None, "Optional indexed velocities file."),
-                }.items()
+                spec.name: {**parameter(spec, spec.default), "nullable": False}
+                for spec in TRAJECTORY_SPECS
             },
         }
         document["analysis_params"] = {
@@ -231,11 +214,12 @@ def _field_schema(value, metadata=None):
     if kind is None and value is not None:
         kind = _JSON_TYPES.get(type(value).__name__)
     result = {}
+    nullable = metadata.get("nullable", value is None)
     if kind:
-        result["type"] = [kind, "null"] if value is None else kind
+        result["type"] = [kind, "null"] if nullable else kind
     if metadata.get("choices"):
         result.pop("type", None)
-        result["enum"] = list(metadata["choices"]) + ([None] if value is None else [])
+        result["enum"] = list(metadata["choices"]) + ([None] if nullable else [])
     if metadata.get("description"):
         result["description"] = metadata["description"]
     if metadata.get("path"):
@@ -301,15 +285,9 @@ def request_schema(name):
     if name == "md.concat":
         properties["trajectories"].update(minItems=1, items={"type": "string"})
     if entry["family"] == "calculation":
-        # The parser explicitly permits None to disable tight-bbox cropping.
-        properties["plot"]["properties"]["save_bbox"]["type"] = ["string", "null"]
         required.append("system")
         properties["system"]["required"] = ["task_type"]
         properties["system"]["properties"]["task_type"] = {"const": name}
-        if name == "train":
-            properties["potential"]["properties"]["potential_path"] = {
-                "type": ["string", "null"], "x-path": True,
-            }
     required.extend({
         "workflow": ["nodes"], "workflow.status": ["run"],
         "workflow.summary": ["run"], "md.concat": ["trajectories", "output"],

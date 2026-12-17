@@ -122,15 +122,32 @@ flowchart TD
 
 </details>
 
-Calculation flags use the task schema through `task_specs` and the shared
-system, potential, execution and plotting specifications. Other operations
-use their registered descriptions and templates. Only explicit parameters
-are forwarded. Schema resolvers and scientific engines own the defaults,
-units, equations and convergence criteria. This adapter adds no physical
-formula. The execution path is request parsing → operation identification →
-preflight → engine → result receipt. Native calculation INI files keep their
-existing reader. Check the installed package with the unittest modules
-`test_schema_routes` and `test_cli_contract` in src/tests.
+The five routes share the operation catalog and request executor. Calculation
+input fields are projected from `calculation_sections()` in
+`io/json_config.py`. That function assembles the global, potential, execution,
+plot and task-local `ParamSpec` registries. The complete field set is exposed
+by direct flags, Python section mappings, operation descriptions, JSON Schema
+and MCP discovery. Templates use the registry and retain their task-specific
+default presentation. The MD trajectory controls are declared in
+`md/request.py` and consumed by both the native MD parser and request adapter.
+
+For a new task parameter, declare its name, type, default, aliases,
+description and path semantics in the task's schema. Implement its scientific
+behavior in the existing resolver and engine. Do not add copies of that field
+to CLI or MCP adapters. Shared preflight uses `validate_task_parameters()`
+for the native resolver and choice checks. The native INI adapter preserves
+legacy flat-deck coercion, implicit defaults and task-sequence semantics;
+registered numeric and boolean values also receive type checks before
+execution. JSON and Python request values retain strict native types.
+For cross-route equivalence, explicitly supply physical parameters and
+output settings.
+
+Use the unified [CANVAS skill](../../skills/canvas/SKILL.md) and its
+route-specific references. They discover the current schema at runtime. Run the registry and interface
+regressions in `src/tests/test_cli_contract.py` and
+`src/tests/test_schema_routes.py`. The development checkout also retains an analytic five-route verifier in
+its local benchmark directory. The public [argon example](../../examples/single_point_Ar/README.md)
+provides portable inputs for checking the installed package.
 
 ### Virtual environments on macOS
 

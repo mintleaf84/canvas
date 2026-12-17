@@ -4,6 +4,28 @@ import json
 import math
 from pathlib import Path
 
+from canvas.io.schema import ParamSpec
+
+
+TRAJECTORY_SPECS = [
+    ParamSpec("frame_spacing", None, float,
+              description="Time between original saved frames (fs)."),
+    ParamSpec("dt", 1.0, float, description="Integration timestep (fs)."),
+    ParamSpec("traj_interval", 10, int,
+              description="Integrator steps between saved frames."),
+    ParamSpec("frame_start", None, int,
+              description="First retained frame (one-based)."),
+    ParamSpec("frame_end", None, int,
+              description="Last eligible frame (inclusive)."),
+    ParamSpec("skip_steps", 0, int,
+              description="Initial integrator steps to discard."),
+    ParamSpec("stride", 1, int, description="Read every nth saved frame."),
+    ParamSpec("traj_format", "auto", str, choices=["auto", "xdatcar", "extxyz"],
+              description="Trajectory file format."),
+    ParamSpec("velocity_file", None, str, is_path=True,
+              description="Optional indexed velocities file (angstrom/ps)."),
+]
+
 
 def template(analysis="atomic_msd"):
     """Return an offline analysis request with trajectory controls."""
@@ -59,23 +81,25 @@ def arguments(payload, base, *, protected=()):
     if files:
         result.extend(['--traj', *files])
     options = payload.get('trajectory_options', {})
-    integers = ('frame_start', 'frame_end', 'skip_steps', 'stride', 'traj_interval')
-    numbers = ('frame_spacing', 'dt')
-    if (not isinstance(options, dict)
-            or options.keys() - {*integers, *numbers, 'traj_format', 'velocity_file'}):
+    registry = {spec.name: spec for spec in TRAJECTORY_SPECS}
+    if not isinstance(options, dict) or options.keys() - registry.keys():
         raise ValueError('Unknown MD trajectory option')
+    from canvas.io.json_config import _typed_value
+
     for name, value in options.items():
-        if name == 'velocity_file':
+        spec = registry[name]
+        if value is None:
+            raise ValueError(f'{name} must be supplied as a concrete value')
+        _typed_value(value, spec, name)
+        if spec.is_path:
             value = path(value)
             check_output_path(target, [value])
             if receipt is not None:
                 check_output_path(receipt, [value])
-        elif name in integers and type(value) is not int:
-            raise ValueError(f'{name} must be an integer')
-        elif name in numbers and (type(value) not in (int, float) or not math.isfinite(value)):
+        elif spec.type is float and not math.isfinite(value):
             raise ValueError(f'{name} must be a finite number')
-        elif name == 'traj_format' and value not in ('auto', 'extxyz', 'xdatcar'):
-            raise ValueError('traj_format must be auto, extxyz or xdatcar')
+        elif spec.choices and value not in spec.choices:
+            raise ValueError(f'{name} must be one of {spec.choices}')
         result.extend(('--' + name.replace('_', '-'), str(value)))
     plot = payload.get('plot', False)
     if type(plot) is not bool:

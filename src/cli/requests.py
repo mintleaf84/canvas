@@ -139,9 +139,11 @@ def execute(document, base, *, source=None, check=False, resume=False,
         if document is None:
             params = read_calculation_input(source, overrides=overrides)
         elif overrides and source is not None:
-            params = read_json_config(source, overrides=overrides)
+            params = read_json_config(source, overrides=overrides, validate=False)
         else:
-            params = parse_json_config(document, base_dir=base, source_path=source)
+            params = parse_json_config(
+                document, base_dir=base, source_path=source, validate=False,
+            )
         tasks = params["task_type"]
         if allow_nested_train is False and "train" in tasks and not check:
             raise ValueError("Training requires explicit MCP authorization.")

@@ -15,8 +15,8 @@ from typing import Final
 # ==============================================================================
 # Package Metadata & Distribution Information
 # ==============================================================================
-__version__: Final[str] = "1.0.0"
-__date__: Final[str] = "2026-10-11"
+__version__: Final[str] = "1.0.1"
+__date__: Final[str] = "2026-12-17"
 __author__: Final[str] = "VASPKIT Group"
 __affiliation__: Final[str] = "VASPKIT Core Architecture Team"
 __url__: Final[str] = "https://atomkit.cn/"
