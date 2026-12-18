@@ -117,6 +117,18 @@ class LennardJonesPotential(BasePotential):
         flags = np.asarray(struct.pbc, dtype=bool)
         cell = np.asarray(struct.lattice, dtype=float)
         coordinates = struct.cartesian_coords
+        if not flags.any():
+            vectors = np.asarray(coordinates)
+            if (
+                cell.shape != (3, 3)
+                or flags.shape != (3,)
+                or vectors.shape[-1:] != (3,)
+                or not np.isfinite(cell).all()
+                or not np.isfinite(vectors).all()
+            ):
+                raise ValueError(
+                    "Expected finite Cartesian vectors, cell and three PBC flags"
+                )
         if (
             compute_forces
             and not atomic

@@ -148,6 +148,18 @@ class LennardJonesTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Coincident atoms"):
             self.potential.compute(overlap)
 
+    def test_nonfinite_coordinates_raise_value_error(self):
+        class BrokenGeometry:
+            elements = ["Ar", "Ar"]
+            num_atoms = 2
+            pbc = np.array([False, False, False])
+            lattice = 20.0 * np.eye(3)
+            cartesian_coords = np.array([[0.0, 0.0, 0.0], [np.nan, 0.0, 0.0]])
+            volume = 8000.0
+
+        with self.assertRaisesRegex(ValueError, "Expected finite"):
+            self.potential.compute(BrokenGeometry())
+
     def test_float32_compute(self):
         potential = LennardJonesPotential(
             epsilon=1.0, sigma=2.4, cutoff=6.0, tensor_dtype="float32"
@@ -174,7 +186,11 @@ class LennardJonesTests(unittest.TestCase):
             try:
                 available, _ = _lj_kernel.kernel_status()
                 if available:
-                    e_c, f_c, _ = self.potential.compute(self.cluster)
+                    with mock.patch.object(
+                        _lj_kernel, "energy_forces", wraps=_lj_kernel.energy_forces
+                    ) as spy:
+                        e_c, f_c, _ = self.potential.compute(self.cluster)
+                    self.assertGreaterEqual(spy.call_count, 1)
                     np.testing.assert_allclose(e_c, e_numpy, atol=1e-10, rtol=1e-11)
                     np.testing.assert_allclose(f_c, f_numpy, atol=1e-11, rtol=1e-11)
                 else:
@@ -182,6 +198,25 @@ class LennardJonesTests(unittest.TestCase):
                     e_c, f_c, _ = self.potential.compute(self.cluster)
                     np.testing.assert_allclose(e_c, e_numpy, atol=1e-10, rtol=1e-11)
                     np.testing.assert_allclose(f_c, f_numpy, atol=1e-11, rtol=1e-11)
+            finally:
+                _lj_kernel.reset_kernel_cache()
+
+
+    def test_stale_cached_kernel_is_rebuilt_when_compiler_available(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("CANVAS_LJ_KERNEL", None)
+            os.environ["CANVAS_LJ_CACHE_DIR"] = tmp
+            target = _lj_kernel._cache_path(_lj_kernel._SOURCE_PATH.read_bytes())
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(b"not a shared library")
+            _lj_kernel.reset_kernel_cache()
+            try:
+                available, reason = _lj_kernel.kernel_status()
+                if _lj_kernel._find_compiler() is None:
+                    self.assertFalse(available)
+                else:
+                    self.assertTrue(available, reason)
+                    self.assertNotEqual(target.read_bytes(), b"not a shared library")
             finally:
                 _lj_kernel.reset_kernel_cache()
 

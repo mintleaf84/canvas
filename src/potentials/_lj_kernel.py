@@ -74,6 +74,39 @@ def _cache_path(source: bytes) -> Path:
     return _cache_root() / f"canvas_lj_{digest}-{platform_tag}.so"
 
 
+def _compile(source_path: Path, target: Path):
+    """Compile into ``target`` atomically; return an error reason or None."""
+    compiler = _find_compiler()
+    if compiler is None:
+        return "no C compiler found (CC/cc/gcc/clang)"
+    try:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        handle, tmp_name = tempfile.mkstemp(dir=str(target.parent), suffix=".so")
+        os.close(handle)
+    except OSError as exc:
+        return f"cannot create build target: {exc}"
+    try:
+        subprocess.run(
+            [compiler, *_COMPILE_FLAGS, str(source_path), "-o", tmp_name],
+            check=True,
+            capture_output=True,
+            text=True,
+            timeout=_COMPILE_TIMEOUT_S,
+        )
+        os.replace(tmp_name, target)
+    except (OSError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
+        detail = getattr(exc, "stderr", "") or ""
+        detail = detail.strip().splitlines()
+        return f"{compiler} failed: {detail[-1] if detail else exc}"
+    finally:
+        if os.path.exists(tmp_name):
+            try:
+                os.unlink(tmp_name)
+            except OSError:
+                pass
+    return None
+
+
 def _build():
     if _disabled_by_env():
         return None, None, "CANVAS_LJ_KERNEL=0"
@@ -83,56 +116,40 @@ def _build():
         return None, None, f"cannot read {_SOURCE_PATH.name}: {exc}"
 
     target = _cache_path(source)
-    if not target.exists():
-        compiler = _find_compiler()
-        if compiler is None:
-            return None, None, "no C compiler found (CC/cc/gcc/clang)"
-        try:
-            target.parent.mkdir(parents=True, exist_ok=True)
-            handle, tmp_name = tempfile.mkstemp(
-                dir=str(target.parent), suffix=".so"
-            )
-            os.close(handle)
-        except OSError as exc:
-            return None, None, f"cannot create build target: {exc}"
-        try:
-            subprocess.run(
-                [compiler, *_COMPILE_FLAGS, str(_SOURCE_PATH), "-o", tmp_name],
-                check=True,
-                capture_output=True,
-                text=True,
-                timeout=_COMPILE_TIMEOUT_S,
-            )
-            os.replace(tmp_name, target)
-        except (OSError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
-            detail = getattr(exc, "stderr", "") or ""
-            detail = detail.strip().splitlines()
-            return None, None, f"{compiler} failed: {detail[-1] if detail else exc}"
-        finally:
-            if os.path.exists(tmp_name):
-                try:
-                    os.unlink(tmp_name)
-                except OSError:
-                    pass
+    for attempt in range(2):
+        compiled_now = False
+        if not target.exists():
+            error = _compile(_SOURCE_PATH, target)
+            if error is not None:
+                return None, None, error
+            compiled_now = True
 
-    try:
-        lib = ctypes.CDLL(str(target))
-        fn = getattr(lib, _FUNCTION_NAME)
-    except (OSError, AttributeError) as exc:
-        return None, None, f"cannot load {target.name}: {exc}"
+        try:
+            lib = ctypes.CDLL(str(target))
+            fn = getattr(lib, _FUNCTION_NAME)
+        except (OSError, AttributeError) as exc:
+            if compiled_now or attempt == 1:
+                return None, None, f"cannot load {target.name}: {exc}"
+            try:
+                target.unlink()
+            except OSError:
+                pass
+            continue
 
-    fn.restype = ctypes.c_int
-    fn.argtypes = [
-        ctypes.POINTER(ctypes.c_double),
-        ctypes.c_int,
-        ctypes.c_double,
-        ctypes.c_double,
-        ctypes.c_double,
-        ctypes.c_double,
-        ctypes.POINTER(ctypes.c_double),
-        ctypes.POINTER(ctypes.c_double),
-    ]
-    return fn, lib, f"loaded {target.name}"
+        fn.restype = ctypes.c_int
+        fn.argtypes = [
+            ctypes.POINTER(ctypes.c_double),
+            ctypes.c_int,
+            ctypes.c_double,
+            ctypes.c_double,
+            ctypes.c_double,
+            ctypes.c_double,
+            ctypes.POINTER(ctypes.c_double),
+            ctypes.POINTER(ctypes.c_double),
+        ]
+        return fn, lib, f"loaded {target.name}"
+
+    return None, None, f"cannot load {target.name}"
 
 
 def _loaded():
