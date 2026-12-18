@@ -199,6 +199,9 @@ def energy_forces(positions, epsilon, sigma, cutoff, v_shift):
         ctypes.byref(energy),
         forces.ctypes.data_as(ctypes.POINTER(ctypes.c_double)),
     )
+    if status == 2:
+        # Let NumPy decide which side of the cutoff or overlap limit applies.
+        return None
     if status != 0:
         raise ValueError("Coincident atoms are invalid for a divergent LJ potential")
     return float(energy.value), forces

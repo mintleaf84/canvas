@@ -202,6 +202,44 @@ class LennardJonesTests(unittest.TestCase):
                 _lj_kernel.reset_kernel_cache()
 
 
+    def test_c_kernel_uses_numpy_for_pairs_at_cutoff_boundary(self):
+        potential = LennardJonesPotential(epsilon=1.0, sigma=1.0, cutoff=2.5)
+        # This oblique pair rounds to exactly the cutoff in NumPy on x86-64.
+        vectors = [
+            [np.nextafter(2.5, 0.0), 0.0, 0.0],
+            [2.5, 0.0, 0.0],
+            [np.nextafter(2.5, np.inf), 0.0, 0.0],
+            [-1.636342550643748, 1.8539799611554608, 0.36761577847898314],
+        ]
+        with tempfile.TemporaryDirectory() as cache, mock.patch.dict(
+            os.environ, {"CANVAS_LJ_KERNEL": "1", "CANVAS_LJ_CACHE_DIR": cache}
+        ):
+            available, reason = _lj_kernel.kernel_status()
+            if not available:
+                self.skipTest(reason)
+            try:
+                for vector in vectors:
+                    with self.subTest(vector=vector):
+                        struct = Structure(
+                            lattice=np.eye(3),
+                            species=["Ar", "Ar"],
+                            coords=[[0., 0., 0.], vector],
+                            coords_are_cartesian=True,
+                            pbc=[False, False, False],
+                        )
+                        self.assertIsNone(_lj_kernel.energy_forces(
+                            struct.cartesian_coords, potential.epsilon,
+                            potential.sigma, potential.cutoff, potential.v_shift,
+                        ))
+                        energy, forces, _ = potential.compute(struct)
+                        with mock.patch.dict(os.environ, {"CANVAS_LJ_KERNEL": "0"}):
+                            expected, ref_forces, _ = potential.compute(struct)
+                        self.assertEqual(energy, expected)
+                        np.testing.assert_array_equal(forces, ref_forces)
+            finally:
+                _lj_kernel.reset_kernel_cache()
+
+
     def test_stale_cached_kernel_is_rebuilt_when_compiler_available(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(os.environ, {}, clear=False):
             os.environ.pop("CANVAS_LJ_KERNEL", None)

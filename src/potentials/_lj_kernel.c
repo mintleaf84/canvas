@@ -7,6 +7,7 @@
  * image-enumeration path.
  */
 
+#include <float.h>
 #include <math.h>
 
 int canvas_lj_energy_forces(const double *pos, int n, double epsilon,
@@ -16,6 +17,7 @@ int canvas_lj_energy_forces(const double *pos, int n, double epsilon,
     int i, j;
     const double s2 = sigma * sigma;
     const double rc2 = cutoff * cutoff;
+    const double overlap2 = 1e-20;
     double total = 0.0;
 
     if (n < 0 || energy == 0 || (n > 0 && (pos == 0 || forces == 0))) {
@@ -41,7 +43,16 @@ int canvas_lj_energy_forces(const double *pos, int n, double epsilon,
             const double dz = zi - pos[3 * j + 2];
             const double r2 = dx * dx + dy * dy + dz * dz;
 
-            if (r2 < 1e-20) {
+            /*
+             * The C and NumPy squared norms can round differently. Near
+             * either discontinuity let NumPy make the original comparison.
+             * The guard changes neither threshold nor the pair potential.
+             */
+            if (fabs(r2 - rc2) <= 8 * DBL_EPSILON * rc2 ||
+                fabs(r2 - overlap2) <= 8 * DBL_EPSILON * overlap2) {
+                return 2;
+            }
+            if (r2 < overlap2) {
                 return 1;
             }
             if (r2 >= rc2) {
